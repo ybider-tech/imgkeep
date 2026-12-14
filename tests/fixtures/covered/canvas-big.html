@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0}.pdf-page{position:relative}.pdf-page canvas{display:block;width:100vw}.text-layer{position:absolute;inset:0}</style>
+<!-- 0.16.0: one PDF page, bigger than the screen, under a text layer the same size. -->
+<div class="pdf-page"><canvas id="drawn" width="1200" height="1600"></canvas><div class="text-layer"></div></div>
+<script>
+  const g = document.getElementById("drawn").getContext("2d");
+  g.fillStyle = "#264"; g.fillRect(0, 0, 1200, 1600);
+</script>

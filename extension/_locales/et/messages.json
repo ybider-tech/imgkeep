@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Juurdepääsu ei lubatud. Midagi ei salvestatud."
   },
+  "askGoogleTitle": {
+    "message": "Kas salvestada pilt täissuuruses?"
+  },
+  "askGooglePageBody": {
+    "message": "Google'i pildiotsing näitab ainult väikest koopiat. Imgkeep leiab täissuuruses pildi, kui lubad tal seda Google'i lehte lugeda. See loeb ainult, kus pilt asub, ega muuda lehel midagi."
+  },
+  "askGoogleAllowPage": {
+    "message": "Luba ja salvesta täissuuruses"
+  },
+  "askGoogleSiteBody": {
+    "message": "Täissuuruses pilt on saidil $HOST$, mis ei luba teistel saitidel oma pilte ilma sinu loata alla laadida. Google'i pildiotsingu pildid tulevad paljudelt veebisaitidelt, nii et kui lubad kõik veebisaidid, ei pea Imgkeep enam küsima.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Brauser ütleb, et see lubab Imgkeepil lugeda ja muuta andmeid kõigil veebisaitidel. Imgkeep kasutab seda ainult piltide allalaadimiseks, mille otsustad salvestada. Saad selle igal ajal seadetes eemaldada."
+  },
+  "askGoogleAllowAll": {
+    "message": "Luba kõik veebisaidid"
+  },
+  "askGoogleSmall": {
+    "message": "Salvesta väike koopia"
+  },
+  "askGoogleSmallNote": {
+    "message": "Kui salvestad väikese koopia, ei küsi Imgkeep enam. Kui soovid hiljem täissuuruses pilte, lülita seadetes sisse „Salvesta täissuuruses versioon”."
+  },
   "askSaveOriginal": {
     "message": "Salvesta hoopis algses vormingus"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Eemalda"
+  },
+  "optAllWebsites": {
+    "message": "Kõik veebisaidid"
   },
   "optRemoveAccess": {
     "message": "Eemalda juurdepääs saidile $SITE$",

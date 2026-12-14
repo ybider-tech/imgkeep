@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Akses tidak diizinkan. Tidak ada yang disimpan."
   },
+  "askGoogleTitle": {
+    "message": "Simpan gambar ukuran penuh?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Gambar hanya menampilkan salinan kecil. Imgkeep bisa menemukan gambar ukuran penuh jika Anda mengizinkannya membaca halaman Google ini. Imgkeep hanya membaca letak gambar dan tidak mengubah apa pun di halaman."
+  },
+  "askGoogleAllowPage": {
+    "message": "Izinkan dan simpan ukuran penuh"
+  },
+  "askGoogleSiteBody": {
+    "message": "Gambar ukuran penuh ada di $HOST$, yang tidak membiarkan situs lain mengambil gambarnya tanpa izin Anda. Gambar di Google Gambar berasal dari banyak situs web, jadi jika Anda mengizinkan semua situs web, Imgkeep tidak perlu bertanya lagi.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Browser Anda akan menyebut bahwa ini memungkinkan Imgkeep membaca dan mengubah data di semua situs web. Imgkeep hanya menggunakannya untuk mengambil gambar yang Anda pilih untuk disimpan. Anda bisa menghapusnya kapan saja di Opsi."
+  },
+  "askGoogleAllowAll": {
+    "message": "Izinkan semua situs web"
+  },
+  "askGoogleSmall": {
+    "message": "Simpan salinan kecil"
+  },
+  "askGoogleSmallNote": {
+    "message": "Jika Anda menyimpan salinan kecil, Imgkeep tidak akan bertanya lagi. Untuk mendapatkan gambar ukuran penuh nanti, aktifkan “Simpan versi ukuran penuh” di Opsi."
+  },
   "askSaveOriginal": {
     "message": "Simpan format asli saja"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Hapus"
+  },
+  "optAllWebsites": {
+    "message": "Semua situs web"
   },
   "optRemoveAccess": {
     "message": "Hapus akses ke $SITE$",

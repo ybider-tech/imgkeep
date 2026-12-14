@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "הגישה לא אושרה. שום דבר לא נשמר."
   },
+  "askGoogleTitle": {
+    "message": "לשמור את התמונה בגודל המלא?"
+  },
+  "askGooglePageBody": {
+    "message": "Google תמונות מציג רק עותק קטן. Imgkeep יכול למצוא את התמונה בגודל המלא אם תאפשרו לו לקרוא את דף Google הזה. הוא קורא רק איפה התמונה נמצאת ולא משנה שום דבר בדף."
+  },
+  "askGoogleAllowPage": {
+    "message": "לאפשר ולשמור בגודל מלא"
+  },
+  "askGoogleSiteBody": {
+    "message": "התמונה בגודל המלא נמצאת ב-$HOST$, שלא מאפשר לאתרים אחרים להוריד את התמונות שלו בלי האישור שלכם. התמונות ב-Google תמונות מגיעות מהרבה אתרים, אז אם תאפשרו את כל האתרים, Imgkeep לא יצטרך לשאול שוב.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "הדפדפן יציין שזה מאפשר ל-Imgkeep לקרוא ולשנות נתונים בכל האתרים. Imgkeep משתמש בזה רק כדי להוריד את התמונות שבחרתם לשמור. אפשר להסיר את זה בכל עת באפשרויות."
+  },
+  "askGoogleAllowAll": {
+    "message": "לאפשר את כל האתרים"
+  },
+  "askGoogleSmall": {
+    "message": "לשמור את העותק הקטן"
+  },
+  "askGoogleSmallNote": {
+    "message": "אם תשמרו את העותק הקטן, Imgkeep לא ישאל שוב. כדי לקבל תמונות בגודל מלא בהמשך, הפעילו את \"שמירת הגרסה בגודל המלא\" באפשרויות."
+  },
   "askSaveOriginal": {
     "message": "לשמור בפורמט המקורי"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "הסרה"
+  },
+  "optAllWebsites": {
+    "message": "כל האתרים"
   },
   "optRemoveAccess": {
     "message": "הסרת הגישה אל $SITE$",

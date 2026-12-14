@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Käyttöoikeutta ei annettu. Mitään ei tallennettu."
   },
+  "askGoogleTitle": {
+    "message": "Tallennetaanko kuva täysikokoisena?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Kuvahaku näyttää vain pienen kopion. Imgkeep löytää täysikokoisen kuvan, jos annat sen lukea tämän Google-sivun. Se lukee vain, missä kuva on, eikä muuta sivulla mitään."
+  },
+  "askGoogleAllowPage": {
+    "message": "Salli ja tallenna täysikokoisena"
+  },
+  "askGoogleSiteBody": {
+    "message": "Täysikokoinen kuva on sivustolla $HOST$, joka ei anna muiden sivustojen hakea kuviaan ilman lupaasi. Google Kuvahaun kuvat tulevat monilta sivustoilta, joten jos sallit kaikki sivustot, Imgkeepin ei tarvitse kysyä uudelleen.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Selaimesi kertoo, että tämä antaa Imgkeepin lukea ja muuttaa tietoja kaikilla sivustoilla. Imgkeep käyttää sitä vain tallennettaviksi valitsemiesi kuvien hakemiseen. Voit poistaa luvan milloin tahansa asetuksista."
+  },
+  "askGoogleAllowAll": {
+    "message": "Salli kaikki sivustot"
+  },
+  "askGoogleSmall": {
+    "message": "Tallenna pieni kopio"
+  },
+  "askGoogleSmallNote": {
+    "message": "Jos tallennat pienen kopion, Imgkeep ei kysy uudelleen. Jos haluat myöhemmin täysikokoisia kuvia, ota asetuksista käyttöön ”Tallenna täysikokoinen versio”."
+  },
   "askSaveOriginal": {
     "message": "Tallenna sen sijaan alkuperäisessä muodossa"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Poista"
+  },
+  "optAllWebsites": {
+    "message": "Kaikki sivustot"
   },
   "optRemoveAccess": {
     "message": "Poista sivuston $SITE$ käyttöoikeus",

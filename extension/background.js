@@ -11,6 +11,7 @@ import { ANALYTICS, addCount, conversionKey, dayIsOver, dayOf, failureKey, httpC
 import { storeFor } from "./lib/review.js";
 import { uninstallUrl } from "./lib/uninstall.js";
 import { findImageInPage } from "./lib/find-image.js";
+import { googleOriginalInPage, isGoogleCopy, isGooglePage } from "./lib/google-images.js";
 import { readBlobInPage } from "./lib/read-blob.js";
 import { FOLDERS, countsAllowed, isStoreSite, isTestCopy } from "./lib/browser.js";
 import { cleanHexes } from "./lib/palette.js";
@@ -242,7 +243,7 @@ async function findImage(info, tab) {
   const isWeb = (u) => typeof u === "string" && /^(https?:|data:image\/)/i.test(u);
   const onScreen = (result?.onScreen || []).filter((c) => isWeb(c.url)).slice(0, 12);
   if (isWeb(result?.found?.url)) {
-    count("find_found");
+    count(...(result.found.kind === "canvas" ? ["find_found", "canvas_found"] : ["find_found"]));
     return openWindow("editor", { url: result.found.url, pageUrl, via: "find" });
   }
   if (onScreen.length) {
@@ -278,6 +279,7 @@ async function saveFromPage(tab, { pointer }) {
   const isWeb = (u) => typeof u === "string" && /^(https?:|data:image\/)/i.test(u);
   const onScreen = (result?.onScreen || []).filter((c) => isWeb(c.url)).slice(0, 12);
   if (pointer && isWeb(result?.found?.url)) {
+    if (result.found.kind === "canvas") count("canvas_found");
     const { lastFormat } = await chrome.storage.local.get("lastFormat");
     const format = MENU_FORMATS.includes(lastFormat) ? lastFormat : "png";
     return runJob({ url: result.found.url, pageUrl, pageTitle: tab?.title || "", tabId: tab?.id, frameId: 0, format });
@@ -343,6 +345,12 @@ async function menuClicked(info, tab) {
     if (page.code) return openAsk({ ...input, action, reason: "error", code: page.code });
     input = { ...input, url: page.url };
   }
+  // Google Images: the window gets the full-size picture when the page says where it is and Imgkeep may read
+  // the page already (no question here: a quick save asks).
+  if (action && googleCopy(input)) {
+    const found = await googleLookup(input);
+    if (found?.url) input = { ...input, original: found.url };
+  }
   if (action) return openWindow(action, input);
   let format = MENU[info.menuItemId];
   if (info.menuItemId === "imgkeep-last") {
@@ -359,6 +367,45 @@ chrome.contextMenus.onClicked.addListener((info, tab) => void menuClicked(info, 
 
 // For automated tests only.
 globalThis.imgkeepMenuClicked = menuClicked;
+
+// ---- Google Images: the full-size picture (since 0.16.0; lib/google-images.js) ----
+// Google's results grid shows small copies. The page says where each full-size picture is (on the website Google
+// found it on): Imgkeep reads that address there, with access to the Google page, and saves that picture
+// instead, whether or not "Original size" is on. Two things may need the user's OK first, each asked in the
+// ask window with "Save the small copy" next to it: reading the Google page, and fetching from the picture's
+// website when it doesn't let other sites fetch its pictures (about two websites in three). "Save the small
+// copy" means: don't ask again (until "Original size" is turned on in Options, which clears it).
+
+const googleCopy = (job) => job.tabId != null && isGooglePage(job.pageUrl) && isGoogleCopy(job.url);
+
+// → { url } of the full-size picture, { needsPage: true } without access to the page, or null.
+async function googleLookup(job) {
+  try {
+    const [{ result } = {}] = await chrome.scripting.executeScript({
+      target: { tabId: job.tabId, frameIds: [job.frameId || 0] },
+      func: googleOriginalInPage,
+      args: [job.url],
+    });
+    return /^https?:\/\//.test(result?.url || "") ? { url: result.url } : null;
+  } catch {
+    return { needsPage: true }; // no scripting permission, or no access to this Google page yet
+  }
+}
+
+// For a save: → { original } (the full-size picture to try first), { ask } (a question first), or {}.
+async function googleStep(job) {
+  const found = await googleLookup(job);
+  if (!found) return {};
+  const { googleSmall } = await chrome.storage.local.get("googleSmall");
+  if (found.needsPage) return googleSmall ? {} : { ask: { reason: "google", step: "page", origin: originPattern(job.pageUrl), host: new URL(job.pageUrl).hostname } };
+  // Original format: the browser downloads the picture itself, which no website blocks.
+  if (job.format === "original") return { original: found.url };
+  const src = await toOffscreen({ type: "source", jobId: job.sourceId || job.id, url: job.url, original: found.url });
+  if (src.ok && !src.fromOriginal && src.originalCode === "blocked" && !googleSmall) {
+    return { ask: { reason: "google", step: "site", origin: originPattern(found.url), host: new URL(found.url).hostname } };
+  }
+  return { original: found.url };
+}
 
 // ---- Offscreen document (created on demand) ----
 // Firefox has no offscreen documents, but its background is a page with a DOM: there, offscreen.js runs
@@ -498,7 +545,8 @@ async function refererStep(job, run) {
 // "Original size" (Options, off by default): the full-size file's address, when the image comes from an image
 // service that makes smaller copies (lib/cdn-rules.js). The offscreen document tries it first and quietly uses
 // the clicked image if it can't get it: no new question, no error.
-const originalFor = (job, settings) => (settings.originalSize ? originalUrl(job.url) : null);
+// Google Images' full-size picture (job.original) is tried whatever the setting.
+const originalFor = (job, settings) => job.original || (settings.originalSize ? originalUrl(job.url) : null);
 
 // {n}: one number per save that uses it, counting up (kept on this computer). One at a time, so saves
 // finishing together never get the same number.
@@ -521,7 +569,7 @@ async function convertJob(job, settings, want) {
   const conv = await convertOnce(job, settings, want);
   if (conv.ok || conv.code !== "http" || !["401", "403"].includes(String(conv.detail))) return conv;
   // The retry is for the image that was clicked (the full-size file, if any, was already tried).
-  const step = await refererStep(job, () => convertOnce(job, { ...settings, originalSize: false }, want)).catch(() => null);
+  const step = await refererStep(job, () => convertOnce({ ...job, original: null }, { ...settings, originalSize: false }, want)).catch(() => null);
   if (!step) return conv;
   if (step.ask) return { ok: false, code: "referer", ...step.ask };
   return step.conv.ok ? { ...step.conv, viaReferer: true } : conv; // the first answer is the one to explain
@@ -557,6 +605,13 @@ async function failure(job, conv) {
 // With "Original size" on, the full-size file instead, when there is one (as the site sends it, also untouched).
 async function saveOriginal(job, settings) {
   if (job.url.startsWith("blob:")) return { ok: false, reason: "error", code: "blob" };
+  // Google Images: the browser downloads the full-size picture from its website, as it is.
+  if (job.original) {
+    const ext = extFromUrl(job.original) || "jpg";
+    const filename = targetPath(buildTarget({ ...(await nameParts(job, settings, job.original)), ext }));
+    const downloadId = await download({ url: job.original, filename, saveAs: settings.saveMode === "ask" });
+    return { ok: true, mode: "downloads", downloadId, filename, fromOriginal: true };
+  }
   const original = originalFor(job, settings);
   if (original) {
     const res = await toOffscreen({ type: "originalFile", jobId: job.id, original });
@@ -629,9 +684,15 @@ async function runJob(input, { interactive = true } = {}) {
     origin: input.origin, // "editor" for saves from More options (only for counting)
     tabId: input.tabId, // the page the image came from (blob: images are read there)
     frameId: input.frameId,
+    original: input.original, // Google Images' full-size picture, when a window already found it
   };
   let result;
   try {
+    if (!job.original && googleCopy(job)) {
+      const google = await googleStep(job);
+      if (google.ask) throw Object.assign(new Error("google"), { ask: google.ask });
+      job.original = google.original;
+    }
     if (job.url?.startsWith("blob:")) {
       const page = await pageImage(job);
       if (page.needsPage) throw Object.assign(new Error("page"), { page: page.needsPage });
@@ -642,7 +703,9 @@ async function runJob(input, { interactive = true } = {}) {
   } catch (e) {
     result = e.page
       ? { ok: false, reason: "page", ...e.page }
-      : { ok: false, reason: "error", code: e.code || "unknown", detail: e.detail || e.message || "" };
+      : e.ask
+        ? { ok: false, ...e.ask }
+        : { ok: false, reason: "error", code: e.code || "unknown", detail: e.detail || e.message || "" };
     if (e.page) job.url = input.url;
   }
   result.jobId = job.id;
@@ -735,7 +798,7 @@ function countJob(job, result) {
     const keys = [`save_${job.format}`, `mode_${result.mode}`];
     if (result.resized) keys.push("resized");
     if (result.viaReferer) keys.push("referer_saved");
-    if (result.fromOriginal) keys.push("original_size");
+    if (result.fromOriginal) keys.push(job.original ? "google_full_size" : "original_size");
     const conversion = conversionKey(result.sourceType, job.format);
     if (conversion) keys.push(conversion);
     if (job.origin === "editor") keys.push("more_options_save");
@@ -743,6 +806,7 @@ function countJob(job, result) {
   }
   if (result.reason === "host" && result.referer) return count("site_access_asked", "referer_asked");
   if (result.reason === "host" || result.reason === "page") return count("site_access_asked");
+  if (result.reason === "google") return count(`google_asked_${result.step}`);
   if (result.reason === "no-folder" || result.reason === "folder-permission") return count("folder_asked");
   if (result.code === "http") return count("fail_http", httpClassKey(result.detail));
   return count(failureKey(result.code));
@@ -821,7 +885,7 @@ async function convertForWindow(jobId, format, options) {
   if (!WINDOW_FORMATS.includes(format)) throw new JobError("unknown", `Unknown format ${format}`);
   const job = await loadJob(jobId);
   if (job.url.startsWith("blob:")) return { ok: false, reason: "error", code: "blob" };
-  const run = { id: crypto.randomUUID(), sourceId: jobId, url: job.url, pageUrl: job.pageUrl, format, options: cleanOptions(options) };
+  const run = { id: crypto.randomUUID(), sourceId: jobId, url: job.url, original: job.original, pageUrl: job.pageUrl, format, options: cleanOptions(options) };
   const conv = await convertJob(run, await getSettings(), "data");
   releaseIfOpen(run.id);
   return conv.ok ? conv : failure(job, conv);
@@ -839,6 +903,14 @@ const windowHandlers = {
 
   original({ jobId }) {
     return windowHandlers.retry({ jobId }, "original");
+  },
+
+  // Google Images: "Save the small copy". Remembered, so Imgkeep doesn't ask again (Options → Original size
+  // clears it).
+  async googleSmall({ jobId }) {
+    await chrome.storage.local.set({ googleSmall: true });
+    count("google_small");
+    return windowHandlers.retry({ jobId });
   },
 
   // The converted file, for writing into the folder from the ask window.
@@ -867,13 +939,13 @@ const windowHandlers = {
   async save({ jobId, format, options }) {
     if (!WINDOW_FORMATS.includes(format)) throw new JobError("unknown", `Unknown format ${format}`);
     const job = await loadJob(jobId);
-    return runJob({ url: job.url, pageUrl: job.pageUrl, pageTitle: job.pageTitle, format, options: cleanOptions(options), sourceId: jobId, origin: "editor" });
+    return runJob({ url: job.url, original: job.original, pageUrl: job.pageUrl, pageTitle: job.pageTitle, format, options: cleanOptions(options), sourceId: jobId, origin: "editor" });
   },
 
   // Copy failed: save the same image as PNG the usual way instead.
   async savePng({ jobId, options }) {
     const job = await loadJob(jobId);
-    return runJob({ url: job.url, pageUrl: job.pageUrl, pageTitle: job.pageTitle, format: "png", options: cleanOptions(options), sourceId: jobId });
+    return runJob({ url: job.url, original: job.original, pageUrl: job.pageUrl, pageTitle: job.pageTitle, format: "png", options: cleanOptions(options), sourceId: jobId });
   },
 
   // The window's job, for windows that open before anything was converted.

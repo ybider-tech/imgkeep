@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "İzin verilmedi. Hiçbir şey kaydedilmedi."
   },
+  "askGoogleTitle": {
+    "message": "Görsel tam boyutlu kaydedilsin mi?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Görseller yalnızca küçük bir kopya gösterir. Bu Google sayfasını okumasına izin verirseniz Imgkeep tam boyutlu görseli bulabilir. Yalnızca görselin nerede olduğunu okur ve sayfada hiçbir şeyi değiştirmez."
+  },
+  "askGoogleAllowPage": {
+    "message": "İzin ver ve tam boyutlu kaydet"
+  },
+  "askGoogleSiteBody": {
+    "message": "Tam boyutlu görsel $HOST$ üzerinde ve bu site, siz izin vermeden diğer sitelerin görsellerini almasına izin vermiyor. Google Görseller'deki görseller pek çok web sitesinden gelir; bu yüzden tüm web sitelerine izin verirseniz Imgkeep'in bir daha sormasına gerek kalmaz.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Tarayıcınız, bunun Imgkeep'in tüm web sitelerindeki verileri okumasına ve değiştirmesine izin verdiğini söyleyecek. Imgkeep bunu yalnızca kaydetmeyi seçtiğiniz görselleri almak için kullanır. Bunu istediğiniz zaman Seçenekler'den kaldırabilirsiniz."
+  },
+  "askGoogleAllowAll": {
+    "message": "Tüm web sitelerine izin ver"
+  },
+  "askGoogleSmall": {
+    "message": "Küçük kopyayı kaydet"
+  },
+  "askGoogleSmallNote": {
+    "message": "Küçük kopyayı kaydederseniz Imgkeep bir daha sormaz. Daha sonra tam boyutlu görseller almak için Seçenekler'de “Tam boyutlu sürümü kaydet” ayarını açın."
+  },
   "askSaveOriginal": {
     "message": "Bunun yerine özgün biçimde kaydet"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Kaldır"
+  },
+  "optAllWebsites": {
+    "message": "Tüm web siteleri"
   },
   "optRemoveAccess": {
     "message": "$SITE$ için erişimi kaldır",

@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Dostop ni bil dovoljen. Nič ni bilo shranjeno."
   },
+  "askGoogleTitle": {
+    "message": "Želite shraniti sliko v polni velikosti?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Slike prikažejo le majhno kopijo. Imgkeep lahko najde sliko v polni velikosti, če mu dovolite prebrati to Googlovo stran. Prebere le, kje je slika, in na strani ničesar ne spremeni."
+  },
+  "askGoogleAllowPage": {
+    "message": "Dovoli in shrani v polni velikosti"
+  },
+  "askGoogleSiteBody": {
+    "message": "Slika v polni velikosti je na $HOST$, ki drugim spletnim mestom brez vašega dovoljenja ne dovoli prenašati svojih slik. Slike v Google Slikah prihajajo z mnogih spletnih mest, zato Imgkeepu ne bo treba več spraševati, če dovolite vsa spletna mesta.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Brskalnik bo navedel, da to Imgkeepu omogoča branje in spreminjanje podatkov na vseh spletnih mestih. Imgkeep to uporablja le za prenos slik, ki jih izberete za shranjevanje. To lahko kadar koli odstranite v Možnostih."
+  },
+  "askGoogleAllowAll": {
+    "message": "Dovoli vsa spletna mesta"
+  },
+  "askGoogleSmall": {
+    "message": "Shrani majhno kopijo"
+  },
+  "askGoogleSmallNote": {
+    "message": "Če shranite majhno kopijo, Imgkeep ne bo več spraševal. Če želite pozneje slike v polni velikosti, v Možnostih vklopite »Shrani različico v polni velikosti«."
+  },
   "askSaveOriginal": {
     "message": "Shrani v izvirnem formatu"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Odstrani"
+  },
+  "optAllWebsites": {
+    "message": "Vsa spletna mesta"
   },
   "optRemoveAccess": {
     "message": "Odstrani dostop do $SITE$",

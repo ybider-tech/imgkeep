@@ -110,6 +110,53 @@ test("a layer over the whole page (a sign-in wall) means: don't guess, list what
   await page.close();
 });
 
+// 0.16.0: pages drawn on a <canvas> (PDF viewers, e-magazines, flipbooks) have no image address to save.
+const pixel = (dataUrl, page) =>
+  page.evaluate(async (u) => {
+    const bmp = await createImageBitmap(await (await fetch(u)).blob());
+    const c = new OffscreenCanvas(bmp.width, bmp.height);
+    const g = c.getContext("2d");
+    g.drawImage(bmp, 0, 0);
+    return { size: `${bmp.width}x${bmp.height}`, rgb: [...g.getImageData(10, 10, 1, 1).data.slice(0, 3)] };
+  }, dataUrl);
+
+test("a page drawn on a canvas: its pixels, at the canvas's own size, through the text layer over it", async () => {
+  const page = await ctx.context.newPage();
+  await page.goto(`${server.url}/covered/canvas.html`);
+  await page.waitForSelector("body[data-ready]");
+  const box = await page.locator("#drawn").boundingBox();
+  await page.mouse.move(box.x + 200, box.y + 250); // over the text layer, as on a PDF page
+  const r = await page.evaluate(`(${findImageInPage.toString()})(null, true)`);
+  expect(r.found).toMatchObject({ kind: "canvas", width: 400, height: 500 });
+  expect(r.found.url).toMatch(/^data:image\/png;base64,/);
+  expect(await pixel(r.found.url, page)).toEqual({ size: "400x500", rgb: [187, 34, 34] });
+  // The canvas holding another site's picture can't be read, and the blank one has nothing: neither is offered.
+  expect(r.onScreen.map((c) => c.kind)).toEqual(["canvas"]);
+  await page.close();
+});
+
+test("a canvas page bigger than the screen is still the spot (not a layer over the whole page)", async () => {
+  const page = await ctx.context.newPage();
+  await page.goto(`${server.url}/covered/canvas-big.html`);
+  await page.mouse.move(300, 300);
+  const r = await page.evaluate(`(${findImageInPage.toString()})(null, true)`);
+  expect(r.via).toBe("hover");
+  expect(r.found).toMatchObject({ kind: "canvas" });
+  expect((await pixel(r.found.url, page)).size).toBe("1200x1600");
+  await page.close();
+});
+
+test("reading a canvas changes nothing on it", async () => {
+  const page = await ctx.context.newPage();
+  await page.goto(`${server.url}/covered/canvas.html`);
+  await page.waitForSelector("body[data-ready]");
+  const snap = () => page.evaluate(() => document.getElementById("drawn").toDataURL());
+  const before = [await page.content(), await snap()];
+  await page.evaluate(`(${findImageInPage.toString()})()`);
+  expect([await page.content(), await snap()]).toEqual(before);
+  await page.close();
+});
+
 test("the finder only reads: the page is unchanged afterwards", async () => {
   const page = await ctx.context.newPage();
   await page.goto(`${server.url}/covered/instagram.html`);

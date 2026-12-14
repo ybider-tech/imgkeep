@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Prieiga nesuteikta. Nieko neišsaugota."
   },
+  "askGoogleTitle": {
+    "message": "Išsaugoti viso dydžio paveikslėlį?"
+  },
+  "askGooglePageBody": {
+    "message": "„Google“ vaizdai rodo tik mažą kopiją. „Imgkeep“ gali rasti viso dydžio paveikslėlį, jei leisite jam perskaityti šį „Google“ puslapį. Jis perskaito tik tai, kur yra paveikslėlis, ir puslapyje nieko nekeičia."
+  },
+  "askGoogleAllowPage": {
+    "message": "Leisti ir išsaugoti viso dydžio"
+  },
+  "askGoogleSiteBody": {
+    "message": "Viso dydžio paveikslėlis yra svetainėje $HOST$, kuri be jūsų sutikimo neleidžia kitoms svetainėms gauti jos paveikslėlių. „Google“ vaizdų paveikslėliai ateina iš daugybės svetainių, todėl leidus visas svetaines „Imgkeep“ nebereikės klausti dar kartą.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Naršyklė pasakys, kad tai leidžia „Imgkeep“ skaityti ir keisti duomenis visose svetainėse. „Imgkeep“ tai naudoja tik tam, kad gautų paveikslėlius, kuriuos nusprendžiate išsaugoti. Bet kada galite tai pašalinti Parinktyse."
+  },
+  "askGoogleAllowAll": {
+    "message": "Leisti visas svetaines"
+  },
+  "askGoogleSmall": {
+    "message": "Išsaugoti mažą kopiją"
+  },
+  "askGoogleSmallNote": {
+    "message": "Jei išsaugosite mažą kopiją, „Imgkeep“ daugiau nebeklaus. Norėdami vėliau gauti viso dydžio paveikslėlius, Parinktyse įjunkite „Išsaugoti viso dydžio versiją“."
+  },
   "askSaveOriginal": {
     "message": "Išsaugoti originalo formatu"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Pašalinti"
+  },
+  "optAllWebsites": {
+    "message": "Visos svetainės"
   },
   "optRemoveAccess": {
     "message": "Panaikinti prieigą prie $SITE$",

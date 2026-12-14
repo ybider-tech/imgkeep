@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Åtkomst beviljades inte. Inget sparades."
   },
+  "askGoogleTitle": {
+    "message": "Spara bilden i full storlek?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Bilder visar bara en liten kopia. Imgkeep kan hitta bilden i full storlek om du låter det läsa den här Google-sidan. Det läser bara var bilden finns och ändrar ingenting på sidan."
+  },
+  "askGoogleAllowPage": {
+    "message": "Tillåt och spara i full storlek"
+  },
+  "askGoogleSiteBody": {
+    "message": "Bilden i full storlek finns på $HOST$, som inte låter andra webbplatser hämta dess bilder utan ditt godkännande. Bilderna i Google Bilder kommer från många webbplatser, så om du tillåter alla webbplatser behöver Imgkeep inte fråga igen.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Webbläsaren kommer att säga att detta låter Imgkeep läsa och ändra data på alla webbplatser. Imgkeep använder det bara för att hämta bilderna du väljer att spara. Du kan ta bort det när som helst under Alternativ."
+  },
+  "askGoogleAllowAll": {
+    "message": "Tillåt alla webbplatser"
+  },
+  "askGoogleSmall": {
+    "message": "Spara den lilla kopian"
+  },
+  "askGoogleSmallNote": {
+    "message": "Om du sparar den lilla kopian frågar Imgkeep inte igen. Vill du ha bilder i full storlek senare slår du på ”Spara versionen i full storlek” under Alternativ."
+  },
   "askSaveOriginal": {
     "message": "Spara i originalformat i stället"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Ta bort"
+  },
+  "optAllWebsites": {
+    "message": "Alla webbplatser"
   },
   "optRemoveAccess": {
     "message": "Ta bort åtkomst till $SITE$",

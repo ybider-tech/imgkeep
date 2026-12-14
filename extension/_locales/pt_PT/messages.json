@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "O acesso não foi permitido. Nada foi guardado."
   },
+  "askGoogleTitle": {
+    "message": "Guardar a imagem em tamanho original?"
+  },
+  "askGooglePageBody": {
+    "message": "O Google Imagens só mostra uma cópia pequena. O Imgkeep pode encontrar a imagem em tamanho original se o deixar ler esta página do Google. Lê apenas onde está a imagem e não altera nada na página."
+  },
+  "askGoogleAllowPage": {
+    "message": "Permitir e guardar em tamanho original"
+  },
+  "askGoogleSiteBody": {
+    "message": "A imagem em tamanho original está em $HOST$, que não deixa outros sites obter as suas imagens sem a sua autorização. As imagens do Google Imagens vêm de muitos sites, por isso, se permitir todos os sites, o Imgkeep não precisará de voltar a perguntar.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "O navegador dirá que isto permite ao Imgkeep ler e alterar dados em todos os sites. O Imgkeep só o usa para obter as imagens que escolher guardar. Pode remover isto a qualquer momento nas Opções."
+  },
+  "askGoogleAllowAll": {
+    "message": "Permitir todos os sites"
+  },
+  "askGoogleSmall": {
+    "message": "Guardar a cópia pequena"
+  },
+  "askGoogleSmallNote": {
+    "message": "Se guardar a cópia pequena, o Imgkeep não volta a perguntar. Para obter imagens em tamanho original mais tarde, ative «Guardar a versão em tamanho original» nas Opções."
+  },
   "askSaveOriginal": {
     "message": "Guardar no formato original"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Remover"
+  },
+  "optAllWebsites": {
+    "message": "Todos os sites"
   },
   "optRemoveAccess": {
     "message": "Remover acesso a $SITE$",

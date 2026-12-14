@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "未允許存取，沒有儲存任何內容。"
   },
+  "askGoogleTitle": {
+    "message": "要儲存完整尺寸的圖片嗎？"
+  },
+  "askGooglePageBody": {
+    "message": "Google 圖片只顯示小型副本。如果你允許 Imgkeep 讀取這個 Google 頁面，它就能找到完整尺寸的圖片。它只會讀取圖片所在的位置，不會變更頁面上的任何內容。"
+  },
+  "askGoogleAllowPage": {
+    "message": "允許並儲存完整尺寸"
+  },
+  "askGoogleSiteBody": {
+    "message": "完整尺寸的圖片位於 $HOST$，這個網站不允許其他網站在未經你同意下取得它的圖片。Google 圖片中的圖片來自許多網站，所以如果你允許所有網站，Imgkeep 就不必再詢問。",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "瀏覽器會提示這讓 Imgkeep 可以讀取和變更所有網站上的資料。Imgkeep 只用它來取得你選擇儲存的圖片。你可以隨時在選項中移除。"
+  },
+  "askGoogleAllowAll": {
+    "message": "允許所有網站"
+  },
+  "askGoogleSmall": {
+    "message": "儲存小型副本"
+  },
+  "askGoogleSmallNote": {
+    "message": "如果你儲存小型副本，Imgkeep 就不會再詢問。日後想取得完整尺寸的圖片，請在選項中開啟「儲存完整尺寸版本」。"
+  },
   "askSaveOriginal": {
     "message": "改存原始格式"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "移除"
+  },
+  "optAllWebsites": {
+    "message": "所有網站"
   },
   "optRemoveAccess": {
     "message": "移除對 $SITE$ 的存取權",

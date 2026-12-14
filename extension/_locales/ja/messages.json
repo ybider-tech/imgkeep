@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "アクセスが許可されませんでした。何も保存されていません。"
   },
+  "askGoogleTitle": {
+    "message": "フルサイズの画像を保存しますか？"
+  },
+  "askGooglePageBody": {
+    "message": "Google 画像検索に表示されるのは小さなコピーだけです。この Google のページを読み取ることを許可すると、Imgkeep がフルサイズの画像を見つけます。読み取るのは画像の場所だけで、ページは何も変更しません。"
+  },
+  "askGoogleAllowPage": {
+    "message": "許可してフルサイズで保存"
+  },
+  "askGoogleSiteBody": {
+    "message": "フルサイズの画像は $HOST$ にあり、このサイトはあなたの許可がないと他のサイトに画像を取得させません。Google 画像検索の画像はさまざまなサイトから来ているため、すべてのサイトを許可すると、Imgkeep が再び確認する必要はなくなります。",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "ブラウザには、Imgkeep がすべてのサイトのデータを読み取り、変更できるようになると表示されます。Imgkeep がこれを使うのは、保存すると選んだ画像を取得するときだけです。オプションからいつでも削除できます。"
+  },
+  "askGoogleAllowAll": {
+    "message": "すべてのサイトを許可"
+  },
+  "askGoogleSmall": {
+    "message": "小さなコピーを保存"
+  },
+  "askGoogleSmallNote": {
+    "message": "小さなコピーを保存すると、Imgkeep は今後確認しません。後でフルサイズの画像が欲しくなったら、オプションで「フルサイズ版を保存する」をオンにしてください。"
+  },
   "askSaveOriginal": {
     "message": "代わりに元の形式で保存"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "削除"
+  },
+  "optAllWebsites": {
+    "message": "すべてのサイト"
   },
   "optRemoveAccess": {
     "message": "$SITE$ へのアクセスを削除",

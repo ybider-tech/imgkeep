@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "መዳረሻ አልተፈቀደም። ምንም አልተቀመጠም።"
   },
+  "askGoogleTitle": {
+    "message": "ሙሉ መጠን ያለውን ምስል ይቀመጥ?"
+  },
+  "askGooglePageBody": {
+    "message": "Google ምስሎች የሚያሳየው ትንሽ ቅጂ ብቻ ነው። ይህን የGoogle ገጽ እንዲያነብ ከፈቀዱ Imgkeep ሙሉ መጠን ያለውን ምስል ማግኘት ይችላል። የሚያነበው ምስሉ ያለበትን ቦታ ብቻ ነው፣ በገጹ ላይ ምንም አይቀይርም።"
+  },
+  "askGoogleAllowPage": {
+    "message": "ፍቀድ እና ሙሉ መጠኑን አስቀምጥ"
+  },
+  "askGoogleSiteBody": {
+    "message": "ሙሉ መጠን ያለው ምስል በ$HOST$ ላይ ነው፣ ይህም ሌሎች ጣቢያዎች ምስሎቹን ያለ እርስዎ ፈቃድ እንዲያመጡ አይፈቅድም። በGoogle ምስሎች ላይ ያሉ ምስሎች ከብዙ ድር ጣቢያዎች ይመጣሉ፣ ስለዚህ ሁሉንም ድር ጣቢያዎች ከፈቀዱ Imgkeep እንደገና መጠየቅ አያስፈልገውም።",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "አሳሽዎ ይህ Imgkeep በሁሉም ድር ጣቢያዎች ላይ ውሂብ እንዲያነብ እና እንዲቀይር ያስችለዋል ይላል። Imgkeep የሚጠቀምበት ለማስቀመጥ የመረጧቸውን ምስሎች ለማምጣት ብቻ ነው። በማንኛውም ጊዜ በአማራጮች ውስጥ ማስወገድ ይችላሉ።"
+  },
+  "askGoogleAllowAll": {
+    "message": "ሁሉንም ድር ጣቢያዎች ፍቀድ"
+  },
+  "askGoogleSmall": {
+    "message": "ትንሹን ቅጂ አስቀምጥ"
+  },
+  "askGoogleSmallNote": {
+    "message": "ትንሹን ቅጂ ካስቀመጡ Imgkeep እንደገና አይጠይቅም። በኋላ ሙሉ መጠን ያላቸውን ምስሎች ለማግኘት በአማራጮች ውስጥ «ሙሉ መጠን ያለውን ስሪት አስቀምጥ»ን ያብሩ።"
+  },
   "askSaveOriginal": {
     "message": "በምትኩ ዋናውን ፎርማት ያስቀምጡ"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "አስወግድ"
+  },
+  "optAllWebsites": {
+    "message": "ሁሉም ድር ጣቢያዎች"
   },
   "optRemoveAccess": {
     "message": "ለ$SITE$ የተሰጠውን ፈቃድ አስወግድ",

@@ -91,6 +91,21 @@ test("Alt+S over an image: saved straight away, in the format used last", async 
   await saved("wide\\.jpg$");
 });
 
+test("Alt+S over a page drawn on a canvas (0.16.0): its pixels, saved like any image", async () => {
+  const page = await ctx.context.newPage();
+  await page.goto(`${server.url}/covered/canvas-big.html`);
+  await page.mouse.move(300, 300);
+  const found = (await page.evaluate(`(${findImageInPage.toString()})(null, true)`)).found;
+  await page.close();
+  expect(found).toMatchObject({ kind: "canvas" });
+  await ctx.sw.evaluate(() => chrome.storage.local.set({ lastFormat: "jpg" }));
+  await withFinderResult({ found, onScreen: [found] }, async () => {
+    const result = await ctx.sw.evaluate((u) => globalThis.imgkeepSaveFromPage(1, u, true), `${server.url}/covered/canvas-big.html`);
+    expect(result).toMatchObject({ ok: true, width: 1200, height: 1600, mime: "image/jpeg" });
+  });
+  await saved("\\.jpg$");
+});
+
 test("Alt+S with no format used yet: PNG", async () => {
   const found = { url: `${server.url}/photo.jpg`, kind: "img", width: 300, height: 200 };
   await ctx.sw.evaluate(() => chrome.storage.local.remove("lastFormat"));

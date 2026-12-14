@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Accesul nu a fost permis. Nu s-a salvat nimic."
   },
+  "askGoogleTitle": {
+    "message": "Salvezi imaginea la dimensiune completă?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Imagini arată doar o copie mică. Imgkeep poate găsi imaginea la dimensiune completă dacă îl lași să citească această pagină Google. Citește doar unde se află imaginea și nu schimbă nimic pe pagină."
+  },
+  "askGoogleAllowPage": {
+    "message": "Permite și salvează la dimensiune completă"
+  },
+  "askGoogleSiteBody": {
+    "message": "Imaginea la dimensiune completă este pe $HOST$, care nu lasă alte site-uri să-i preia imaginile fără acordul tău. Imaginile din Google Imagini vin de pe multe site-uri, așa că, dacă permiți toate site-urile, Imgkeep nu va mai trebui să întrebe.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Browserul va spune că astfel Imgkeep poate citi și modifica date pe toate site-urile. Imgkeep îl folosește doar ca să preia imaginile pe care alegi să le salvezi. Poți elimina oricând acest acces din Opțiuni."
+  },
+  "askGoogleAllowAll": {
+    "message": "Permite toate site-urile"
+  },
+  "askGoogleSmall": {
+    "message": "Salvează copia mică"
+  },
+  "askGoogleSmallNote": {
+    "message": "Dacă salvezi copia mică, Imgkeep nu va mai întreba. Ca să primești mai târziu imagini la dimensiune completă, activează „Salvează versiunea la dimensiune completă” în Opțiuni."
+  },
   "askSaveOriginal": {
     "message": "Salvează în formatul original"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Retrage"
+  },
+  "optAllWebsites": {
+    "message": "Toate site-urile"
   },
   "optRemoveAccess": {
     "message": "Retrage accesul la $SITE$",

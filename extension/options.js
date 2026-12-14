@@ -55,12 +55,16 @@ async function renderSites() {
   const { origins = [] } = await chrome.permissions.getAll();
   const list = $("sites");
   list.replaceChildren();
-  for (const origin of origins.sort()) {
-    const label = origin.replace(/\/\*$/, "");
+  // All websites (allowed for Google Images' full-size pictures, since 0.16.0) is one entry for http and https.
+  const ALL = chrome.runtime.getManifest().optional_host_permissions || [];
+  const entries = origins.some((o) => ALL.includes(o)) ? [ALL, ...origins.filter((o) => !ALL.includes(o)).sort().map((o) => [o])] : origins.sort().map((o) => [o]);
+  for (const group of entries) {
+    const origin = group[0];
+    const label = group === ALL ? t("optAllWebsites") : origin.replace(/\/\*$/, "");
     const remove = Object.assign(document.createElement("button"), { type: "button", textContent: t("optRemove") });
     remove.setAttribute("aria-label", t("optRemoveAccess", [label]));
     remove.addEventListener("click", async () => {
-      await chrome.permissions.remove({ origins: [origin] });
+      await chrome.permissions.remove({ origins: group.filter((o) => origins.includes(o)) });
       renderSites();
     });
     const name = Object.assign(document.createElement("span"), { className: "mono", textContent: label });
@@ -139,7 +143,11 @@ async function init() {
   });
 
   $("originalSize").checked = s.originalSize === true;
-  $("originalSize").addEventListener("change", (e) => save({ originalSize: e.target.checked }));
+  $("originalSize").addEventListener("change", (e) => {
+    save({ originalSize: e.target.checked });
+    // Turning it on also brings back Google Images' question (after "Save the small copy"; since 0.16.0).
+    if (e.target.checked) chrome.storage.local.remove("googleSmall").catch(() => {});
+  });
 
   $("usageCounts").checked = s.usageCounts !== false && (await countsAllowed());
   $("usageCounts").addEventListener("change", async (e) => {

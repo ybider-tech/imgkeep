@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Nie przyznano dostępu. Nic nie zostało zapisane."
   },
+  "askGoogleTitle": {
+    "message": "Zapisać obraz w pełnym rozmiarze?"
+  },
+  "askGooglePageBody": {
+    "message": "Grafika Google pokazuje tylko małą kopię. Imgkeep może znaleźć obraz w pełnym rozmiarze, jeśli pozwolisz mu odczytać tę stronę Google. Odczytuje tylko, gdzie jest obraz, i niczego na stronie nie zmienia."
+  },
+  "askGoogleAllowPage": {
+    "message": "Zezwól i zapisz w pełnym rozmiarze"
+  },
+  "askGoogleSiteBody": {
+    "message": "Obraz w pełnym rozmiarze jest na $HOST$, która bez Twojej zgody nie pozwala innym witrynom pobierać swoich obrazów. Obrazy w Grafice Google pochodzą z wielu witryn, więc jeśli zezwolisz na wszystkie witryny, Imgkeep nie będzie musiał pytać ponownie.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Przeglądarka powie, że to pozwala Imgkeep odczytywać i zmieniać dane na wszystkich witrynach. Imgkeep używa tego tylko do pobierania obrazów, które zdecydujesz się zapisać. Możesz to usunąć w każdej chwili w Opcjach."
+  },
+  "askGoogleAllowAll": {
+    "message": "Zezwól na wszystkie witryny"
+  },
+  "askGoogleSmall": {
+    "message": "Zapisz małą kopię"
+  },
+  "askGoogleSmallNote": {
+    "message": "Jeśli zapiszesz małą kopię, Imgkeep nie zapyta ponownie. Aby później dostawać obrazy w pełnym rozmiarze, włącz w Opcjach „Zapisuj wersję w pełnym rozmiarze”."
+  },
   "askSaveOriginal": {
     "message": "Zapisz w oryginalnym formacie"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Usuń"
+  },
+  "optAllWebsites": {
+    "message": "Wszystkie witryny"
   },
   "optRemoveAccess": {
     "message": "Usuń dostęp do $SITE$",

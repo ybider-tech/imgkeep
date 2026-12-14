@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "L'accès n'a pas été autorisé. Rien n'a été enregistré."
   },
+  "askGoogleTitle": {
+    "message": "Enregistrer l'image en taille réelle ?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Images n'affiche qu'une petite copie. Imgkeep peut trouver l'image en taille réelle si vous le laissez lire cette page Google. Il lit seulement où se trouve l'image et ne change rien à la page."
+  },
+  "askGoogleAllowPage": {
+    "message": "Autoriser et enregistrer en taille réelle"
+  },
+  "askGoogleSiteBody": {
+    "message": "L'image en taille réelle se trouve sur $HOST$, qui ne laisse pas d'autres sites récupérer ses images sans votre accord. Les images de Google Images viennent de nombreux sites, donc si vous autorisez tous les sites, Imgkeep n'aura plus besoin de demander.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Votre navigateur dira que cela permet à Imgkeep de lire et modifier les données de tous les sites. Imgkeep s'en sert uniquement pour récupérer les images que vous choisissez d'enregistrer. Vous pouvez le retirer à tout moment dans les Options."
+  },
+  "askGoogleAllowAll": {
+    "message": "Autoriser tous les sites"
+  },
+  "askGoogleSmall": {
+    "message": "Enregistrer la petite copie"
+  },
+  "askGoogleSmallNote": {
+    "message": "Si vous enregistrez la petite copie, Imgkeep ne demandera plus. Pour obtenir plus tard les images en taille réelle, activez « Enregistrer la version en taille réelle » dans les Options."
+  },
   "askSaveOriginal": {
     "message": "Enregistrer au format d'origine"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Retirer"
+  },
+  "optAllWebsites": {
+    "message": "Tous les sites"
   },
   "optRemoveAccess": {
     "message": "Retirer l'accès à $SITE$",

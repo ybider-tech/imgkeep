@@ -37,6 +37,29 @@ export function findImageInPage(linkUrl, exact = false) {
   const visible = (r) =>
     r.width >= MIN && r.height >= MIN && r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth;
 
+  // A <canvas> as an image (since 0.16.0): PDF viewers, e-magazines and flipbooks draw their pages on one,
+  // so there is no image address to save. Its pixels as a data: URL, PNG (JPEG when the PNG is very large),
+  // or "" when the browser won't let them be read (pictures from other sites drawn on it), when it's blank
+  // (a 3D canvas that doesn't keep its picture) or when it's too big. Reading never changes the canvas.
+  let canvasBudget = 6e6; // characters of data: URLs in all, so the found images fit Imgkeep's window storage
+  const canvasUrl = (c) => {
+    if (!c.width || !c.height || c.width * c.height > 25e6 || canvasBudget <= 0) return "";
+    try {
+      const probe = document.createElement("canvas");
+      probe.width = probe.height = 8;
+      const g = probe.getContext("2d");
+      g.drawImage(c, 0, 0, 8, 8);
+      if (!g.getImageData(0, 0, 8, 8).data.some((v, i) => i % 4 === 3 && v > 0)) return "";
+      let url = c.toDataURL("image/png");
+      if (url.length > 4e6) url = c.toDataURL("image/jpeg", 0.92);
+      if (!url.startsWith("data:image/") || url.length > canvasBudget) return "";
+      canvasBudget -= url.length;
+      return url;
+    } catch {
+      return ""; // SecurityError: the canvas holds pictures from other sites
+    }
+  };
+
   // Every image-like thing on screen: <img>, <video poster>, and elements with a background image.
   const candidates = [];
   for (const img of document.images) {
@@ -54,6 +77,19 @@ export function findImageInPage(linkUrl, exact = false) {
     const r = el.getBoundingClientRect();
     if (visible(r)) candidates.push({ url, rect: r, kind: "background", el });
   }
+  // Canvases on screen, the one under the pointer first, then biggest first: only those are read.
+  // (A PDF viewer's text layer sits over its canvas, so the hovered element is beside it, not inside it.)
+  const pr = [...document.querySelectorAll(":hover")].pop()?.getBoundingClientRect();
+  const overPointer = (r) => (pr ? Math.max(0, Math.min(r.right, pr.right) - Math.max(r.left, pr.left)) * Math.max(0, Math.min(r.bottom, pr.bottom) - Math.max(r.top, pr.top)) : 0);
+  const canvases = [...document.querySelectorAll("canvas")]
+    .map((el) => ({ el, rect: el.getBoundingClientRect() }))
+    .filter((c) => visible(c.rect))
+    .sort((a, b) => overPointer(b.rect) - overPointer(a.rect) || b.rect.width * b.rect.height - a.rect.width * a.rect.height)
+    .slice(0, 4);
+  for (const c of canvases) {
+    const url = canvasUrl(c.el);
+    if (url) candidates.push({ url, rect: c.rect, kind: "canvas", el: c.el });
+  }
 
   // Where was the right-click? Without a link, the deepest hovered element is the best guess left,
   // and only a guess: the pointer may have moved up to a menu's length since (REACH, CSS pixels).
@@ -61,7 +97,14 @@ export function findImageInPage(linkUrl, exact = false) {
   // backdrop), doesn't tell us the spot: then the picker takes over.
   const last = [...document.querySelectorAll(":hover")].pop();
   const lr = last?.getBoundingClientRect();
-  const tooBig = lr && lr.width * lr.height > 0.6 * innerWidth * innerHeight;
+  // A picture bigger than the screen (a PDF page, a photo opened large) is still the spot: the hovered element
+  // is the picture, or a box that sits right on it (IoU over 0.9).
+  const iou = (a, b) => {
+    const i = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+    return i / (a.width * a.height + b.width * b.height - i);
+  };
+  const onPicture = lr && candidates.some((c) => c.el === last || iou(c.rect, lr) > 0.9);
+  const tooBig = lr && lr.width * lr.height > 0.6 * innerWidth * innerHeight && !onPicture;
   const hovered = last && last !== document.documentElement && last !== document.body && !tooBig ? last : null;
 
   const area = (r) => r.width * r.height;

@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "ઍક્સેસની મંજૂરી મળી નથી. કંઈ સાચવ્યું નથી."
   },
+  "askGoogleTitle": {
+    "message": "પૂર્ણ કદની છબી સાચવવી છે?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Images માત્ર નાની નકલ બતાવે છે. તમે આ Google પેજ વાંચવા દો તો Imgkeep પૂર્ણ કદની છબી શોધી શકે છે. તે માત્ર છબી ક્યાં છે તે વાંચે છે અને પેજ પર કંઈ બદલતું નથી."
+  },
+  "askGoogleAllowPage": {
+    "message": "મંજૂરી આપો અને પૂર્ણ કદમાં સાચવો"
+  },
+  "askGoogleSiteBody": {
+    "message": "પૂર્ણ કદની છબી $HOST$ પર છે, જે તમારી મંજૂરી વિના બીજી સાઇટ્સને તેની છબીઓ લેવા દેતી નથી. Google Images પરની છબીઓ ઘણી વેબસાઇટ્સમાંથી આવે છે, તેથી તમે બધી વેબસાઇટ્સને મંજૂરી આપો તો Imgkeep ને ફરી પૂછવાની જરૂર નહીં પડે.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "તમારું બ્રાઉઝર કહેશે કે આનાથી Imgkeep બધી વેબસાઇટ્સ પર ડેટા વાંચી અને બદલી શકે છે. Imgkeep તેનો ઉપયોગ માત્ર તમે સાચવવા પસંદ કરો તે છબીઓ લાવવા માટે કરે છે. તમે તેને ગમે ત્યારે વિકલ્પોમાંથી દૂર કરી શકો છો."
+  },
+  "askGoogleAllowAll": {
+    "message": "બધી વેબસાઇટ્સને મંજૂરી આપો"
+  },
+  "askGoogleSmall": {
+    "message": "નાની નકલ સાચવો"
+  },
+  "askGoogleSmallNote": {
+    "message": "તમે નાની નકલ સાચવો તો Imgkeep ફરી પૂછશે નહીં. પછીથી પૂર્ણ કદની છબીઓ મેળવવા માટે વિકલ્પોમાં “પૂર્ણ કદનું સંસ્કરણ સાચવો” ચાલુ કરો."
+  },
   "askSaveOriginal": {
     "message": "તેના બદલે મૂળ ફોર્મેટમાં સાચવો"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "દૂર કરો"
+  },
+  "optAllWebsites": {
+    "message": "બધી વેબસાઇટ્સ"
   },
   "optRemoveAccess": {
     "message": "$SITE$ માટેની મંજૂરી દૂર કરો",

@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Der Zugriff wurde nicht erlaubt. Nichts wurde gespeichert."
   },
+  "askGoogleTitle": {
+    "message": "Bild in voller Größe speichern?"
+  },
+  "askGooglePageBody": {
+    "message": "Die Google Bildersuche zeigt nur eine kleine Kopie. Imgkeep kann das Bild in voller Größe finden, wenn du es diese Google-Seite lesen lässt. Es liest nur, wo das Bild liegt, und ändert nichts an der Seite."
+  },
+  "askGoogleAllowPage": {
+    "message": "Erlauben und in voller Größe speichern"
+  },
+  "askGoogleSiteBody": {
+    "message": "Das Bild in voller Größe liegt auf $HOST$, und die Website lässt andere Websites ihre Bilder nur mit deiner Zustimmung abrufen. Bilder in der Google Bildersuche stammen von vielen Websites. Wenn du alle Websites erlaubst, muss Imgkeep also nicht noch einmal fragen.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Dein Browser wird sagen, dass Imgkeep damit Daten auf allen Websites lesen und ändern kann. Imgkeep nutzt das nur, um die Bilder abzurufen, die du speichern willst. Du kannst das jederzeit in den Optionen entfernen."
+  },
+  "askGoogleAllowAll": {
+    "message": "Alle Websites erlauben"
+  },
+  "askGoogleSmall": {
+    "message": "Kleine Kopie speichern"
+  },
+  "askGoogleSmallNote": {
+    "message": "Wenn du die kleine Kopie speicherst, fragt Imgkeep nicht noch einmal. Für Bilder in voller Größe schalte später in den Optionen „Version in voller Größe speichern“ ein."
+  },
   "askSaveOriginal": {
     "message": "Stattdessen im Originalformat speichern"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Entfernen"
+  },
+  "optAllWebsites": {
+    "message": "Alle Websites"
   },
   "optRemoveAccess": {
     "message": "Zugriff auf $SITE$ entfernen",

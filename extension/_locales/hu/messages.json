@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Az engedély nem lett megadva. Semmi nem lett mentve."
   },
+  "askGoogleTitle": {
+    "message": "Mented a képet teljes méretben?"
+  },
+  "askGooglePageBody": {
+    "message": "A Google Képek csak egy kis másolatot mutat. Az Imgkeep megtalálja a teljes méretű képet, ha engeded, hogy elolvassa ezt a Google-oldalt. Csak azt olvassa ki, hol van a kép, és semmit nem változtat az oldalon."
+  },
+  "askGoogleAllowPage": {
+    "message": "Engedélyezés és mentés teljes méretben"
+  },
+  "askGoogleSiteBody": {
+    "message": "A teljes méretű kép a(z) $HOST$ webhelyen van, amely a te engedélyed nélkül nem engedi, hogy más webhelyek letöltsék a képeit. A Google Képek képei sok webhelyről származnak, így ha az összes webhelyet engedélyezed, az Imgkeepnek nem kell újra kérdeznie.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "A böngésző azt fogja írni, hogy így az Imgkeep minden webhelyen olvashat és módosíthat adatokat. Az Imgkeep csak arra használja, hogy letöltse a mentésre kiválasztott képeket. Bármikor eltávolíthatod a Beállításokban."
+  },
+  "askGoogleAllowAll": {
+    "message": "Az összes webhely engedélyezése"
+  },
+  "askGoogleSmall": {
+    "message": "A kis másolat mentése"
+  },
+  "askGoogleSmallNote": {
+    "message": "Ha a kis másolatot mented, az Imgkeep nem kérdez újra. Ha később teljes méretű képeket szeretnél, kapcsold be a Beállításokban ezt: „A teljes méretű változat mentése”."
+  },
   "askSaveOriginal": {
     "message": "Mentés eredeti formátumban"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Eltávolítás"
+  },
+  "optAllWebsites": {
+    "message": "Összes webhely"
   },
   "optRemoveAccess": {
     "message": "Hozzáférés eltávolítása ehhez: $SITE$",

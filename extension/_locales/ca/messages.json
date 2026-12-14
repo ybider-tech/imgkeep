@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "No s'ha permès l'accés. No s'ha desat res."
   },
+  "askGoogleTitle": {
+    "message": "Vols desar la imatge a mida completa?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Imatges només mostra una còpia petita. Imgkeep pot trobar la imatge a mida completa si li deixes llegir aquesta pàgina de Google. Només llegeix on és la imatge i no canvia res de la pàgina."
+  },
+  "askGoogleAllowPage": {
+    "message": "Permet i desa a mida completa"
+  },
+  "askGoogleSiteBody": {
+    "message": "La imatge a mida completa és a $HOST$, que no deixa que altres llocs n'obtinguin les imatges sense el teu permís. Les imatges de Google Imatges vénen de molts llocs web, així que si permets tots els llocs web, Imgkeep no t'ho haurà de tornar a preguntar.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "El navegador et dirà que això permet a Imgkeep llegir i canviar dades a tots els llocs web. Imgkeep només ho fa servir per obtenir les imatges que tries desar. Ho pots treure quan vulguis a Opcions."
+  },
+  "askGoogleAllowAll": {
+    "message": "Permet tots els llocs web"
+  },
+  "askGoogleSmall": {
+    "message": "Desa la còpia petita"
+  },
+  "askGoogleSmallNote": {
+    "message": "Si deses la còpia petita, Imgkeep no t'ho tornarà a preguntar. Per obtenir imatges a mida completa més endavant, activa «Desa la versió a mida completa» a Opcions."
+  },
   "askSaveOriginal": {
     "message": "Desa en el format original"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Treu"
+  },
+  "optAllWebsites": {
+    "message": "Tots els llocs web"
   },
   "optRemoveAccess": {
     "message": "Treu l'accés a $SITE$",

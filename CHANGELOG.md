@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.16.0 — unreleased
+
+- **Google Images: the full-size picture.** The results grid shows Google's small copies (on encrypted-tbn0.gstatic.com, or inside the page as data: URLs). A store review said Imgkeep didn't save Google Images results at full size. Google's page lists, per result ID (`data-docid`), the small copy and then the full-size picture's address: `lib/google-images.js` reads it there, once, when a small copy from a Google search page is saved (by result ID, or by the copy's own `tbn:` ID for the preview panel), and the save tries that picture first, falling back to the small copy (the existing `original` path in `offscreen.js`), whatever the "Original size" setting is. Checked live: 100 of 100 results that load with the page ("red fox", "sourdough bread"); results Google loads later while scrolling aren't in the page, so those stay small copies, with no question.
+  - Two questions, each with **Save the small copy** next to it (remembered as `googleSmall`, so Imgkeep stops asking; turning on Options → Save the full-size version clears it): reading the Google page (`scripting` + that Google site), and, when the picture's website blocks requests from other sites, access to **all websites** (the manifest's existing optional `http://*/*`, `https://*/*`; Google's pictures come from anywhere) or **just that site**. In a live sample 14 of 40 picture websites allowed the request without access; a 404 or other failure isn't a question, it's the small copy.
+  - Original format downloads the full-size picture itself through the browser's downloads (no website blocks that). More options, Copy as PNG and Get colour palette from the menu get it when Imgkeep may already read the page (no question there).
+  - Options → Sites you've allowed shows all-websites access as one **All websites** entry.
+  - Counts: `google_full_size`, `google_asked_page`, `google_asked_site`, `google_small`.
+- **Pages drawn on a canvas** (PDF viewers, online magazines, flipbooks), where there is no image to right-click. A user uninstalled after Imgkeep did nothing on an e-magazine drawn by PDF.js. Find image here, Alt+S and the toolbar button now also read `<canvas>` elements on screen (`toDataURL`; PNG, JPEG when the PNG would be over ~4 MB; at most four, nearest the pointer first, ~6 MB in all so a picker fits the window storage). Canvases the browser won't let anyone read (pictures from other sites drawn on them), blank ones (3D canvases that don't keep their picture) and huge ones (over 25 megapixels) are skipped. A picture bigger than the screen (a PDF page) no longer counts as a layer over the whole page. Checked live on that magazine: Alt+S saves the page as 1152×1490. Count: `canvas_found`.
+- Privacy policy (`extension/PRIVACY.md`, `site/privacy.html`, dated 7 December 2026) and `PERMISSIONS.md`: reading the Google page, all-websites access, canvases and the new counts. **Announce and publish the privacy page before this release.**
+- New text (`askGoogle…`, `optAllWebsites`) in all 50 languages, translated in-session and recorded in the lock.
+- Tests: `tests/google-images.spec.mjs` (the lookup on a page laid out like Google's, the questions, Save the small copy, Original format, More options), canvas cases in `tests/find.spec.mjs` and `tests/shortcut.spec.mjs`.
+
 ## 0.15.2 — 2026-11-26
 
 Store listing only: no change to what the extension does. Chosen from Search Console, Google Trends and the three stores' search results and suggestions (`store/listing-keywords-report.md`, 2026-11-26).

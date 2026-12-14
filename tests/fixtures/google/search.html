@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>fox - Google Search</title>
+<style>img{width:150px;height:150px;display:block}</style>
+<!-- 0.16.0: laid out like Google Images' results grid. Each result has an ID (data-docid); the page's data lists,
+     per ID, Google's small copy and then the full-size picture, with addresses written as JSON strings. -->
+<div data-docid="AbC-1"><div role="button"><img id="inpage" alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="></div></div>
+<div data-docid="XyZ_2"><div role="button"><img id="served" alt="" src="../photo.jpg"></div></div>
+<div data-docid="Late3"><div role="button"><img id="later" alt="" src="../wide.webp"></div></div>
+<script>
+  // Not a result entry (no small copy after the ID): skipped.
+  var other = [2,"AbC-1",["https://example.com/not-a-copy"]];
+  var data = {"a":[1,"AbC-1",["https://encrypted-tbn0.gstatic.com/images?q\u003dtbn:ANd9GcAAA\u0026s\u003d10",150,150],["https://photos.example.com/full/fox.jpg?size\u003dlarge\u0026v\u003d2",1600,1200],null,0]};
+</script>
+<script>
+  var more = [[0,"XyZ_2",["https://encrypted-tbn0.gstatic.com/images?q\u003dtbn:ANd9GcBBB\u0026s\u003d10",100,80],["https://cdn.example.org/bread.webp",1400,900]],
+              [0,"Pnl4",["https://encrypted-tbn0.gstatic.com/images?q\u003dtbn:ANd9GcCCC\u0026s\u003d10",10,10],["https://example.net/panel.png",600,500]]];
+</script>

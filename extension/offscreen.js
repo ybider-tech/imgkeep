@@ -51,23 +51,29 @@ function forget(map, jobId) {
 // the browser can open. Anything else (blocked, not found, a web page, a broken file) → null, and the image
 // that was clicked is used as before, with no question and no error.
 async function fetchOriginal(url) {
+  return (await tryOriginal(url)).blob;
+}
+
+// → { blob } or { code }: why the full-size file couldn't be had ("blocked": the site doesn't let other sites
+// fetch it, which access to that site fixes; since 0.16.0, for Google Images).
+async function tryOriginal(url) {
   try {
     const blob = await fetchImage(url);
-    if (!EXT_BY_TYPE[typeFromBytes(new Uint8Array(await blob.slice(0, 16).arrayBuffer()))]) return null;
+    if (!EXT_BY_TYPE[typeFromBytes(new Uint8Array(await blob.slice(0, 16).arrayBuffer()))]) return { blob: null, code: "decode" };
     const bitmap = await createImageBitmap(blob);
     bitmap.close();
-    return blob;
-  } catch {
-    return null;
+    return { blob };
+  } catch (e) {
+    return { blob: null, code: e.code || "decode" };
   }
 }
 
-// → { blob, fromOriginal }. `original`: the full-size file's address, tried first (see fetchOriginal).
+// → { blob, fromOriginal, originalCode }. `original`: the full-size file's address, tried first (see tryOriginal).
 async function sourceFor(jobId, url, original) {
   const cached = sources.get(jobId);
   if (cached?.url === url && cached.original === (original || null)) return cached;
-  const fromOriginal = original ? await fetchOriginal(original) : null;
-  const entry = { url, original: original || null, blob: fromOriginal || (await fetchImage(url)), fromOriginal: Boolean(fromOriginal) };
+  const tried = original ? await tryOriginal(original) : { blob: null };
+  const entry = { url, original: original || null, blob: tried.blob || (await fetchImage(url)), fromOriginal: Boolean(tried.blob), originalCode: tried.code || null };
   remember(sources, jobId, entry);
   return entry;
 }
@@ -208,6 +214,15 @@ const handlers = {
 
   // "Original format" with "Original size" on: the full-size file, exactly as the site sends it, held like a
   // converted file until it's saved. → { ext, url } or { found: false } (then the clicked image is saved as before).
+  // Google Images (0.16.0): fetch a save's image ahead of converting it, trying the full-size picture first, to
+  // learn whether its site let Imgkeep have it. Always fresh (after access was just allowed, it may work now);
+  // the conversion that follows uses what this fetched.
+  async source({ jobId, url, original }) {
+    forget(sources, jobId);
+    const { fromOriginal, originalCode } = await sourceFor(jobId, url, original);
+    return { ok: true, fromOriginal, originalCode };
+  },
+
   async originalFile({ jobId, original }) {
     const blob = await fetchOriginal(original);
     if (!blob) return { found: false };

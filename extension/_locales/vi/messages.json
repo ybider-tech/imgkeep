@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Quyền truy cập chưa được cấp. Không có gì được lưu."
   },
+  "askGoogleTitle": {
+    "message": "Lưu ảnh kích thước đầy đủ?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Hình ảnh chỉ hiển thị một bản sao nhỏ. Imgkeep có thể tìm ảnh kích thước đầy đủ nếu bạn cho phép đọc trang Google này. Imgkeep chỉ đọc vị trí của ảnh và không thay đổi gì trên trang."
+  },
+  "askGoogleAllowPage": {
+    "message": "Cho phép và lưu kích thước đầy đủ"
+  },
+  "askGoogleSiteBody": {
+    "message": "Ảnh kích thước đầy đủ nằm trên $HOST$, trang này không cho trang web khác lấy ảnh của mình nếu bạn chưa đồng ý. Ảnh trên Google Hình ảnh đến từ nhiều trang web, nên nếu bạn cho phép tất cả trang web, Imgkeep sẽ không cần hỏi lại.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Trình duyệt sẽ cho biết điều này cho phép Imgkeep đọc và thay đổi dữ liệu trên mọi trang web. Imgkeep chỉ dùng quyền này để lấy những ảnh bạn chọn lưu. Bạn có thể gỡ quyền này bất cứ lúc nào trong Tùy chọn."
+  },
+  "askGoogleAllowAll": {
+    "message": "Cho phép tất cả trang web"
+  },
+  "askGoogleSmall": {
+    "message": "Lưu bản sao nhỏ"
+  },
+  "askGoogleSmallNote": {
+    "message": "Nếu bạn lưu bản sao nhỏ, Imgkeep sẽ không hỏi lại. Để nhận ảnh kích thước đầy đủ sau này, hãy bật “Lưu phiên bản kích thước đầy đủ” trong Tùy chọn."
+  },
   "askSaveOriginal": {
     "message": "Lưu định dạng gốc"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Xóa"
+  },
+  "optAllWebsites": {
+    "message": "Tất cả trang web"
   },
   "optRemoveAccess": {
     "message": "Xóa quyền truy cập $SITE$",

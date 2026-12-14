@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Toegang is niet gegeven. Er is niets opgeslagen."
   },
+  "askGoogleTitle": {
+    "message": "De afbeelding op volledige grootte opslaan?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Afbeeldingen toont alleen een kleine kopie. Imgkeep kan de afbeelding op volledige grootte vinden als je het deze Google-pagina laat lezen. Het leest alleen waar de afbeelding staat en verandert niets aan de pagina."
+  },
+  "askGoogleAllowPage": {
+    "message": "Toestaan en op volledige grootte opslaan"
+  },
+  "askGoogleSiteBody": {
+    "message": "De afbeelding op volledige grootte staat op $HOST$, en die site laat andere sites zijn afbeeldingen niet ophalen zonder jouw toestemming. Afbeeldingen in Google Afbeeldingen komen van veel websites, dus als je alle websites toestaat, hoeft Imgkeep het niet opnieuw te vragen.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Je browser zal zeggen dat Imgkeep hiermee gegevens op alle websites kan lezen en wijzigen. Imgkeep gebruikt het alleen om de afbeeldingen op te halen die je wilt opslaan. Je kunt het altijd intrekken in Opties."
+  },
+  "askGoogleAllowAll": {
+    "message": "Alle websites toestaan"
+  },
+  "askGoogleSmall": {
+    "message": "De kleine kopie opslaan"
+  },
+  "askGoogleSmallNote": {
+    "message": "Als je de kleine kopie opslaat, vraagt Imgkeep het niet opnieuw. Wil je later afbeeldingen op volledige grootte, zet dan ‘De versie op volledige grootte opslaan’ aan in Opties."
+  },
   "askSaveOriginal": {
     "message": "Toch origineel formaat opslaan"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Verwijderen"
+  },
+  "optAllWebsites": {
+    "message": "Alle websites"
   },
   "optRemoveAccess": {
     "message": "Toegang tot $SITE$ verwijderen",

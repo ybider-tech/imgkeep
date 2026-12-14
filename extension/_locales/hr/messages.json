@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Pristup nije dopušten. Ništa nije spremljeno."
   },
+  "askGoogleTitle": {
+    "message": "Spremiti sliku u punoj veličini?"
+  },
+  "askGooglePageBody": {
+    "message": "Google slike prikazuju samo malu kopiju. Imgkeep može pronaći sliku u punoj veličini ako mu dopustite da pročita ovu Googleovu stranicu. Čita samo gdje se slika nalazi i ništa ne mijenja na stranici."
+  },
+  "askGoogleAllowPage": {
+    "message": "Dopusti i spremi u punoj veličini"
+  },
+  "askGoogleSiteBody": {
+    "message": "Slika u punoj veličini nalazi se na $HOST$, koja drugim stranicama ne dopušta preuzimanje svojih slika bez vašeg dopuštenja. Slike na Google slikama dolaze s mnogo web-stranica, pa ako dopustite sve web-stranice, Imgkeep vas više neće morati pitati.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Preglednik će reći da to Imgkeepu omogućuje čitanje i mijenjanje podataka na svim web-stranicama. Imgkeep to koristi samo za preuzimanje slika koje odlučite spremiti. To možete ukloniti bilo kada u Opcijama."
+  },
+  "askGoogleAllowAll": {
+    "message": "Dopusti sve web-stranice"
+  },
+  "askGoogleSmall": {
+    "message": "Spremi malu kopiju"
+  },
+  "askGoogleSmallNote": {
+    "message": "Ako spremite malu kopiju, Imgkeep vas više neće pitati. Ako kasnije želite slike u punoj veličini, uključite „Spremi verziju u punoj veličini” u Opcijama."
+  },
   "askSaveOriginal": {
     "message": "Spremi u izvornom formatu"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Ukloni"
+  },
+  "optAllWebsites": {
+    "message": "Sve web-stranice"
   },
   "optRemoveAccess": {
     "message": "Ukloni pristup za $SITE$",

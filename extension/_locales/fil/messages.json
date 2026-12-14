@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Hindi pinayagan ang access. Walang na-save."
   },
+  "askGoogleTitle": {
+    "message": "I-save ang buong-laking larawan?"
+  },
+  "askGooglePageBody": {
+    "message": "Maliit na kopya lang ang ipinapakita ng Google Images. Mahahanap ng Imgkeep ang buong-laking larawan kung papayagan mo itong basahin ang Google page na ito. Kung nasaan lang ang larawan ang binabasa nito, at wala itong binabago sa page."
+  },
+  "askGoogleAllowPage": {
+    "message": "Payagan at i-save nang buong laki"
+  },
+  "askGoogleSiteBody": {
+    "message": "Nasa $HOST$ ang buong-laking larawan, na hindi pumapayag na kunin ng ibang site ang mga larawan nito nang wala ang pahintulot mo. Galing sa maraming website ang mga larawan sa Google Images, kaya kung papayagan mo ang lahat ng website, hindi na kailangang magtanong ulit ng Imgkeep.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Sasabihin ng browser mo na papayagan nito ang Imgkeep na magbasa at magbago ng data sa lahat ng website. Ginagamit lang ito ng Imgkeep para kunin ang mga larawang pipiliin mong i-save. Maaari mo itong alisin anumang oras sa Options."
+  },
+  "askGoogleAllowAll": {
+    "message": "Payagan ang lahat ng website"
+  },
+  "askGoogleSmall": {
+    "message": "I-save ang maliit na kopya"
+  },
+  "askGoogleSmallNote": {
+    "message": "Kung ise-save mo ang maliit na kopya, hindi na magtatanong ulit ang Imgkeep. Para makakuha ng buong-laking larawan sa susunod, i-on ang “I-save ang buong-laking bersyon” sa Options."
+  },
   "askSaveOriginal": {
     "message": "Sa orihinal na format na lang"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Alisin"
+  },
+  "optAllWebsites": {
+    "message": "Lahat ng website"
   },
   "optRemoveAccess": {
     "message": "Alisin ang access sa $SITE$",

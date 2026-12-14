@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Akses tidak dibenarkan. Tiada apa-apa disimpan."
   },
+  "askGoogleTitle": {
+    "message": "Simpan gambar saiz penuh?"
+  },
+  "askGooglePageBody": {
+    "message": "Imej Google hanya menunjukkan salinan kecil. Imgkeep boleh mencari gambar saiz penuh jika anda membenarkannya membaca halaman Google ini. Ia hanya membaca lokasi gambar dan tidak mengubah apa-apa pada halaman."
+  },
+  "askGoogleAllowPage": {
+    "message": "Benarkan dan simpan saiz penuh"
+  },
+  "askGoogleSiteBody": {
+    "message": "Gambar saiz penuh berada di $HOST$, yang tidak membenarkan tapak lain mengambil gambarnya tanpa kebenaran anda. Gambar di Imej Google datang daripada banyak tapak web, jadi jika anda membenarkan semua tapak web, Imgkeep tidak perlu bertanya lagi.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Pelayar anda akan menyatakan bahawa ini membenarkan Imgkeep membaca dan mengubah data di semua tapak web. Imgkeep hanya menggunakannya untuk mengambil gambar yang anda pilih untuk disimpan. Anda boleh membuangnya bila-bila masa dalam Pilihan."
+  },
+  "askGoogleAllowAll": {
+    "message": "Benarkan semua tapak web"
+  },
+  "askGoogleSmall": {
+    "message": "Simpan salinan kecil"
+  },
+  "askGoogleSmallNote": {
+    "message": "Jika anda menyimpan salinan kecil, Imgkeep tidak akan bertanya lagi. Untuk mendapatkan gambar saiz penuh kemudian, hidupkan “Simpan versi saiz penuh” dalam Pilihan."
+  },
   "askSaveOriginal": {
     "message": "Simpan format asal sebagai ganti"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Buang"
+  },
+  "optAllWebsites": {
+    "message": "Semua tapak web"
   },
   "optRemoveAccess": {
     "message": "Buang akses ke $SITE$",

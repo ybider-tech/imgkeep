@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Accesso non consentito. Non è stato salvato nulla."
   },
+  "askGoogleTitle": {
+    "message": "Salvare l'immagine a grandezza piena?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Immagini mostra solo una copia piccola. Imgkeep può trovare l'immagine a grandezza piena se gli lasci leggere questa pagina di Google. Legge solo dove si trova l'immagine e non cambia nulla nella pagina."
+  },
+  "askGoogleAllowPage": {
+    "message": "Consenti e salva a grandezza piena"
+  },
+  "askGoogleSiteBody": {
+    "message": "L'immagine a grandezza piena è su $HOST$, che non lascia ad altri siti scaricare le sue immagini senza il tuo consenso. Le immagini di Google Immagini arrivano da molti siti web, quindi se consenti tutti i siti web, Imgkeep non dovrà chiedere di nuovo.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Il browser dirà che questo permette a Imgkeep di leggere e modificare i dati su tutti i siti web. Imgkeep lo usa solo per scaricare le immagini che scegli di salvare. Puoi rimuoverlo quando vuoi nelle Opzioni."
+  },
+  "askGoogleAllowAll": {
+    "message": "Consenti tutti i siti web"
+  },
+  "askGoogleSmall": {
+    "message": "Salva la copia piccola"
+  },
+  "askGoogleSmallNote": {
+    "message": "Se salvi la copia piccola, Imgkeep non chiederà più. Per avere le immagini a grandezza piena in seguito, attiva «Salva la versione a grandezza piena» nelle Opzioni."
+  },
   "askSaveOriginal": {
     "message": "Salva invece nel formato originale"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Rimuovi"
+  },
+  "optAllWebsites": {
+    "message": "Tutti i siti web"
   },
   "optRemoveAccess": {
     "message": "Rimuovi l'accesso a $SITE$",

@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Tilgang ble ikke gitt. Ingenting ble lagret."
   },
+  "askGoogleTitle": {
+    "message": "Vil du lagre bildet i full størrelse?"
+  },
+  "askGooglePageBody": {
+    "message": "Google Bilder viser bare en liten kopi. Imgkeep kan finne bildet i full størrelse hvis du lar det lese denne Google-siden. Det leser bare hvor bildet ligger, og endrer ingenting på siden."
+  },
+  "askGoogleAllowPage": {
+    "message": "Tillat og lagre i full størrelse"
+  },
+  "askGoogleSiteBody": {
+    "message": "Bildet i full størrelse ligger på $HOST$, som ikke lar andre nettsteder hente bildene sine uten at du godtar det. Bildene i Google Bilder kommer fra mange nettsteder, så hvis du tillater alle nettsteder, trenger ikke Imgkeep å spørre igjen.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Nettleseren vil si at dette lar Imgkeep lese og endre data på alle nettsteder. Imgkeep bruker det bare til å hente bildene du velger å lagre. Du kan fjerne det når som helst under Alternativer."
+  },
+  "askGoogleAllowAll": {
+    "message": "Tillat alle nettsteder"
+  },
+  "askGoogleSmall": {
+    "message": "Lagre den lille kopien"
+  },
+  "askGoogleSmallNote": {
+    "message": "Hvis du lagrer den lille kopien, spør ikke Imgkeep igjen. Vil du ha bilder i full størrelse senere, slår du på «Lagre versjonen i full størrelse» under Alternativer."
+  },
   "askSaveOriginal": {
     "message": "Lagre originalformatet i stedet"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Fjern"
+  },
+  "optAllWebsites": {
+    "message": "Alle nettsteder"
   },
   "optRemoveAccess": {
     "message": "Fjern tilgang til $SITE$",

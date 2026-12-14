@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Piekļuve netika atļauta. Nekas netika saglabāts."
   },
+  "askGoogleTitle": {
+    "message": "Vai saglabāt attēlu pilnā izmērā?"
+  },
+  "askGooglePageBody": {
+    "message": "Google attēli rāda tikai mazu kopiju. Imgkeep var atrast attēlu pilnā izmērā, ja ļaujat tam nolasīt šo Google lapu. Tas nolasa tikai to, kur atrodas attēls, un lapā neko nemaina."
+  },
+  "askGoogleAllowPage": {
+    "message": "Atļaut un saglabāt pilnā izmērā"
+  },
+  "askGoogleSiteBody": {
+    "message": "Attēls pilnā izmērā atrodas vietnē $HOST$, kas bez jūsu atļaujas neļauj citām vietnēm iegūt tās attēlus. Google attēlu attēli nāk no daudzām vietnēm, tāpēc, ja atļausiet visas vietnes, Imgkeep vairs nevajadzēs jautāt.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Pārlūks teiks, ka tas ļauj Imgkeep lasīt un mainīt datus visās vietnēs. Imgkeep to izmanto tikai, lai iegūtu attēlus, kurus izvēlaties saglabāt. To jebkurā laikā var noņemt Opcijās."
+  },
+  "askGoogleAllowAll": {
+    "message": "Atļaut visas vietnes"
+  },
+  "askGoogleSmall": {
+    "message": "Saglabāt mazo kopiju"
+  },
+  "askGoogleSmallNote": {
+    "message": "Ja saglabāsiet mazo kopiju, Imgkeep vairs nejautās. Lai vēlāk iegūtu attēlus pilnā izmērā, Opcijās ieslēdziet “Saglabāt pilna izmēra versiju”."
+  },
   "askSaveOriginal": {
     "message": "Tā vietā saglabāt oriģinālformātā"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Noņemt"
+  },
+  "optAllWebsites": {
+    "message": "Visas vietnes"
   },
   "optRemoveAccess": {
     "message": "Noņemt piekļuvi vietnei $SITE$",

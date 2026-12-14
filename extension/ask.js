@@ -126,6 +126,40 @@ function render() {
     return;
   }
 
+  // Google Images (0.16.0): the full-size picture. First reading the Google page (where the page says the
+  // picture is), then, if the picture's website blocks other sites, fetching from it: all websites (Google's
+  // pictures come from anywhere) or just that one. "Save the small copy" stops these questions.
+  if (reason === "google") {
+    $("title").textContent = t("askGoogleTitle");
+    const retry = async (permissions) => {
+      const granted = await chrome.permissions.request(permissions);
+      if (granted) chrome.runtime.sendMessage({ target: "background", type: "count", jobId, key: "site_access_allowed" }).catch(() => {});
+      if (!granted) return status(t("askNotAllowed"), true);
+      status(t("askSaving"));
+      await afterRetry(await toBackground("retry"));
+    };
+    if (job.step === "page") {
+      body.append(el("p", { textContent: t("askGooglePageBody") }));
+      actions.append(button(t("askGoogleAllowPage"), () => retry({ permissions: ["scripting"], origins: [job.origin] }), true));
+    } else {
+      body.append(el("p", {}, ...richText("askGoogleSiteBody", job.host)), el("p", { className: "muted", textContent: t("askGoogleAllNote") }));
+      actions.append(
+        // All websites: the manifest's optional host access, http and https.
+        button(t("askGoogleAllowAll"), () => retry({ origins: chrome.runtime.getManifest().optional_host_permissions }), true),
+        button(t("editAllow"), () => retry({ origins: [job.origin] })),
+      );
+    }
+    body.append(el("p", { className: "muted", textContent: t("askGoogleSmallNote") }));
+    actions.append(
+      button(t("askGoogleSmall"), async () => {
+        status(t("askSaving"));
+        await afterRetry(await toBackground("googleSmall"));
+      }),
+      cancelBtn,
+    );
+    return;
+  }
+
   if (reason === "folder-permission" || reason === "no-folder") {
     const reconnect = reason === "folder-permission" && folder;
     $("title").textContent = reconnect ? t("askReconnectTitle", [folder.name]) : t("askChooseTitle");

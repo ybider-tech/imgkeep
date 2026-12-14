@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Přístup nebyl povolen. Nic se neuložilo."
   },
+  "askGoogleTitle": {
+    "message": "Uložit obrázek v plné velikosti?"
+  },
+  "askGooglePageBody": {
+    "message": "Obrázky Google ukazují jen malou kopii. Imgkeep najde obrázek v plné velikosti, pokud mu dovolíte přečíst tuto stránku Google. Čte jen to, kde obrázek je, a na stránce nic nemění."
+  },
+  "askGoogleAllowPage": {
+    "message": "Povolit a uložit v plné velikosti"
+  },
+  "askGoogleSiteBody": {
+    "message": "Obrázek v plné velikosti je na $HOST$, který bez vašeho souhlasu nedovolí jiným webům stahovat své obrázky. Obrázky v Obrázcích Google pocházejí z mnoha webů, takže když povolíte všechny weby, Imgkeep se už nebude muset ptát.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Prohlížeč vám řekne, že to Imgkeep umožní číst a měnit data na všech webech. Imgkeep to používá jen ke stažení obrázků, které se rozhodnete uložit. Kdykoli to můžete odebrat v Možnostech."
+  },
+  "askGoogleAllowAll": {
+    "message": "Povolit všechny weby"
+  },
+  "askGoogleSmall": {
+    "message": "Uložit malou kopii"
+  },
+  "askGoogleSmallNote": {
+    "message": "Když uložíte malou kopii, Imgkeep se už nebude ptát. Pokud budete později chtít obrázky v plné velikosti, zapněte v Možnostech „Ukládat verzi v plné velikosti“."
+  },
   "askSaveOriginal": {
     "message": "Uložit v původním formátu"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Odebrat"
+  },
+  "optAllWebsites": {
+    "message": "Všechny weby"
   },
   "optRemoveAccess": {
     "message": "Odebrat přístup k $SITE$",

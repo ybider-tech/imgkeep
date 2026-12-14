@@ -191,6 +191,36 @@
   "askNotAllowed": {
     "message": "Ufikiaji haukuruhusiwa. Hakuna kilichohifadhiwa."
   },
+  "askGoogleTitle": {
+    "message": "Ungependa kuhifadhi picha ya ukubwa kamili?"
+  },
+  "askGooglePageBody": {
+    "message": "Picha za Google huonyesha nakala ndogo tu. Imgkeep inaweza kupata picha ya ukubwa kamili ukiiruhusu isome ukurasa huu wa Google. Husoma tu mahali picha ilipo na haibadilishi chochote kwenye ukurasa."
+  },
+  "askGoogleAllowPage": {
+    "message": "Ruhusu na uhifadhi ukubwa kamili"
+  },
+  "askGoogleSiteBody": {
+    "message": "Picha ya ukubwa kamili iko kwenye $HOST$, ambayo hairuhusu tovuti nyingine kuchukua picha zake bila idhini yako. Picha katika Picha za Google hutoka kwenye tovuti nyingi, kwa hivyo ukiruhusu tovuti zote, Imgkeep haitahitaji kuuliza tena.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Kivinjari chako kitasema kuwa hii inaruhusu Imgkeep isome na kubadilisha data kwenye tovuti zote. Imgkeep huitumia tu kuchukua picha unazochagua kuhifadhi. Unaweza kuiondoa wakati wowote katika Chaguo."
+  },
+  "askGoogleAllowAll": {
+    "message": "Ruhusu tovuti zote"
+  },
+  "askGoogleSmall": {
+    "message": "Hifadhi nakala ndogo"
+  },
+  "askGoogleSmallNote": {
+    "message": "Ukihifadhi nakala ndogo, Imgkeep haitauliza tena. Ili kupata picha za ukubwa kamili baadaye, washa “Hifadhi toleo la ukubwa kamili” katika Chaguo."
+  },
   "askSaveOriginal": {
     "message": "Hifadhi muundo wa awali badala yake"
   },
@@ -397,6 +427,9 @@
   },
   "optRemove": {
     "message": "Ondoa"
+  },
+  "optAllWebsites": {
+    "message": "Tovuti zote"
   },
   "optRemoveAccess": {
     "message": "Ondoa ufikiaji wa $SITE$",

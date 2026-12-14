@@ -235,6 +235,44 @@
     "message": "Access wasn't allowed. Nothing was saved.",
     "description": "Status"
   },
+  "askGoogleTitle": {
+    "message": "Save the full-size picture?",
+    "description": "Ask window title, Google Images: save the full-size picture instead of Google's small copy"
+  },
+  "askGooglePageBody": {
+    "message": "Google Images only shows a small copy. Imgkeep can find the full-size picture if you let it read this Google page. It reads only where the picture is and changes nothing on the page.",
+    "description": "Ask window, Google Images: why Imgkeep needs to read the Google page"
+  },
+  "askGoogleAllowPage": {
+    "message": "Allow and save full size",
+    "description": "Button, Google Images: allow reading the Google page, then save the full-size picture"
+  },
+  "askGoogleSiteBody": {
+    "message": "The full-size picture is on $HOST$, which doesn't let other sites fetch its pictures without your OK. Pictures on Google Images come from many websites, so if you allow all websites, Imgkeep won't need to ask again.",
+    "description": "Ask window, Google Images. $HOST$ is the picture's website, shown in bold.",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "www.nps.gov"
+      }
+    }
+  },
+  "askGoogleAllNote": {
+    "message": "Your browser will say this lets Imgkeep read and change data on all websites. Imgkeep only uses it to fetch the pictures you choose to save. You can remove it any time in Options.",
+    "description": "Ask window, Google Images: what allowing all websites means"
+  },
+  "askGoogleAllowAll": {
+    "message": "Allow all websites",
+    "description": "Button, Google Images: allow Imgkeep to fetch pictures from any website"
+  },
+  "askGoogleSmall": {
+    "message": "Save the small copy",
+    "description": "Button, Google Images: save Google's small copy instead of the full-size picture"
+  },
+  "askGoogleSmallNote": {
+    "message": "If you save the small copy, Imgkeep won't ask again. To get full-size pictures later, turn on “Save the full-size version” in Options.",
+    "description": "Ask window, Google Images. “Save the full-size version” is the Options setting optFullSizeLabel: use the same words as that translation."
+  },
   "askSaveOriginal": {
     "message": "Save original format instead",
     "description": "Button"
@@ -502,6 +540,10 @@
   "optRemove": {
     "message": "Remove",
     "description": "Button"
+  },
+  "optAllWebsites": {
+    "message": "All websites",
+    "description": "Options, Sites you've allowed: the entry for access to every website"
   },
   "optRemoveAccess": {
     "message": "Remove access to $SITE$",

@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;font-family:sans-serif}.pdf-page{position:relative;display:inline-block;margin:20px;vertical-align:top}.pdf-page canvas{display:block}.text-layer{position:absolute;inset:0;color:transparent}</style>
+<!-- 0.16.0: a page drawn on a canvas, as PDF viewers do (with a text layer over it), next to a canvas holding a
+     picture from another site (the browser won't let it be read) and a blank canvas. -->
+<div class="pdf-page" id="page"><canvas id="drawn" width="400" height="500"></canvas><div class="text-layer"><span>Holiday menu</span></div></div>
+<canvas id="tainted" width="200" height="200" style="margin:20px"></canvas>
+<canvas id="blank" width="200" height="200" style="margin:20px"></canvas>
+<script>
+  const g = document.getElementById("drawn").getContext("2d");
+  g.fillStyle = "#b22"; g.fillRect(0, 0, 400, 500);
+  g.fillStyle = "#fff"; g.fillRect(50, 50, 300, 120);
+  const img = new Image();
+  img.onload = () => { document.getElementById("tainted").getContext("2d").drawImage(img, 0, 0, 200, 200); document.body.dataset.ready = "1"; };
+  img.src = location.href.replace("127.0.0.1", "localhost").replace(/covered\/.*$/, "photo.jpg");
+</script>
