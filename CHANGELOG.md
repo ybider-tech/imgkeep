@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.16.0 — unreleased
+## 0.16.0 — 2026-12-14
 
 - **Google Images: the full-size picture.** The results grid shows Google's small copies (on encrypted-tbn0.gstatic.com, or inside the page as data: URLs). A store review said Imgkeep didn't save Google Images results at full size. Google's page lists, per result ID (`data-docid`), the small copy and then the full-size picture's address: `lib/google-images.js` reads it there, once, when a small copy from a Google search page is saved (by result ID, or by the copy's own `tbn:` ID for the preview panel), and the save tries that picture first, falling back to the small copy (the existing `original` path in `offscreen.js`), whatever the "Original size" setting is. Checked live: 100 of 100 results that load with the page ("red fox", "sourdough bread"); results Google loads later while scrolling aren't in the page, so those stay small copies, with no question.
   - Two questions, each with **Save the small copy** next to it (remembered as `googleSmall`, so Imgkeep stops asking; turning on Options → Save the full-size version clears it): reading the Google page (`scripting` + that Google site), and, when the picture's website blocks requests from other sites, access to **all websites** (the manifest's existing optional `http://*/*`, `https://*/*`; Google's pictures come from anywhere) or **just that site**. In a live sample 14 of 40 picture websites allowed the request without access; a 404 or other failure isn't a question, it's the small copy.
