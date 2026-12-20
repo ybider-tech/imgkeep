@@ -7,7 +7,7 @@
   - Saves from the sample are counted as `welcome_saved`, not as saves (so the save and conversion numbers stay real ones), and don't count towards the rating ask. New counts: `welcome_opened`, `welcome_saved`, `welcome_turned_on`.
   - Not opened for copies loaded unpacked (developers, automated tests), which would open it on every start.
   - File names: Imgkeep's own packaged pictures (`chrome-extension:`, `moz-extension:`) now give their name like web addresses do, so the sample saves as `sunset.jpg`, not `image.jpg`.
-- Privacy policy (`extension/PRIVACY.md`, `site/privacy.html`, dated 20 December 2026): the three new counts. **Publish the privacy page before this release.**
+- Privacy policy (`extension/PRIVACY.md`, `site/privacy.html`, dated 20 December 2026): the three new counts (published on main before the release).
 - New text (`welcome…`, `optWelcome`) in all 50 languages, translated in-session and recorded in the lock.
 - Tests: `tests/welcome.spec.mjs`.
 
