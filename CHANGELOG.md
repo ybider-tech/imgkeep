@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.17.0 — unreleased
+## 0.17.0 — 2026-12-20
 
 - **A welcome page after a new install** (`welcome.html`, never after an update). Until now nothing happened after installing: the right-click menu is the way in, and the shortcut, the toolbar button, Find image here, Google Images and canvas pages couldn't be seen at all. The page has a sample picture (`welcome/sunset.webp`, a 5.6 KB WebP, the format people most often convert) to try on: right-click it → JPG, or point at it and press Alt+S. The page says when the save worked and ticks the step off. Then: turning the shortcut on for other sites (the same optional `activeTab` + `scripting` as Find image here), pinning Imgkeep to the toolbar (shown until it's pinned, on Chrome and Edge), and Options. It's one of Imgkeep's own pages, so it loads nothing from the web and is in all 51 languages. Options → **Getting started** opens it again.
   - Alt+S works on the sample before the shortcut is turned on: the page itself says which picture is under the pointer (the browser hides even Imgkeep's own tab address from it, as there's no `tabs` permission, so the background asks the page, and only the page in that tab answers). The toolbar button there explains what it does elsewhere.
