@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "تُحسب على جهازك. الصورة وألوانها لا تغادره أبدًا."
+  },
+  "welcomePageTitle": {
+    "message": "مرحبًا بك في Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep جاهز"
+  },
+  "welcomeLead": {
+    "message": "جرّبه على هذه الصورة أولًا. لن يستغرق الأمر أكثر من عشر ثوانٍ."
+  },
+  "welcomeImageAlt": {
+    "message": "صورة نموذجية لتجربة Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. انقر بزر الماوس الأيمن على الصورة"
+  },
+  "welcomeMenuBody": {
+    "message": "أشِر إلى <strong>Imgkeep</strong> واختر <strong>JPG</strong>. الصورة ملف WebP، وهو النوع الذي تستخدمه مواقع كثيرة، وسيحفظها Imgkeep بصيغة JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. أو اضغط $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "أشِر إلى الصورة واضغط الاختصار. يحفظ Imgkeep الصورة الموجودة تحت المؤشر بآخر صيغة استخدمتها."
+  },
+  "welcomeSaved": {
+    "message": "تم: حُفظت بصيغة $FORMAT$. ستجدها في التنزيلات.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "لم ينجح ذلك. نافذة Imgkeep توضّح السبب."
+  },
+  "welcomePointFirst": {
+    "message": "أشِر إلى الصورة أولًا، ثم اضغط الاختصار."
+  },
+  "welcomeToolbar": {
+    "message": "هذا زر Imgkeep. في الصفحات الأخرى يعرض الصور لتختار منها."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "استخدم الاختصار في أي موقع"
+  },
+  "welcomeTurnOnBody": {
+    "message": "في المواقع الأخرى، يحتاج $KEY$ وزر Imgkeep في شريط الأدوات إلى موافقتك مرة واحدة. لا ينظران إلى الصفحة إلا عندما تضغط أو تنقر، ولا يغيّرانها أبدًا.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "ثبّت Imgkeep في شريط الأدوات"
+  },
+  "welcomePinBody": {
+    "message": "انقر على قطعة الأحجية بجوار شريط العنوان، ثم على الدبوس بجوار Imgkeep. يعرض زره صور الصفحة لتختار منها، حتى في المواقع التي تمنع النقر بزر الماوس الأيمن."
+  },
+  "welcomeSettingsTitle": {
+    "message": "اجعله على ذوقك"
+  },
+  "welcomeSettingsBody": {
+    "message": "اختر المجلد وأسماء الملفات والجودة وغير ذلك من الخيارات."
+  },
+  "welcomeOpenOptions": {
+    "message": "فتح الخيارات"
+  },
+  "welcomePrivacy": {
+    "message": "يحوّل Imgkeep الصور على جهازك. لا يُرفع أي شيء."
+  },
+  "optWelcome": {
+    "message": "البدء"
   }
 }

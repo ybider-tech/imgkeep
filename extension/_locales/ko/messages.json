@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "내 컴퓨터에서 처리됩니다. 이미지와 색상은 밖으로 나가지 않습니다."
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep에 오신 것을 환영합니다"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep 준비 완료"
+  },
+  "welcomeLead": {
+    "message": "먼저 이 그림으로 해 보세요. 10초면 됩니다."
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep을 체험해 볼 샘플 그림"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. 그림을 마우스 오른쪽 버튼으로 클릭"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong>을 가리키고 <strong>JPG</strong>를 선택하세요. 이 그림은 많은 사이트에서 쓰는 WebP 파일이며, Imgkeep이 JPG로 저장합니다."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. 또는 $KEY$ 누르기",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "그림을 가리키고 단축키를 누르세요. Imgkeep이 포인터 아래의 그림을 마지막으로 사용한 형식으로 저장합니다."
+  },
+  "welcomeSaved": {
+    "message": "완료: $FORMAT$(으)로 저장했습니다. 다운로드 폴더에 있습니다.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "저장하지 못했습니다. 이유는 Imgkeep 창에 나와 있습니다."
+  },
+  "welcomePointFirst": {
+    "message": "먼저 그림을 가리킨 다음 단축키를 누르세요."
+  },
+  "welcomeToolbar": {
+    "message": "Imgkeep 버튼입니다. 다른 페이지에서는 고를 수 있는 이미지를 보여 줍니다."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "모든 사이트에서 단축키 사용하기"
+  },
+  "welcomeTurnOnBody": {
+    "message": "다른 사이트에서 $KEY$와 툴바의 Imgkeep 버튼을 쓰려면 한 번만 허용해 주세요. 키를 누르거나 클릭할 때만 페이지를 보며, 페이지를 바꾸지 않습니다.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep을 툴바에 고정하기"
+  },
+  "welcomePinBody": {
+    "message": "주소 표시줄 옆의 퍼즐 조각을 클릭한 다음 Imgkeep 옆의 핀을 클릭하세요. 버튼을 누르면 오른쪽 클릭을 막는 사이트에서도 페이지의 이미지를 골라 저장할 수 있습니다."
+  },
+  "welcomeSettingsTitle": {
+    "message": "내게 맞게 설정하기"
+  },
+  "welcomeSettingsBody": {
+    "message": "폴더, 파일 이름, 화질 등은 옵션에서 고를 수 있습니다."
+  },
+  "welcomeOpenOptions": {
+    "message": "옵션 열기"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep은 이미지를 컴퓨터에서 변환합니다. 아무것도 업로드되지 않습니다."
+  },
+  "optWelcome": {
+    "message": "시작하기"
   }
 }

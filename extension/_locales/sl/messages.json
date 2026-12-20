@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Izračunano na vašem računalniku. Slika in njene barve ga nikoli ne zapustijo."
+  },
+  "welcomePageTitle": {
+    "message": "Dobrodošli v Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep je pripravljen"
+  },
+  "welcomeLead": {
+    "message": "Najprej ga preizkusite na tej sliki. Vzame deset sekund."
+  },
+  "welcomeImageAlt": {
+    "message": "Vzorčna slika za preizkus Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Z desno tipko miške kliknite sliko"
+  },
+  "welcomeMenuBody": {
+    "message": "Pokažite na <strong>Imgkeep</strong> in izberite <strong>JPG</strong>. Slika je datoteka WebP, kakršne uporablja veliko spletnih mest, Imgkeep pa jo shrani kot JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Ali pritisnite $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Pokažite na sliko in pritisnite bližnjico. Imgkeep shrani sliko pod kazalcem v obliki, ki ste jo nazadnje uporabili."
+  },
+  "welcomeSaved": {
+    "message": "Končano: shranjeno kot $FORMAT$. Najdete jo med prenosi.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Ni uspelo. Okno Imgkeep pojasni, zakaj."
+  },
+  "welcomePointFirst": {
+    "message": "Najprej pokažite na sliko, nato pritisnite bližnjico."
+  },
+  "welcomeToolbar": {
+    "message": "To je gumb Imgkeep. Na drugih straneh prikaže slike, med katerimi izbirate."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Uporabljajte bližnjico na vseh spletnih mestih"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Na drugih spletnih mestih $KEY$ in gumb Imgkeep v orodni vrstici enkrat potrebujeta vaše dovoljenje. Stran pogledata le, ko pritisnete ali kliknete, in je nikoli ne spremenita.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Pripnite Imgkeep v orodno vrstico"
+  },
+  "welcomePinBody": {
+    "message": "Kliknite košček sestavljanke ob naslovni vrstici, nato žebljiček ob Imgkeep. Njegov gumb prikaže slike na strani, med katerimi izbirate, tudi na spletnih mestih, ki blokirajo desni klik."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Prilagodite ga sebi"
+  },
+  "welcomeSettingsBody": {
+    "message": "Mapo, imena datotek, kakovost in drugo izberete v možnostih."
+  },
+  "welcomeOpenOptions": {
+    "message": "Odpri možnosti"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep pretvarja slike v vašem računalniku. Nič se ne naloži."
+  },
+  "optWelcome": {
+    "message": "Prvi koraki"
   }
 }

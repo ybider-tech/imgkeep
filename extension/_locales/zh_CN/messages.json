@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "颜色在你的电脑上计算。图片和颜色都不会离开本机。"
+  },
+  "welcomePageTitle": {
+    "message": "欢迎使用 Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep 已就绪"
+  },
+  "welcomeLead": {
+    "message": "先用这张图片试试吧，只要十秒钟。"
+  },
+  "welcomeImageAlt": {
+    "message": "用来试用 Imgkeep 的示例图片"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. 右键点击图片"
+  },
+  "welcomeMenuBody": {
+    "message": "指向 <strong>Imgkeep</strong>，然后选择 <strong>JPG</strong>。这张图片是很多网站都在用的 WebP 文件，Imgkeep 会把它保存为 JPG。"
+  },
+  "welcomeKeyTitle": {
+    "message": "2. 或者按 $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "把指针放在图片上，然后按快捷键。Imgkeep 会以你上次使用的格式保存指针下方的图片。"
+  },
+  "welcomeSaved": {
+    "message": "完成：已保存为 $FORMAT$，在你的下载文件夹里。",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "没有成功。Imgkeep 的窗口里写明了原因。"
+  },
+  "welcomePointFirst": {
+    "message": "请先把指针放在图片上，再按快捷键。"
+  },
+  "welcomeToolbar": {
+    "message": "这是 Imgkeep 的按钮。在其他页面上，它会列出页面中的图片供你选择。"
+  },
+  "welcomeTurnOnTitle": {
+    "message": "在任何网站上使用快捷键"
+  },
+  "welcomeTurnOnBody": {
+    "message": "在其他网站上，$KEY$ 和工具栏上的 Imgkeep 按钮需要你同意一次。它们只在你按键或点击时查看页面，绝不会更改页面。",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "把 Imgkeep 固定到工具栏"
+  },
+  "welcomePinBody": {
+    "message": "点击地址栏旁边的拼图图标，再点击 Imgkeep 旁边的图钉。点击它的按钮，即使在禁止右键的网站上，也能从页面图片中选择。"
+  },
+  "welcomeSettingsTitle": {
+    "message": "按你的习惯设置"
+  },
+  "welcomeSettingsBody": {
+    "message": "在“选项”中选择文件夹、文件名、画质等。"
+  },
+  "welcomeOpenOptions": {
+    "message": "打开选项"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep 在你的电脑上转换图片，不会上传任何内容。"
+  },
+  "optWelcome": {
+    "message": "入门"
   }
 }

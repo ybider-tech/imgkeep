@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Diproses di komputer Anda. Gambar dan warnanya tidak pernah keluar dari sana."
+  },
+  "welcomePageTitle": {
+    "message": "Selamat datang di Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep sudah siap"
+  },
+  "welcomeLead": {
+    "message": "Coba dulu di gambar ini. Cuma sepuluh detik."
+  },
+  "welcomeImageAlt": {
+    "message": "Gambar contoh untuk mencoba Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Klik kanan gambarnya"
+  },
+  "welcomeMenuBody": {
+    "message": "Arahkan ke <strong>Imgkeep</strong> lalu pilih <strong>JPG</strong>. Gambar ini file WebP, jenis yang dipakai banyak situs, dan Imgkeep menyimpannya sebagai JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Atau tekan $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Arahkan penunjuk ke gambar lalu tekan pintasannya. Imgkeep menyimpan gambar di bawah penunjuk dalam format yang terakhir Anda pakai."
+  },
+  "welcomeSaved": {
+    "message": "Selesai: tersimpan sebagai $FORMAT$. Ada di folder unduhan Anda.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Tidak berhasil. Jendela Imgkeep menjelaskan alasannya."
+  },
+  "welcomePointFirst": {
+    "message": "Arahkan ke gambar dulu, lalu tekan pintasannya."
+  },
+  "welcomeToolbar": {
+    "message": "Itu tombol Imgkeep. Di halaman lain, tombol ini menampilkan gambar untuk dipilih."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Gunakan pintasan di situs mana pun"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Di situs lain, $KEY$ dan tombol Imgkeep di toolbar perlu izin Anda sekali. Keduanya hanya melihat halaman saat Anda menekan atau mengeklik, dan tidak pernah mengubahnya.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Sematkan Imgkeep ke toolbar"
+  },
+  "welcomePinBody": {
+    "message": "Klik kepingan puzzle di samping kolom alamat, lalu pin di samping Imgkeep. Tombolnya menampilkan gambar di halaman untuk dipilih, bahkan di situs yang memblokir klik kanan."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Sesuaikan sesuka Anda"
+  },
+  "welcomeSettingsBody": {
+    "message": "Pilih folder, nama file, kualitas, dan lainnya di Opsi."
+  },
+  "welcomeOpenOptions": {
+    "message": "Buka Opsi"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep mengonversi gambar di komputer Anda. Tidak ada yang diunggah."
+  },
+  "optWelcome": {
+    "message": "Memulai"
   }
 }

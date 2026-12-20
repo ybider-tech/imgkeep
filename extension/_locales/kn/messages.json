@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "ನಿಮ್ಮ ಕಂಪ್ಯೂಟರಿನಲ್ಲೇ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ. ಚಿತ್ರ ಮತ್ತು ಅದರ ಬಣ್ಣಗಳು ಎಂದಿಗೂ ಅಲ್ಲಿಂದ ಹೊರಹೋಗುವುದಿಲ್ಲ."
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep ಗೆ ಸ್ವಾಗತ"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep ಸಿದ್ಧವಾಗಿದೆ"
+  },
+  "welcomeLead": {
+    "message": "ಮೊದಲು ಈ ಚಿತ್ರದ ಮೇಲೆ ಪ್ರಯತ್ನಿಸಿ. ಕೇವಲ ಹತ್ತು ಸೆಕೆಂಡ್ ಸಾಕು."
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep ಪ್ರಯತ್ನಿಸಲು ಒಂದು ಮಾದರಿ ಚಿತ್ರ"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. ಚಿತ್ರದ ಮೇಲೆ ರೈಟ್-ಕ್ಲಿಕ್ ಮಾಡಿ"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong> ಕಡೆ ಪಾಯಿಂಟರ್ ಇಟ್ಟು <strong>JPG</strong> ಆಯ್ಕೆಮಾಡಿ. ಈ ಚಿತ್ರ ಅನೇಕ ಸೈಟ್‌ಗಳು ಬಳಸುವ WebP ಫೈಲ್, ಮತ್ತು Imgkeep ಇದನ್ನು JPG ಆಗಿ ಉಳಿಸುತ್ತದೆ."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. ಅಥವಾ $KEY$ ಒತ್ತಿ",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "ಚಿತ್ರದ ಮೇಲೆ ಪಾಯಿಂಟರ್ ಇಟ್ಟು ಶಾರ್ಟ್‌ಕಟ್ ಒತ್ತಿ. ಪಾಯಿಂಟರ್ ಕೆಳಗಿನ ಚಿತ್ರವನ್ನು Imgkeep ನೀವು ಕೊನೆಯದಾಗಿ ಬಳಸಿದ ಫಾರ್ಮ್ಯಾಟ್‌ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ."
+  },
+  "welcomeSaved": {
+    "message": "ಮುಗಿಯಿತು: $FORMAT$ ಆಗಿ ಉಳಿಸಲಾಗಿದೆ. ಇದು ನಿಮ್ಮ ಡೌನ್‌ಲೋಡ್‌ಗಳಲ್ಲಿದೆ.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "ಅದು ಆಗಲಿಲ್ಲ. ಕಾರಣವನ್ನು Imgkeep ನ ವಿಂಡೋ ತಿಳಿಸುತ್ತದೆ."
+  },
+  "welcomePointFirst": {
+    "message": "ಮೊದಲು ಚಿತ್ರದ ಮೇಲೆ ಪಾಯಿಂಟರ್ ಇಡಿ, ನಂತರ ಶಾರ್ಟ್‌ಕಟ್ ಒತ್ತಿ."
+  },
+  "welcomeToolbar": {
+    "message": "ಇದು Imgkeep ನ ಬಟನ್. ಬೇರೆ ಪುಟಗಳಲ್ಲಿ ಇದು ಆಯ್ಕೆಮಾಡಲು ಚಿತ್ರಗಳನ್ನು ತೋರಿಸುತ್ತದೆ."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "ಯಾವುದೇ ಸೈಟ್‌ನಲ್ಲಿ ಶಾರ್ಟ್‌ಕಟ್ ಬಳಸಿ"
+  },
+  "welcomeTurnOnBody": {
+    "message": "ಬೇರೆ ಸೈಟ್‌ಗಳಲ್ಲಿ $KEY$ ಮತ್ತು ಟೂಲ್‌ಬಾರ್‌ನ Imgkeep ಬಟನ್‌ಗೆ ಒಮ್ಮೆ ನಿಮ್ಮ ಅನುಮತಿ ಬೇಕು. ನೀವು ಒತ್ತಿದಾಗ ಅಥವಾ ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ ಮಾತ್ರ ಅವು ಪುಟವನ್ನು ನೋಡುತ್ತವೆ, ಮತ್ತು ಅದನ್ನು ಎಂದಿಗೂ ಬದಲಿಸುವುದಿಲ್ಲ.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep ಅನ್ನು ಟೂಲ್‌ಬಾರ್‌ಗೆ ಪಿನ್ ಮಾಡಿ"
+  },
+  "welcomePinBody": {
+    "message": "ವಿಳಾಸ ಪಟ್ಟಿಯ ಪಕ್ಕದ ಪಜಲ್ ತುಣುಕನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ, ನಂತರ Imgkeep ಪಕ್ಕದ ಪಿನ್ ಅನ್ನು. ಅದರ ಬಟನ್ ಪುಟದ ಚಿತ್ರಗಳನ್ನು ಆಯ್ಕೆಮಾಡಲು ತೋರಿಸುತ್ತದೆ, ರೈಟ್-ಕ್ಲಿಕ್ ತಡೆಯುವ ಸೈಟ್‌ಗಳಲ್ಲೂ."
+  },
+  "welcomeSettingsTitle": {
+    "message": "ನಿಮಗೆ ಬೇಕಾದಂತೆ ಹೊಂದಿಸಿ"
+  },
+  "welcomeSettingsBody": {
+    "message": "ಫೋಲ್ಡರ್, ಫೈಲ್ ಹೆಸರುಗಳು, ಗುಣಮಟ್ಟ ಮತ್ತು ಇನ್ನಷ್ಟನ್ನು ಆಯ್ಕೆಗಳಲ್ಲಿ ಆರಿಸಿ."
+  },
+  "welcomeOpenOptions": {
+    "message": "ಆಯ್ಕೆಗಳನ್ನು ತೆರೆಯಿರಿ"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲೇ ಚಿತ್ರಗಳನ್ನು ಪರಿವರ್ತಿಸುತ್ತದೆ. ಏನನ್ನೂ ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದಿಲ್ಲ."
+  },
+  "optWelcome": {
+    "message": "ಪ್ರಾರಂಭಿಸಿ"
   }
 }

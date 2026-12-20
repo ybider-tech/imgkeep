@@ -155,8 +155,33 @@ async function onInstalled({ reason, previousVersion }) {
   }
   await refreshMenus();
   // A new install is counted once, like a save: no id, nothing about the person (anonymous daily summary).
-  if (reason === "install") await count("installed");
+  if (reason === "install") {
+    await count("installed");
+    await openWelcome();
+  }
 }
+
+// ---- The welcome page (since 0.17.0; welcome.html) ----
+// Opened once, after a new install (never after an update): a sample picture to try the menu and Alt+S on.
+// Not for copies loaded unpacked (developers, automated tests), which would open it on every start.
+const WELCOME_URL = chrome.runtime.getURL("welcome.html");
+const onWelcome = (pageUrl) => typeof pageUrl === "string" && pageUrl.startsWith(WELCOME_URL);
+
+async function openWelcome({ force = false } = {}) {
+  if (!force && (await isTestCopy())) return;
+  try {
+    await chrome.tabs.create({ url: WELCOME_URL });
+    await count("welcome_opened");
+  } catch {
+    // No window to open it in (the browser is closing, for example): nothing to do.
+  }
+}
+
+// Tells a welcome page (the one in tabId) how a save from it went. Nothing listens when the page is closed.
+const tellWelcome = (msg) => chrome.runtime.sendMessage({ target: "welcome", ...msg }).catch(() => null);
+
+// For automated tests only: open it as a store install would.
+globalThis.imgkeepOpenWelcome = () => openWelcome({ force: true });
 
 chrome.runtime.onInstalled.addListener((details) => onInstalled(details).then(() => checkCounts()));
 
@@ -263,6 +288,11 @@ async function findImage(info, tab) {
 async function saveFromPage(tab, { pointer }) {
   const pageUrl = tab?.url || "";
   const via = pointer ? "shortcut" : "toolbar";
+  // Without the tabs permission the browser hides a tab's address, even the welcome page's: so ask the page.
+  if (!pageUrl || onWelcome(pageUrl)) {
+    const answer = await tellWelcome({ type: "pointer", tabId: tab?.id });
+    if (answer?.here) return welcomeKey(tab, pointer, answer.url);
+  }
   if (!(await findTurnedOn())) return openWindow("find", { mode: "enable", pageUrl, via });
   let result;
   try {
@@ -286,6 +316,19 @@ async function saveFromPage(tab, { pointer }) {
   }
   if (onScreen.length) return openWindow("find", { mode: "pick", pageUrl, candidates: onScreen, via });
   return openWindow("find", { mode: "nothing", pageUrl, via });
+}
+
+// On the welcome page, Imgkeep's own page, the page itself says which picture is under the pointer: no
+// permission is needed there, so the shortcut can be tried before it's turned on for other sites.
+async function welcomeKey(tab, pointer, url) {
+  const tabId = tab.id;
+  if (!pointer) return tellWelcome({ type: "toolbar", tabId });
+  if (!url) return tellWelcome({ type: "nothing", tabId });
+  const { lastFormat } = await chrome.storage.local.get("lastFormat");
+  const format = MENU_FORMATS.includes(lastFormat) ? lastFormat : "png";
+  const result = await runJob({ url, pageUrl: WELCOME_URL, pageTitle: "", tabId, frameId: 0, format, origin: "welcome" });
+  await tellWelcome({ type: "saved", tabId, via: "shortcut", format, ok: result.ok, reason: result.reason });
+  return result;
 }
 
 chrome.commands?.onCommand.addListener((command, tab) => {
@@ -359,6 +402,11 @@ async function menuClicked(info, tab) {
   }
   if (!MENU_FORMATS.includes(format)) return;
   rememberFormat(format).catch(() => {});
+  if (onWelcome(input.pageUrl)) {
+    const result = await runJob({ ...input, format, origin: "welcome" });
+    await tellWelcome({ type: "saved", tabId: tab?.id, via: "menu", format, ok: result.ok, reason: result.reason });
+    return result;
+  }
   return runJob({ ...input, format });
 }
 
@@ -713,7 +761,8 @@ async function runJob(input, { interactive = true } = {}) {
   // stays until the window closes. A converted file waiting for a download or a folder stays too.
   if (!job.sourceId) await dropSource(job.id);
   // Successes and real failures count towards the rating ask (site access and folder questions don't).
-  if (result.ok || result.reason === "error") await countUse(result.ok).catch(() => {});
+  // Tries on the welcome page don't count.
+  if ((result.ok || result.reason === "error") && job.origin !== "welcome") await countUse(result.ok).catch(() => {});
   await countJob(job, result); // counted before the result is returned, so the order is always the same
   if (!result.ok && interactive) await openAsk({ ...job, ...result });
   // A quick save from the menu opens no window, so when the one ask is due it gets a small window of its own.
@@ -794,6 +843,7 @@ async function sendOutbox() {
 const checkCounts = () => count();
 
 function countJob(job, result) {
+  if (result.ok && job.origin === "welcome") return count("welcome_saved");
   if (result.ok) {
     const keys = [`save_${job.format}`, `mode_${result.mode}`];
     if (result.resized) keys.push("resized");
@@ -1063,6 +1113,11 @@ const fromOwnPage = (sender) => sender.id === chrome.runtime.id && sender.url?.s
 
 // The rating ask, from any of the extension's windows (no job needed).
 const reviewHandlers = {
+  // The shortcut turned on for all sites from the welcome page.
+  async turnedOnFromWelcome() {
+    count("welcome_turned_on");
+    return { ok: true };
+  },
   // Show the ask in this window? Once a round, the first time it's ready.
   async shouldAskRating() {
     await usageQueue; // a use counted just now may be what makes it due

@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Berekend op je eigen computer. De afbeelding en de kleuren verlaten die nooit."
+  },
+  "welcomePageTitle": {
+    "message": "Welkom bij Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep is klaar"
+  },
+  "welcomeLead": {
+    "message": "Probeer het eerst op deze afbeelding. Het duurt tien seconden."
+  },
+  "welcomeImageAlt": {
+    "message": "Een voorbeeldafbeelding om Imgkeep op te proberen"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Klik met de rechtermuisknop op de afbeelding"
+  },
+  "welcomeMenuBody": {
+    "message": "Wijs <strong>Imgkeep</strong> aan en kies <strong>JPG</strong>. De afbeelding is een WebP-bestand, het soort dat veel sites gebruiken, en Imgkeep slaat het op als JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Of druk op $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Wijs de afbeelding aan en druk op de sneltoets. Imgkeep slaat de afbeelding onder de aanwijzer op in het formaat dat je het laatst gebruikte."
+  },
+  "welcomeSaved": {
+    "message": "Klaar: opgeslagen als $FORMAT$. Het staat in je downloads.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Dat lukte niet. In het venster van Imgkeep staat waarom."
+  },
+  "welcomePointFirst": {
+    "message": "Wijs eerst de afbeelding aan en druk dan op de sneltoets."
+  },
+  "welcomeToolbar": {
+    "message": "Dat is de knop van Imgkeep. Op andere pagina's laat hij de afbeeldingen zien om uit te kiezen."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Gebruik de sneltoets op elke site"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Op andere sites hebben $KEY$ en de knop van Imgkeep in de werkbalk één keer je toestemming nodig. Ze kijken alleen naar een pagina als je drukt of klikt, en veranderen die nooit.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Zet Imgkeep vast in de werkbalk"
+  },
+  "welcomePinBody": {
+    "message": "Klik op het puzzelstukje naast de adresbalk en dan op de punaise naast Imgkeep. De knop laat de afbeeldingen op de pagina zien om uit te kiezen, ook op sites die rechtsklikken blokkeren."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Stel het naar je zin in"
+  },
+  "welcomeSettingsBody": {
+    "message": "Kies de map, bestandsnamen, kwaliteit en meer bij Opties."
+  },
+  "welcomeOpenOptions": {
+    "message": "Opties openen"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep zet afbeeldingen om op je computer. Er wordt niets geüpload."
+  },
+  "optWelcome": {
+    "message": "Aan de slag"
   }
 }

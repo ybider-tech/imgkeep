@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Calculado no seu computador. A imagem e as cores dela nunca saem dele."
+  },
+  "welcomePageTitle": {
+    "message": "Boas-vindas ao Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "O Imgkeep está pronto"
+  },
+  "welcomeLead": {
+    "message": "Experimente primeiro nesta imagem. Leva dez segundos."
+  },
+  "welcomeImageAlt": {
+    "message": "Uma imagem de exemplo para experimentar o Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Clique com o botão direito na imagem"
+  },
+  "welcomeMenuBody": {
+    "message": "Aponte para <strong>Imgkeep</strong> e escolha <strong>JPG</strong>. A imagem é um arquivo WebP, o tipo que muitos sites usam, e o Imgkeep a salva como JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Ou pressione $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Aponte para a imagem e pressione o atalho. O Imgkeep salva a imagem sob o ponteiro no último formato que você usou."
+  },
+  "welcomeSaved": {
+    "message": "Pronto: salva como $FORMAT$. Está nos seus downloads.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Não deu certo. A janela do Imgkeep explica o motivo."
+  },
+  "welcomePointFirst": {
+    "message": "Primeiro aponte para a imagem, depois pressione o atalho."
+  },
+  "welcomeToolbar": {
+    "message": "Esse é o botão do Imgkeep. Em outras páginas, ele mostra as imagens para você escolher."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Use o atalho em qualquer site"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Em outros sites, $KEY$ e o botão do Imgkeep na barra de ferramentas precisam da sua permissão uma vez. Eles só olham uma página quando você pressiona ou clica, e nunca a alteram.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Fixe o Imgkeep na barra de ferramentas"
+  },
+  "welcomePinBody": {
+    "message": "Clique na peça de quebra-cabeça ao lado da barra de endereço e depois no alfinete ao lado do Imgkeep. O botão mostra as imagens da página para você escolher, até em sites que bloqueiam o clique direito."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Deixe do seu jeito"
+  },
+  "welcomeSettingsBody": {
+    "message": "Escolha a pasta, os nomes dos arquivos, a qualidade e mais nas Opções."
+  },
+  "welcomeOpenOptions": {
+    "message": "Abrir Opções"
+  },
+  "welcomePrivacy": {
+    "message": "O Imgkeep converte as imagens no seu computador. Nada é enviado."
+  },
+  "optWelcome": {
+    "message": "Primeiros passos"
   }
 }

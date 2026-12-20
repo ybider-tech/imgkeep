@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Beregnet på din computer. Billedet og dets farver forlader den aldrig."
+  },
+  "welcomePageTitle": {
+    "message": "Velkommen til Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep er klar"
+  },
+  "welcomeLead": {
+    "message": "Prøv det på dette billede først. Det tager ti sekunder."
+  },
+  "welcomeImageAlt": {
+    "message": "Et eksempelbillede til at prøve Imgkeep på"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Højreklik på billedet"
+  },
+  "welcomeMenuBody": {
+    "message": "Peg på <strong>Imgkeep</strong>, og vælg <strong>JPG</strong>. Billedet er en WebP-fil, som mange websites bruger, og Imgkeep gemmer det som JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Eller tryk på $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Peg på billedet, og tryk på genvejen. Imgkeep gemmer billedet under markøren i det format, du brugte sidst."
+  },
+  "welcomeSaved": {
+    "message": "Færdig: gemt som $FORMAT$. Det ligger i dine overførsler.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Det virkede ikke. Imgkeeps vindue fortæller hvorfor."
+  },
+  "welcomePointFirst": {
+    "message": "Peg på billedet først, og tryk så på genvejen."
+  },
+  "welcomeToolbar": {
+    "message": "Det er Imgkeeps knap. På andre sider viser den billederne, så du kan vælge."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Brug genvejen på alle websites"
+  },
+  "welcomeTurnOnBody": {
+    "message": "På andre websites skal $KEY$ og Imgkeeps knap på værktøjslinjen have dit OK én gang. De kigger kun på en side, når du trykker eller klikker, og ændrer den aldrig.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Fastgør Imgkeep til værktøjslinjen"
+  },
+  "welcomePinBody": {
+    "message": "Klik på puslespilsbrikken ved siden af adresselinjen og derefter på nålen ved siden af Imgkeep. Knappen viser billederne på siden, så du kan vælge, også på websites, der blokerer højreklik."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Gør det til dit eget"
+  },
+  "welcomeSettingsBody": {
+    "message": "Vælg mappe, filnavne, kvalitet og meget mere under Indstillinger."
+  },
+  "welcomeOpenOptions": {
+    "message": "Åbn Indstillinger"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep konverterer billeder på din computer. Intet bliver uploadet."
+  },
+  "optWelcome": {
+    "message": "Kom godt i gang"
   }
 }

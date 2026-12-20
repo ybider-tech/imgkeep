@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "તમારા કમ્પ્યુટર પર જ ગણાયું. છબી અને તેના રંગો ક્યારેય બહાર જતા નથી."
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep માં આપનું સ્વાગત છે"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep તૈયાર છે"
+  },
+  "welcomeLead": {
+    "message": "પહેલાં આ ચિત્ર પર અજમાવી જુઓ. માત્ર દસ સેકન્ડ લાગશે."
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep અજમાવવા માટેનું નમૂનાનું ચિત્ર"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. ચિત્ર પર રાઇટ-ક્લિક કરો"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong> પર પોઇન્ટર લઈ જાઓ અને <strong>JPG</strong> પસંદ કરો. આ ચિત્ર WebP ફાઇલ છે, જે ઘણી સાઇટ વાપરે છે, અને Imgkeep તેને JPG તરીકે સેવ કરે છે."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. અથવા $KEY$ દબાવો",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "ચિત્ર પર પોઇન્ટર રાખો અને શૉર્ટકટ દબાવો. Imgkeep પોઇન્ટર નીચેનું ચિત્ર તમે છેલ્લે વાપરેલા ફોર્મેટમાં સેવ કરે છે."
+  },
+  "welcomeSaved": {
+    "message": "થઈ ગયું: $FORMAT$ તરીકે સેવ થયું. તે તમારા ડાઉનલોડમાં છે.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "એ ન ચાલ્યું. Imgkeep ની વિન્ડો કારણ જણાવે છે."
+  },
+  "welcomePointFirst": {
+    "message": "પહેલાં ચિત્ર પર પોઇન્ટર રાખો, પછી શૉર્ટકટ દબાવો."
+  },
+  "welcomeToolbar": {
+    "message": "આ Imgkeep નું બટન છે. બીજાં પેજ પર તે પસંદ કરવા માટે ચિત્રો બતાવે છે."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "કોઈ પણ સાઇટ પર શૉર્ટકટ વાપરો"
+  },
+  "welcomeTurnOnBody": {
+    "message": "બીજી સાઇટ પર $KEY$ અને ટૂલબારમાંના Imgkeep ના બટનને એક વાર તમારી મંજૂરી જોઈએ. તમે દબાવો કે ક્લિક કરો ત્યારે જ તે પેજ જુએ છે, અને તેને ક્યારેય બદલતાં નથી.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep ને ટૂલબાર પર પિન કરો"
+  },
+  "welcomePinBody": {
+    "message": "સરનામાં બારની બાજુમાં પઝલના ટુકડા પર ક્લિક કરો, પછી Imgkeep ની બાજુની પિન પર. તેનું બટન પેજ પરનાં ચિત્રો પસંદ કરવા માટે બતાવે છે, રાઇટ-ક્લિક રોકતી સાઇટ પર પણ."
+  },
+  "welcomeSettingsTitle": {
+    "message": "તમારી રીતે ગોઠવો"
+  },
+  "welcomeSettingsBody": {
+    "message": "ફોલ્ડર, ફાઇલનાં નામ, ગુણવત્તા અને વધુ વિકલ્પોમાં પસંદ કરો."
+  },
+  "welcomeOpenOptions": {
+    "message": "વિકલ્પો ખોલો"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep તમારા કમ્પ્યુટર પર જ ચિત્રો બદલે છે. કંઈ અપલોડ થતું નથી."
+  },
+  "optWelcome": {
+    "message": "શરૂઆત"
   }
 }

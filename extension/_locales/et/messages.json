@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Arvutatud sinu arvutis. Pilt ega selle värvid sealt ei lahku."
+  },
+  "welcomePageTitle": {
+    "message": "Tere tulemast Imgkeepi"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep on valmis"
+  },
+  "welcomeLead": {
+    "message": "Proovi seda kõigepealt sellel pildil. See võtab kümme sekundit."
+  },
+  "welcomeImageAlt": {
+    "message": "Näidispilt, millel Imgkeepi proovida"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Paremklõpsa pildil"
+  },
+  "welcomeMenuBody": {
+    "message": "Vii kursor kohale <strong>Imgkeep</strong> ja vali <strong>JPG</strong>. Pilt on WebP-fail, mida kasutavad paljud saidid, ja Imgkeep salvestab selle JPG-na."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Või vajuta $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Vii kursor pildile ja vajuta kiirklahvi. Imgkeep salvestab kursori all oleva pildi viimati kasutatud vormingus."
+  },
+  "welcomeSaved": {
+    "message": "Valmis: salvestatud kui $FORMAT$. See on sinu allalaadimistes.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "See ei õnnestunud. Imgkeepi aknas on kirjas, miks."
+  },
+  "welcomePointFirst": {
+    "message": "Vii kursor kõigepealt pildile ja vajuta siis kiirklahvi."
+  },
+  "welcomeToolbar": {
+    "message": "See on Imgkeepi nupp. Teistel lehtedel näitab see pilte, mille seast valida."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Kasuta kiirklahvi igal saidil"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Teistel saitidel vajavad $KEY$ ja Imgkeepi tööriistariba nupp üks kord sinu nõusolekut. Need vaatavad lehte ainult siis, kui vajutad või klõpsad, ega muuda seda kunagi.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Kinnita Imgkeep tööriistaribale"
+  },
+  "welcomePinBody": {
+    "message": "Klõpsa aadressiriba kõrval oleval pusletükil ja siis Imgkeepi kõrval oleval nõelal. Selle nupp näitab lehe pilte, mille seast valida, ka saitidel, mis paremklõpsu blokeerivad."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Sea see endale sobivaks"
+  },
+  "welcomeSettingsBody": {
+    "message": "Kausta, failinimed, kvaliteedi ja muu valid seadetes."
+  },
+  "welcomeOpenOptions": {
+    "message": "Ava seaded"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep teisendab pilte sinu arvutis. Midagi ei laadita üles."
+  },
+  "optWelcome": {
+    "message": "Alustamine"
   }
 }

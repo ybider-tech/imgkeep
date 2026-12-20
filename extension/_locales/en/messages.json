@@ -989,5 +989,91 @@
   "paletteNote": {
     "message": "Worked out on your computer. The image and its colours never leave it.",
     "description": "Small print at the bottom of the palette window"
+  },
+  "welcomePageTitle": {
+    "message": "Welcome to Imgkeep",
+    "description": "Browser tab title of the page shown once after installing."
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep is ready",
+    "description": "Main heading of the welcome page."
+  },
+  "welcomeLead": {
+    "message": "Try it on this picture first. It takes ten seconds."
+  },
+  "welcomeImageAlt": {
+    "message": "A sample picture to try Imgkeep on",
+    "description": "Alt text of the sample picture (mountains at sunset)."
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Right-click the picture"
+  },
+  "welcomeMenuBody": {
+    "message": "Point to <strong>Imgkeep</strong> and choose <strong>JPG</strong>. The picture is a WebP file, the kind many sites use, and Imgkeep saves it as a JPG.",
+    "description": "Keep the <strong> tags around the two names. Imgkeep and JPG stay as they are."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Or press $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Point at the picture and press the shortcut. Imgkeep saves the picture under the pointer, in the format you used last."
+  },
+  "welcomeSaved": {
+    "message": "Done: saved as $FORMAT$. It's in your downloads.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "That didn't work. Imgkeep's window says why."
+  },
+  "welcomePointFirst": {
+    "message": "Point at the picture first, then press the shortcut."
+  },
+  "welcomeToolbar": {
+    "message": "That's Imgkeep's button. On other pages, it shows the images to choose from."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Use the shortcut on any site"
+  },
+  "welcomeTurnOnBody": {
+    "message": "On other sites, $KEY$ and Imgkeep's toolbar button need your OK once. They only look at a page when you press or click, and never change it.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Pin Imgkeep to the toolbar"
+  },
+  "welcomePinBody": {
+    "message": "Click the puzzle piece next to the address bar, then the pin next to Imgkeep. Its button shows the images on the page to choose from, even on sites that block the right-click."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Make it yours"
+  },
+  "welcomeSettingsBody": {
+    "message": "Choose the folder, file names, quality and more in Options."
+  },
+  "welcomeOpenOptions": {
+    "message": "Open Options"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep converts images on your computer. Nothing is uploaded."
+  },
+  "optWelcome": {
+    "message": "Getting started",
+    "description": "Link in the Options footer that opens the welcome page again."
   }
 }

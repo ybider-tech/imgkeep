@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "הצבעים מחושבים במחשב שלך. התמונה והצבעים שלה לא יוצאים ממנו."
+  },
+  "welcomePageTitle": {
+    "message": "ברוכים הבאים ל-Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep מוכן"
+  },
+  "welcomeLead": {
+    "message": "כדאי לנסות קודם על התמונה הזו. זה לוקח עשר שניות."
+  },
+  "welcomeImageAlt": {
+    "message": "תמונה לדוגמה לניסיון של Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. לוחצים לחיצה ימנית על התמונה"
+  },
+  "welcomeMenuBody": {
+    "message": "מצביעים על <strong>Imgkeep</strong> ובוחרים <strong>JPG</strong>. התמונה היא קובץ WebP, הסוג שאתרים רבים משתמשים בו, ו-Imgkeep שומר אותה כ-JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. או לוחצים על $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "מצביעים על התמונה ולוחצים על קיצור המקשים. Imgkeep שומר את התמונה שמתחת לסמן בפורמט שבו השתמשתם לאחרונה."
+  },
+  "welcomeSaved": {
+    "message": "בוצע: נשמר כ-$FORMAT$. הקובץ נמצא בהורדות.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "זה לא הצליח. החלון של Imgkeep מסביר למה."
+  },
+  "welcomePointFirst": {
+    "message": "קודם מצביעים על התמונה, ואז לוחצים על קיצור המקשים."
+  },
+  "welcomeToolbar": {
+    "message": "זה הכפתור של Imgkeep. בדפים אחרים הוא מציג את התמונות כדי לבחור מהן."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "שימוש בקיצור המקשים בכל אתר"
+  },
+  "welcomeTurnOnBody": {
+    "message": "באתרים אחרים, $KEY$ והכפתור של Imgkeep בסרגל הכלים צריכים את האישור שלכם פעם אחת. הם מסתכלים על דף רק כשלוחצים על המקש או על הכפתור, ואף פעם לא משנים אותו.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "הצמדת Imgkeep לסרגל הכלים"
+  },
+  "welcomePinBody": {
+    "message": "לוחצים על חלק הפאזל ליד שורת הכתובת, ואז על הנעץ ליד Imgkeep. הכפתור שלו מציג את התמונות בדף כדי לבחור מהן, גם באתרים שחוסמים לחיצה ימנית."
+  },
+  "welcomeSettingsTitle": {
+    "message": "להתאים אותו לעצמכם"
+  },
+  "welcomeSettingsBody": {
+    "message": "את התיקייה, שמות הקבצים, האיכות ועוד בוחרים באפשרויות."
+  },
+  "welcomeOpenOptions": {
+    "message": "פתיחת האפשרויות"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep ממיר תמונות במחשב שלכם. שום דבר לא מועלה."
+  },
+  "optWelcome": {
+    "message": "איך מתחילים"
   }
 }

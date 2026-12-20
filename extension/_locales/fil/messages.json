@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Ginawa sa computer mo. Hindi ito inaalis dito ang larawan at ang mga kulay nito."
+  },
+  "welcomePageTitle": {
+    "message": "Maligayang pagdating sa Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Handa na ang Imgkeep"
+  },
+  "welcomeLead": {
+    "message": "Subukan mo muna ito sa larawang ito. Sampung segundo lang."
+  },
+  "welcomeImageAlt": {
+    "message": "Isang sample na larawan para subukan ang Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. I-right-click ang larawan"
+  },
+  "welcomeMenuBody": {
+    "message": "Tumuro sa <strong>Imgkeep</strong> at piliin ang <strong>JPG</strong>. WebP file ang larawan, ang uring gamit ng maraming site, at sine-save ito ng Imgkeep bilang JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. O pindutin ang $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Tumuro sa larawan at pindutin ang shortcut. Sine-save ng Imgkeep ang larawang nasa ilalim ng pointer sa format na huli mong ginamit."
+  },
+  "welcomeSaved": {
+    "message": "Tapos na: na-save bilang $FORMAT$. Nasa downloads mo ito.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Hindi gumana. Sinasabi ng window ng Imgkeep kung bakit."
+  },
+  "welcomePointFirst": {
+    "message": "Tumuro muna sa larawan, saka pindutin ang shortcut."
+  },
+  "welcomeToolbar": {
+    "message": "Iyan ang button ng Imgkeep. Sa ibang page, ipinapakita nito ang mga larawang mapagpipilian."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Gamitin ang shortcut sa kahit anong site"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Sa ibang site, kailangan ng $KEY$ at ng button ng Imgkeep sa toolbar ang pahintulot mo nang isang beses. Tumitingin lang sila sa page kapag pumindot o nag-click ka, at hindi nila ito binabago kailanman.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "I-pin ang Imgkeep sa toolbar"
+  },
+  "welcomePinBody": {
+    "message": "I-click ang piraso ng puzzle sa tabi ng address bar, saka ang pin sa tabi ng Imgkeep. Ipinapakita ng button nito ang mga larawan sa page na mapagpipilian, kahit sa mga site na humaharang sa right-click."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Gawin itong sa iyo"
+  },
+  "welcomeSettingsBody": {
+    "message": "Piliin ang folder, mga pangalan ng file, kalidad, at iba pa sa Options."
+  },
+  "welcomeOpenOptions": {
+    "message": "Buksan ang Options"
+  },
+  "welcomePrivacy": {
+    "message": "Kino-convert ng Imgkeep ang mga larawan sa computer mo. Walang ina-upload."
+  },
+  "optWelcome": {
+    "message": "Pagsisimula"
   }
 }

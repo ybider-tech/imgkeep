@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Calculat pe computerul tău. Imaginea și culorile ei nu pleacă de aici."
+  },
+  "welcomePageTitle": {
+    "message": "Bun venit în Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep este gata"
+  },
+  "welcomeLead": {
+    "message": "Încearcă-l mai întâi pe această imagine. Durează zece secunde."
+  },
+  "welcomeImageAlt": {
+    "message": "O imagine exemplu pentru a încerca Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Fă clic dreapta pe imagine"
+  },
+  "welcomeMenuBody": {
+    "message": "Indică <strong>Imgkeep</strong> și alege <strong>JPG</strong>. Imaginea este un fișier WebP, tipul folosit de multe site-uri, iar Imgkeep o salvează ca JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Sau apasă $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Indică imaginea și apasă comanda rapidă. Imgkeep salvează imaginea de sub cursor în ultimul format folosit."
+  },
+  "welcomeSaved": {
+    "message": "Gata: salvată ca $FORMAT$. O găsești în descărcări.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Nu a mers. Fereastra Imgkeep îți spune de ce."
+  },
+  "welcomePointFirst": {
+    "message": "Mai întâi indică imaginea, apoi apasă comanda rapidă."
+  },
+  "welcomeToolbar": {
+    "message": "Acesta este butonul Imgkeep. Pe alte pagini, arată imaginile dintre care poți alege."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Folosește comanda rapidă pe orice site"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Pe alte site-uri, $KEY$ și butonul Imgkeep din bara de instrumente au nevoie o singură dată de acordul tău. Se uită la o pagină doar când apeși sau dai clic și nu o modifică niciodată.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Fixează Imgkeep în bara de instrumente"
+  },
+  "welcomePinBody": {
+    "message": "Fă clic pe piesa de puzzle de lângă bara de adrese, apoi pe pioneza de lângă Imgkeep. Butonul lui arată imaginile din pagină dintre care poți alege, chiar și pe site-urile care blochează clicul dreapta."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Fă-l pe gustul tău"
+  },
+  "welcomeSettingsBody": {
+    "message": "Alege dosarul, numele fișierelor, calitatea și altele în Opțiuni."
+  },
+  "welcomeOpenOptions": {
+    "message": "Deschide Opțiuni"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep convertește imaginile pe computerul tău. Nimic nu este încărcat."
+  },
+  "optWelcome": {
+    "message": "Primii pași"
   }
 }

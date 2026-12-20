@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Calculat al teu ordinador. Ni la imatge ni els seus colors en surten mai."
+  },
+  "welcomePageTitle": {
+    "message": "Benvingut a Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep ja està a punt"
+  },
+  "welcomeLead": {
+    "message": "Prova'l primer amb aquesta imatge. Només són deu segons."
+  },
+  "welcomeImageAlt": {
+    "message": "Una imatge de mostra per provar Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Fes clic amb el botó dret a la imatge"
+  },
+  "welcomeMenuBody": {
+    "message": "Ves a <strong>Imgkeep</strong> i tria <strong>JPG</strong>. La imatge és un fitxer WebP, el tipus que fan servir molts llocs, i Imgkeep la desa com a JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. O prem $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Posa el punter sobre la imatge i prem la drecera. Imgkeep desa la imatge que hi ha sota el punter en el format que vas fer servir l'última vegada."
+  },
+  "welcomeSaved": {
+    "message": "Fet: desada com a $FORMAT$. És a les teves baixades.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "No ha funcionat. La finestra d'Imgkeep t'explica per què."
+  },
+  "welcomePointFirst": {
+    "message": "Primer posa el punter sobre la imatge i després prem la drecera."
+  },
+  "welcomeToolbar": {
+    "message": "Aquest és el botó d'Imgkeep. En altres pàgines, mostra les imatges perquè en triïs una."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Fes servir la drecera a qualsevol lloc web"
+  },
+  "welcomeTurnOnBody": {
+    "message": "En altres llocs, $KEY$ i el botó d'Imgkeep de la barra d'eines necessiten el teu permís una vegada. Només miren la pàgina quan prems o fas clic, i no la canvien mai.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Fixa Imgkeep a la barra d'eines"
+  },
+  "welcomePinBody": {
+    "message": "Fes clic a la peça de trencaclosques que hi ha al costat de la barra d'adreces i després a la xinxeta que hi ha al costat d'Imgkeep. El seu botó mostra les imatges de la pàgina perquè en triïs una, fins i tot als llocs que bloquegen el clic dret."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Fes-lo a la teva manera"
+  },
+  "welcomeSettingsBody": {
+    "message": "Tria la carpeta, els noms dels fitxers, la qualitat i més a les Opcions."
+  },
+  "welcomeOpenOptions": {
+    "message": "Obre les Opcions"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep converteix les imatges al teu ordinador. No es puja res."
+  },
+  "optWelcome": {
+    "message": "Primers passos"
   }
 }

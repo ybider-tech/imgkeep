@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "全部在你的電腦上運算，圖片和顏色都不會外傳。"
+  },
+  "welcomePageTitle": {
+    "message": "歡迎使用 Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep 已準備就緒"
+  },
+  "welcomeLead": {
+    "message": "先用這張圖片試試看，只要十秒鐘。"
+  },
+  "welcomeImageAlt": {
+    "message": "用來試用 Imgkeep 的範例圖片"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. 在圖片上按右鍵"
+  },
+  "welcomeMenuBody": {
+    "message": "指向 <strong>Imgkeep</strong>，然後選擇 <strong>JPG</strong>。這張圖片是許多網站都在用的 WebP 檔案，Imgkeep 會將它儲存為 JPG。"
+  },
+  "welcomeKeyTitle": {
+    "message": "2. 或按下 $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "將指標移到圖片上，然後按下快速鍵。Imgkeep 會以你上次使用的格式儲存指標下方的圖片。"
+  },
+  "welcomeSaved": {
+    "message": "完成：已儲存為 $FORMAT$，在你的下載資料夾中。",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "沒有成功。Imgkeep 的視窗會說明原因。"
+  },
+  "welcomePointFirst": {
+    "message": "請先將指標移到圖片上，再按下快速鍵。"
+  },
+  "welcomeToolbar": {
+    "message": "這是 Imgkeep 的按鈕。在其他頁面上，它會列出頁面中的圖片供你選擇。"
+  },
+  "welcomeTurnOnTitle": {
+    "message": "在任何網站上使用快速鍵"
+  },
+  "welcomeTurnOnBody": {
+    "message": "在其他網站上，$KEY$ 和工具列上的 Imgkeep 按鈕需要你同意一次。它們只在你按鍵或點擊時查看頁面，絕不會變更頁面。",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "將 Imgkeep 釘選到工具列"
+  },
+  "welcomePinBody": {
+    "message": "點擊網址列旁的拼圖圖示，再點擊 Imgkeep 旁的圖釘。點擊它的按鈕，即使在禁止右鍵的網站上，也能從頁面圖片中選擇。"
+  },
+  "welcomeSettingsTitle": {
+    "message": "依你的習慣設定"
+  },
+  "welcomeSettingsBody": {
+    "message": "在「選項」中選擇資料夾、檔案名稱、畫質等。"
+  },
+  "welcomeOpenOptions": {
+    "message": "開啟選項"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep 在你的電腦上轉換圖片，不會上傳任何內容。"
+  },
+  "optWelcome": {
+    "message": "入門指南"
   }
 }

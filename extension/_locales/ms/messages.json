@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Dikira pada komputer anda. Imej dan warnanya tidak pernah keluar daripadanya."
+  },
+  "welcomePageTitle": {
+    "message": "Selamat datang ke Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep sudah sedia"
+  },
+  "welcomeLead": {
+    "message": "Cuba pada gambar ini dahulu. Hanya sepuluh saat."
+  },
+  "welcomeImageAlt": {
+    "message": "Gambar contoh untuk mencuba Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Klik kanan pada gambar"
+  },
+  "welcomeMenuBody": {
+    "message": "Tuju ke <strong>Imgkeep</strong> dan pilih <strong>JPG</strong>. Gambar ini fail WebP, jenis yang digunakan banyak laman, dan Imgkeep menyimpannya sebagai JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Atau tekan $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Tuju ke gambar dan tekan pintasan. Imgkeep menyimpan gambar di bawah penuding dalam format yang terakhir anda gunakan."
+  },
+  "welcomeSaved": {
+    "message": "Selesai: disimpan sebagai $FORMAT$. Ia ada dalam muat turun anda.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Tidak berjaya. Tetingkap Imgkeep menerangkan sebabnya."
+  },
+  "welcomePointFirst": {
+    "message": "Tuju ke gambar dahulu, kemudian tekan pintasan."
+  },
+  "welcomeToolbar": {
+    "message": "Itulah butang Imgkeep. Di halaman lain, ia menunjukkan imej untuk dipilih."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Gunakan pintasan di mana-mana laman"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Di laman lain, $KEY$ dan butang Imgkeep pada bar alat memerlukan kebenaran anda sekali. Ia hanya melihat halaman apabila anda menekan atau mengklik, dan tidak pernah mengubahnya.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Pinkan Imgkeep pada bar alat"
+  },
+  "welcomePinBody": {
+    "message": "Klik kepingan teka-teki di sebelah bar alamat, kemudian pin di sebelah Imgkeep. Butangnya menunjukkan imej pada halaman untuk dipilih, walaupun di laman yang menyekat klik kanan."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Jadikan ia milik anda"
+  },
+  "welcomeSettingsBody": {
+    "message": "Pilih folder, nama fail, kualiti dan banyak lagi dalam Pilihan."
+  },
+  "welcomeOpenOptions": {
+    "message": "Buka Pilihan"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep menukar imej pada komputer anda. Tiada apa yang dimuat naik."
+  },
+  "optWelcome": {
+    "message": "Bermula"
   }
 }

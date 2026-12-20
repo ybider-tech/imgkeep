@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "คำนวณบนเครื่องของคุณ ภาพและสีของภาพไม่ถูกส่งออกไปไหน"
+  },
+  "welcomePageTitle": {
+    "message": "ยินดีต้อนรับสู่ Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep พร้อมใช้งานแล้ว"
+  },
+  "welcomeLead": {
+    "message": "ลองกับรูปนี้ก่อน ใช้เวลาแค่สิบวินาที"
+  },
+  "welcomeImageAlt": {
+    "message": "รูปตัวอย่างสำหรับลองใช้ Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. คลิกขวาที่รูป"
+  },
+  "welcomeMenuBody": {
+    "message": "ชี้ไปที่ <strong>Imgkeep</strong> แล้วเลือก <strong>JPG</strong> รูปนี้เป็นไฟล์ WebP แบบที่หลายเว็บไซต์ใช้ และ Imgkeep จะบันทึกเป็น JPG"
+  },
+  "welcomeKeyTitle": {
+    "message": "2. หรือกด $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "ชี้ที่รูปแล้วกดแป้นลัด Imgkeep จะบันทึกรูปที่อยู่ใต้ตัวชี้ในรูปแบบที่คุณใช้ล่าสุด"
+  },
+  "welcomeSaved": {
+    "message": "เรียบร้อย: บันทึกเป็น $FORMAT$ แล้ว อยู่ในโฟลเดอร์ดาวน์โหลดของคุณ",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "ไม่สำเร็จ หน้าต่างของ Imgkeep บอกสาเหตุไว้"
+  },
+  "welcomePointFirst": {
+    "message": "ชี้ที่รูปก่อน แล้วค่อยกดแป้นลัด"
+  },
+  "welcomeToolbar": {
+    "message": "นี่คือปุ่มของ Imgkeep ในหน้าอื่น ปุ่มนี้จะแสดงรูปให้เลือก"
+  },
+  "welcomeTurnOnTitle": {
+    "message": "ใช้แป้นลัดได้ทุกเว็บไซต์"
+  },
+  "welcomeTurnOnBody": {
+    "message": "ในเว็บไซต์อื่น $KEY$ และปุ่ม Imgkeep บนแถบเครื่องมือต้องได้รับอนุญาตจากคุณหนึ่งครั้ง จะดูหน้าเว็บเฉพาะตอนที่คุณกดหรือคลิกเท่านั้น และไม่เปลี่ยนแปลงหน้าเว็บเลย",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "ปักหมุด Imgkeep ไว้บนแถบเครื่องมือ"
+  },
+  "welcomePinBody": {
+    "message": "คลิกชิ้นจิ๊กซอว์ข้างแถบที่อยู่ แล้วคลิกหมุดข้าง Imgkeep ปุ่มของมันจะแสดงรูปในหน้าให้เลือก แม้ในเว็บไซต์ที่บล็อกการคลิกขวา"
+  },
+  "welcomeSettingsTitle": {
+    "message": "ปรับให้เป็นแบบของคุณ"
+  },
+  "welcomeSettingsBody": {
+    "message": "เลือกโฟลเดอร์ ชื่อไฟล์ คุณภาพ และอื่นๆ ได้ในหน้าตัวเลือก"
+  },
+  "welcomeOpenOptions": {
+    "message": "เปิดตัวเลือก"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep แปลงรูปบนคอมพิวเตอร์ของคุณ ไม่มีอะไรถูกอัปโหลด"
+  },
+  "optWelcome": {
+    "message": "เริ่มต้นใช้งาน"
   }
 }

@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Được xử lý ngay trên máy bạn. Ảnh và màu của nó không bao giờ rời khỏi máy."
+  },
+  "welcomePageTitle": {
+    "message": "Chào mừng bạn đến với Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep đã sẵn sàng"
+  },
+  "welcomeLead": {
+    "message": "Hãy thử trên bức ảnh này trước. Chỉ mất mười giây."
+  },
+  "welcomeImageAlt": {
+    "message": "Ảnh mẫu để thử Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Nhấp chuột phải vào ảnh"
+  },
+  "welcomeMenuBody": {
+    "message": "Trỏ vào <strong>Imgkeep</strong> và chọn <strong>JPG</strong>. Ảnh này là tệp WebP, loại mà nhiều trang web dùng, và Imgkeep lưu nó thành JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Hoặc nhấn $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Trỏ vào ảnh và nhấn phím tắt. Imgkeep lưu ảnh dưới con trỏ theo định dạng bạn dùng lần gần nhất."
+  },
+  "welcomeSaved": {
+    "message": "Xong: đã lưu thành $FORMAT$. Tệp nằm trong thư mục tải xuống của bạn.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Không được. Cửa sổ Imgkeep cho biết lý do."
+  },
+  "welcomePointFirst": {
+    "message": "Hãy trỏ vào ảnh trước, rồi nhấn phím tắt."
+  },
+  "welcomeToolbar": {
+    "message": "Đó là nút của Imgkeep. Ở các trang khác, nút này hiện các ảnh để bạn chọn."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Dùng phím tắt trên mọi trang web"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Trên các trang web khác, $KEY$ và nút Imgkeep trên thanh công cụ cần bạn cho phép một lần. Chúng chỉ xem trang khi bạn nhấn phím hoặc nhấp, và không bao giờ thay đổi trang.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Ghim Imgkeep vào thanh công cụ"
+  },
+  "welcomePinBody": {
+    "message": "Nhấp vào mảnh ghép cạnh thanh địa chỉ, rồi nhấp vào ghim cạnh Imgkeep. Nút của nó hiện các ảnh trên trang để bạn chọn, kể cả trên trang chặn nhấp chuột phải."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Tùy chỉnh theo ý bạn"
+  },
+  "welcomeSettingsBody": {
+    "message": "Chọn thư mục, tên tệp, chất lượng và hơn thế nữa trong Tùy chọn."
+  },
+  "welcomeOpenOptions": {
+    "message": "Mở Tùy chọn"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep chuyển đổi ảnh ngay trên máy tính của bạn. Không có gì được tải lên."
+  },
+  "optWelcome": {
+    "message": "Bắt đầu"
   }
 }

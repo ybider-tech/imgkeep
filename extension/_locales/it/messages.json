@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Calcolato sul tuo computer. L'immagine e i suoi colori non lo lasciano mai."
+  },
+  "welcomePageTitle": {
+    "message": "Benvenuto in Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep è pronto"
+  },
+  "welcomeLead": {
+    "message": "Provalo prima su questa immagine. Ci vogliono dieci secondi."
+  },
+  "welcomeImageAlt": {
+    "message": "Un'immagine di esempio per provare Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Fai clic destro sull'immagine"
+  },
+  "welcomeMenuBody": {
+    "message": "Vai su <strong>Imgkeep</strong> e scegli <strong>JPG</strong>. L'immagine è un file WebP, il tipo usato da molti siti, e Imgkeep la salva come JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Oppure premi $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Punta l'immagine e premi la scorciatoia. Imgkeep salva l'immagine sotto il puntatore nell'ultimo formato che hai usato."
+  },
+  "welcomeSaved": {
+    "message": "Fatto: salvata come $FORMAT$. La trovi nei tuoi download.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Non ha funzionato. La finestra di Imgkeep ti spiega perché."
+  },
+  "welcomePointFirst": {
+    "message": "Prima punta l'immagine, poi premi la scorciatoia."
+  },
+  "welcomeToolbar": {
+    "message": "Questo è il pulsante di Imgkeep. Nelle altre pagine mostra le immagini tra cui scegliere."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Usa la scorciatoia su qualsiasi sito"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Sugli altri siti, $KEY$ e il pulsante di Imgkeep nella barra degli strumenti hanno bisogno del tuo consenso una volta. Guardano una pagina solo quando premi o fai clic, e non la modificano mai.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Fissa Imgkeep nella barra degli strumenti"
+  },
+  "welcomePinBody": {
+    "message": "Fai clic sul pezzo di puzzle accanto alla barra degli indirizzi, poi sulla puntina accanto a Imgkeep. Il suo pulsante mostra le immagini della pagina tra cui scegliere, anche sui siti che bloccano il clic destro."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Rendilo tuo"
+  },
+  "welcomeSettingsBody": {
+    "message": "Scegli la cartella, i nomi dei file, la qualità e altro nelle Opzioni."
+  },
+  "welcomeOpenOptions": {
+    "message": "Apri Opzioni"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep converte le immagini sul tuo computer. Non viene caricato nulla."
+  },
+  "optWelcome": {
+    "message": "Per iniziare"
   }
 }

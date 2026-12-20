@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Laskettu omalla koneellasi. Kuva ja sen värit eivät lähde sieltä minnekään."
+  },
+  "welcomePageTitle": {
+    "message": "Tervetuloa Imgkeepiin"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep on valmis"
+  },
+  "welcomeLead": {
+    "message": "Kokeile sitä ensin tähän kuvaan. Se vie kymmenen sekuntia."
+  },
+  "welcomeImageAlt": {
+    "message": "Esimerkkikuva Imgkeepin kokeilemiseen"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Napsauta kuvaa hiiren oikealla painikkeella"
+  },
+  "welcomeMenuBody": {
+    "message": "Osoita kohtaa <strong>Imgkeep</strong> ja valitse <strong>JPG</strong>. Kuva on WebP-tiedosto, jollaisia monet sivustot käyttävät, ja Imgkeep tallentaa sen JPG-muodossa."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Tai paina $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Osoita kuvaa ja paina pikanäppäintä. Imgkeep tallentaa osoittimen alla olevan kuvan viimeksi käyttämässäsi muodossa."
+  },
+  "welcomeSaved": {
+    "message": "Valmis: tallennettu muodossa $FORMAT$. Se on latauksissasi.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Se ei onnistunut. Imgkeepin ikkunassa kerrotaan syy."
+  },
+  "welcomePointFirst": {
+    "message": "Osoita ensin kuvaa ja paina sitten pikanäppäintä."
+  },
+  "welcomeToolbar": {
+    "message": "Tämä on Imgkeepin painike. Muilla sivuilla se näyttää kuvat, joista voit valita."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Käytä pikanäppäintä millä tahansa sivustolla"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Muilla sivustoilla $KEY$ ja Imgkeepin työkalupalkin painike tarvitsevat lupasi kerran. Ne katsovat sivua vain, kun painat näppäintä tai napsautat, eivätkä koskaan muuta sitä.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Kiinnitä Imgkeep työkalupalkkiin"
+  },
+  "welcomePinBody": {
+    "message": "Napsauta osoiterivin vieressä olevaa palapelin palaa ja sitten Imgkeepin vieressä olevaa nastaa. Sen painike näyttää sivun kuvat, joista voit valita, myös sivustoilla, jotka estävät oikean napsautuksen."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Tee siitä omasi"
+  },
+  "welcomeSettingsBody": {
+    "message": "Valitse kansio, tiedostonimet, laatu ja muuta Asetuksissa."
+  },
+  "welcomeOpenOptions": {
+    "message": "Avaa Asetukset"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep muuntaa kuvat tietokoneellasi. Mitään ei ladata palvelimelle."
+  },
+  "optWelcome": {
+    "message": "Aloitus"
   }
 }

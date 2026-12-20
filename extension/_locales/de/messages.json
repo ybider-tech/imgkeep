@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Wird auf deinem Computer berechnet. Das Bild und seine Farben verlassen ihn nie."
+  },
+  "welcomePageTitle": {
+    "message": "Willkommen bei Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep ist bereit"
+  },
+  "welcomeLead": {
+    "message": "Probier es zuerst an diesem Bild aus. Das dauert zehn Sekunden."
+  },
+  "welcomeImageAlt": {
+    "message": "Ein Beispielbild zum Ausprobieren von Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Klick mit der rechten Maustaste auf das Bild"
+  },
+  "welcomeMenuBody": {
+    "message": "Zeig auf <strong>Imgkeep</strong> und wähle <strong>JPG</strong>. Das Bild ist eine WebP-Datei, wie sie viele Websites verwenden, und Imgkeep speichert es als JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Oder drück $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Zeig auf das Bild und drück das Tastenkürzel. Imgkeep speichert das Bild unter dem Mauszeiger im zuletzt verwendeten Format."
+  },
+  "welcomeSaved": {
+    "message": "Fertig: als $FORMAT$ gespeichert. Du findest es in deinen Downloads.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Das hat nicht geklappt. Im Fenster von Imgkeep steht, warum."
+  },
+  "welcomePointFirst": {
+    "message": "Zeig zuerst auf das Bild und drück dann das Tastenkürzel."
+  },
+  "welcomeToolbar": {
+    "message": "Das ist die Schaltfläche von Imgkeep. Auf anderen Seiten zeigt sie die Bilder zur Auswahl."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Das Tastenkürzel auf jeder Website nutzen"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Auf anderen Websites brauchen $KEY$ und die Schaltfläche von Imgkeep in der Symbolleiste einmal dein OK. Sie sehen sich eine Seite nur an, wenn du drückst oder klickst, und verändern sie nie.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep an die Symbolleiste anheften"
+  },
+  "welcomePinBody": {
+    "message": "Klick auf das Puzzleteil neben der Adressleiste und dann auf die Stecknadel neben Imgkeep. Die Schaltfläche zeigt die Bilder auf der Seite zur Auswahl, auch auf Websites, die den Rechtsklick sperren."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Richte es nach deinen Wünschen ein"
+  },
+  "welcomeSettingsBody": {
+    "message": "Ordner, Dateinamen, Qualität und mehr wählst du in den Optionen."
+  },
+  "welcomeOpenOptions": {
+    "message": "Optionen öffnen"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep wandelt Bilder auf deinem Computer um. Nichts wird hochgeladen."
+  },
+  "optWelcome": {
+    "message": "Erste Schritte"
   }
 }

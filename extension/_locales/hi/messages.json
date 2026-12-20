@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "आपके कंप्यूटर पर निकाला जाता है। इमेज और उसके रंग कभी बाहर नहीं जाते।"
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep में आपका स्वागत है"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep तैयार है"
+  },
+  "welcomeLead": {
+    "message": "पहले इस तस्वीर पर आज़माकर देखें। बस दस सेकंड लगेंगे।"
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep आज़माने के लिए एक नमूना तस्वीर"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. तस्वीर पर राइट-क्लिक करें"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong> पर पॉइंटर ले जाएं और <strong>JPG</strong> चुनें। यह तस्वीर एक WebP फ़ाइल है, जिसे कई साइटें इस्तेमाल करती हैं, और Imgkeep इसे JPG के रूप में सेव करता है।"
+  },
+  "welcomeKeyTitle": {
+    "message": "2. या $KEY$ दबाएं",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "तस्वीर पर पॉइंटर रखें और शॉर्टकट दबाएं। Imgkeep पॉइंटर के नीचे की तस्वीर को उसी फ़ॉर्मैट में सेव करता है जो आपने पिछली बार इस्तेमाल किया था।"
+  },
+  "welcomeSaved": {
+    "message": "हो गया: $FORMAT$ के रूप में सेव हुआ। यह आपके डाउनलोड में है।",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "यह काम नहीं किया। Imgkeep की विंडो में वजह लिखी है।"
+  },
+  "welcomePointFirst": {
+    "message": "पहले तस्वीर पर पॉइंटर रखें, फिर शॉर्टकट दबाएं।"
+  },
+  "welcomeToolbar": {
+    "message": "यह Imgkeep का बटन है। दूसरे पेजों पर यह चुनने के लिए तस्वीरें दिखाता है।"
+  },
+  "welcomeTurnOnTitle": {
+    "message": "किसी भी साइट पर शॉर्टकट इस्तेमाल करें"
+  },
+  "welcomeTurnOnBody": {
+    "message": "दूसरी साइटों पर $KEY$ और टूलबार में Imgkeep के बटन को एक बार आपकी मंज़ूरी चाहिए। ये पेज को सिर्फ़ तभी देखते हैं जब आप दबाते या क्लिक करते हैं, और उसे कभी नहीं बदलते।",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep को टूलबार पर पिन करें"
+  },
+  "welcomePinBody": {
+    "message": "एड्रेस बार के पास पज़ल के टुकड़े पर क्लिक करें, फिर Imgkeep के पास पिन पर। इसका बटन पेज की तस्वीरें चुनने के लिए दिखाता है, उन साइटों पर भी जो राइट-क्लिक रोकती हैं।"
+  },
+  "welcomeSettingsTitle": {
+    "message": "इसे अपने हिसाब से बनाएं"
+  },
+  "welcomeSettingsBody": {
+    "message": "फ़ोल्डर, फ़ाइल के नाम, क्वालिटी और भी बहुत कुछ विकल्पों में चुनें।"
+  },
+  "welcomeOpenOptions": {
+    "message": "विकल्प खोलें"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep तस्वीरों को आपके कंप्यूटर पर ही बदलता है। कुछ भी अपलोड नहीं होता।"
+  },
+  "optWelcome": {
+    "message": "शुरुआत करें"
   }
 }

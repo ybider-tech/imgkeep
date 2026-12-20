@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "همه‌چیز روی رایانهٔ خودتان حساب می‌شود. تصویر و رنگ‌هایش هرگز از آن بیرون نمی‌روند."
+  },
+  "welcomePageTitle": {
+    "message": "به Imgkeep خوش آمدید"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep آماده است"
+  },
+  "welcomeLead": {
+    "message": "اول روی همین تصویر امتحانش کنید. ده ثانیه طول می‌کشد."
+  },
+  "welcomeImageAlt": {
+    "message": "یک تصویر نمونه برای امتحان کردن Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "۱. روی تصویر راست‌کلیک کنید"
+  },
+  "welcomeMenuBody": {
+    "message": "روی <strong>Imgkeep</strong> بروید و <strong>JPG</strong> را انتخاب کنید. این تصویر یک فایل WebP است، همان نوعی که خیلی از سایت‌ها استفاده می‌کنند، و Imgkeep آن را به‌صورت JPG ذخیره می‌کند."
+  },
+  "welcomeKeyTitle": {
+    "message": "۲. یا $KEY$ را بزنید",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "نشانگر را روی تصویر ببرید و میان‌بر را بزنید. Imgkeep تصویر زیر نشانگر را با آخرین قالبی که استفاده کردید ذخیره می‌کند."
+  },
+  "welcomeSaved": {
+    "message": "انجام شد: به‌صورت $FORMAT$ ذخیره شد. در پوشهٔ دانلودهایتان است.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "نشد. پنجرهٔ Imgkeep دلیلش را می‌گوید."
+  },
+  "welcomePointFirst": {
+    "message": "اول نشانگر را روی تصویر ببرید، بعد میان‌بر را بزنید."
+  },
+  "welcomeToolbar": {
+    "message": "این دکمهٔ Imgkeep است. در صفحه‌های دیگر، تصاویر را نشان می‌دهد تا یکی را انتخاب کنید."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "از میان‌بر در هر سایتی استفاده کنید"
+  },
+  "welcomeTurnOnBody": {
+    "message": "در سایت‌های دیگر، $KEY$ و دکمهٔ Imgkeep در نوار ابزار یک بار به اجازهٔ شما نیاز دارند. فقط وقتی کلید را می‌زنید یا کلیک می‌کنید به صفحه نگاه می‌کنند و هرگز آن را تغییر نمی‌دهند.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep را به نوار ابزار سنجاق کنید"
+  },
+  "welcomePinBody": {
+    "message": "روی تکهٔ پازل کنار نوار نشانی کلیک کنید، بعد روی سنجاق کنار Imgkeep. دکمه‌اش تصاویر صفحه را نشان می‌دهد تا یکی را انتخاب کنید، حتی در سایت‌هایی که راست‌کلیک را مسدود می‌کنند."
+  },
+  "welcomeSettingsTitle": {
+    "message": "مال خودتان کنید"
+  },
+  "welcomeSettingsBody": {
+    "message": "پوشه، نام فایل‌ها، کیفیت و موارد دیگر را در تنظیمات انتخاب کنید."
+  },
+  "welcomeOpenOptions": {
+    "message": "باز کردن تنظیمات"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep تصاویر را روی رایانهٔ شما تبدیل می‌کند. هیچ چیزی بارگذاری نمی‌شود."
+  },
+  "optWelcome": {
+    "message": "شروع کار"
   }
 }

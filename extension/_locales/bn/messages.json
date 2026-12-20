@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "আপনার কম্পিউটারেই হিসেব করা হয়েছে। ছবি বা তার রং কখনও এখান থেকে বেরোয় না।"
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep-এ স্বাগতম"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep তৈরি"
+  },
+  "welcomeLead": {
+    "message": "প্রথমে এই ছবিতে চেষ্টা করুন। মাত্র দশ সেকেন্ড লাগবে।"
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep চেষ্টা করার জন্য একটি নমুনা ছবি"
+  },
+  "welcomeMenuTitle": {
+    "message": "১. ছবিতে রাইট-ক্লিক করুন"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong>-এ পয়েন্টার নিন এবং <strong>JPG</strong> বেছে নিন। ছবিটি একটি WebP ফাইল, যা অনেক সাইট ব্যবহার করে, আর Imgkeep এটি JPG হিসেবে সেভ করে।"
+  },
+  "welcomeKeyTitle": {
+    "message": "২. অথবা $KEY$ চাপুন",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "ছবির ওপর পয়েন্টার রেখে শর্টকাটটি চাপুন। Imgkeep পয়েন্টারের নিচের ছবিটি আপনার শেষবার ব্যবহার করা ফরম্যাটে সেভ করে।"
+  },
+  "welcomeSaved": {
+    "message": "হয়ে গেছে: $FORMAT$ হিসেবে সেভ হয়েছে। এটি আপনার ডাউনলোডে আছে।",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "কাজ হয়নি। কেন, তা Imgkeep-এর উইন্ডোতে লেখা আছে।"
+  },
+  "welcomePointFirst": {
+    "message": "প্রথমে ছবির ওপর পয়েন্টার রাখুন, তারপর শর্টকাট চাপুন।"
+  },
+  "welcomeToolbar": {
+    "message": "এটি Imgkeep-এর বোতাম। অন্য পেজে এটি বেছে নেওয়ার জন্য ছবিগুলো দেখায়।"
+  },
+  "welcomeTurnOnTitle": {
+    "message": "যেকোনো সাইটে শর্টকাট ব্যবহার করুন"
+  },
+  "welcomeTurnOnBody": {
+    "message": "অন্য সাইটে $KEY$ এবং টুলবারে Imgkeep-এর বোতামের জন্য একবার আপনার অনুমতি লাগবে। আপনি চাপলে বা ক্লিক করলেই কেবল এগুলো পেজটি দেখে, আর কখনো পেজ বদলায় না।",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "টুলবারে Imgkeep পিন করুন"
+  },
+  "welcomePinBody": {
+    "message": "ঠিকানা বারের পাশে পাজলের টুকরোতে ক্লিক করুন, তারপর Imgkeep-এর পাশে পিনে ক্লিক করুন। এর বোতাম পেজের ছবিগুলো বেছে নেওয়ার জন্য দেখায়, এমনকি যেসব সাইট রাইট-ক্লিক আটকায় সেখানেও।"
+  },
+  "welcomeSettingsTitle": {
+    "message": "নিজের মতো করে নিন"
+  },
+  "welcomeSettingsBody": {
+    "message": "ফোল্ডার, ফাইলের নাম, কোয়ালিটি এবং আরও অনেক কিছু Options থেকে বেছে নিন।"
+  },
+  "welcomeOpenOptions": {
+    "message": "Options খুলুন"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep আপনার কম্পিউটারেই ছবি কনভার্ট করে। কিছুই আপলোড হয় না।"
+  },
+  "optWelcome": {
+    "message": "শুরু করা"
   }
 }

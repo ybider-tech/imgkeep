@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Spočítáno ve vašem počítači. Obrázek ani jeho barvy ho nikdy neopustí."
+  },
+  "welcomePageTitle": {
+    "message": "Vítejte v Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep je připraven"
+  },
+  "welcomeLead": {
+    "message": "Nejdřív si ho vyzkoušejte na tomto obrázku. Zabere to deset sekund."
+  },
+  "welcomeImageAlt": {
+    "message": "Ukázkový obrázek na vyzkoušení Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Klikněte na obrázek pravým tlačítkem"
+  },
+  "welcomeMenuBody": {
+    "message": "Najeďte na <strong>Imgkeep</strong> a vyberte <strong>JPG</strong>. Obrázek je soubor WebP, jaký používá mnoho webů, a Imgkeep ho uloží jako JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Nebo stiskněte $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Najeďte na obrázek a stiskněte zkratku. Imgkeep uloží obrázek pod ukazatelem ve formátu, který jste použili naposledy."
+  },
+  "welcomeSaved": {
+    "message": "Hotovo: uloženo jako $FORMAT$. Najdete ho ve stažených souborech.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Nepovedlo se. Okno Imgkeep vysvětluje proč."
+  },
+  "welcomePointFirst": {
+    "message": "Nejdřív najeďte na obrázek a pak stiskněte zkratku."
+  },
+  "welcomeToolbar": {
+    "message": "To je tlačítko Imgkeep. Na jiných stránkách zobrazí obrázky, ze kterých můžete vybrat."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Používejte zkratku na jakémkoli webu"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Na jiných webech potřebují $KEY$ a tlačítko Imgkeep na liště jednou váš souhlas. Na stránku se podívají jen ve chvíli, kdy stisknete klávesu nebo kliknete, a nikdy ji nemění.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Připněte si Imgkeep na lištu"
+  },
+  "welcomePinBody": {
+    "message": "Klikněte na dílek skládačky vedle adresního řádku a pak na špendlík vedle Imgkeep. Jeho tlačítko zobrazí obrázky na stránce k výběru, i na webech, které blokují pravé tlačítko."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Nastavte si ho po svém"
+  },
+  "welcomeSettingsBody": {
+    "message": "Složku, názvy souborů, kvalitu a další si vyberete v Možnostech."
+  },
+  "welcomeOpenOptions": {
+    "message": "Otevřít Možnosti"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep převádí obrázky ve vašem počítači. Nic se nenahrává."
+  },
+  "optWelcome": {
+    "message": "Začínáme"
   }
 }

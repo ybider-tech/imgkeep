@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Изчислено на вашия компютър. Изображението и цветовете му не го напускат."
+  },
+  "welcomePageTitle": {
+    "message": "Добре дошли в Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep е готов"
+  },
+  "welcomeLead": {
+    "message": "Първо го пробвайте с тази картина. Отнема десет секунди."
+  },
+  "welcomeImageAlt": {
+    "message": "Примерна картина, с която да пробвате Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Щракнете с десния бутон върху картината"
+  },
+  "welcomeMenuBody": {
+    "message": "Посочете <strong>Imgkeep</strong> и изберете <strong>JPG</strong>. Картината е файл WebP, какъвто използват много сайтове, а Imgkeep я запазва като JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Или натиснете $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Посочете картината и натиснете клавишната комбинация. Imgkeep запазва картината под показалеца във формата, който сте използвали последно."
+  },
+  "welcomeSaved": {
+    "message": "Готово: запазено като $FORMAT$. Ще го намерите в изтеглянията.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Не се получи. Прозорецът на Imgkeep обяснява защо."
+  },
+  "welcomePointFirst": {
+    "message": "Първо посочете картината, после натиснете клавишната комбинация."
+  },
+  "welcomeToolbar": {
+    "message": "Това е бутонът на Imgkeep. На други страници той показва изображенията, от които да изберете."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Използвайте клавишната комбинация на всеки сайт"
+  },
+  "welcomeTurnOnBody": {
+    "message": "На други сайтове $KEY$ и бутонът на Imgkeep в лентата с инструменти се нуждаят от съгласието ви веднъж. Поглеждат страницата само когато натиснете или щракнете и никога не я променят.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Закачете Imgkeep в лентата с инструменти"
+  },
+  "welcomePinBody": {
+    "message": "Щракнете върху парчето пъзел до адресната лента, а после върху кабърчето до Imgkeep. Бутонът му показва изображенията на страницата, от които да изберете, дори на сайтове, които блокират десния бутон."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Направете го по свой вкус"
+  },
+  "welcomeSettingsBody": {
+    "message": "Изберете папката, имената на файловете, качеството и още в Настройки."
+  },
+  "welcomeOpenOptions": {
+    "message": "Отвори Настройки"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep преобразува изображенията на вашия компютър. Нищо не се качва."
+  },
+  "optWelcome": {
+    "message": "Първи стъпки"
   }
 }

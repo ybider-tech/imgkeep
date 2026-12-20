@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Aprēķināts tavā datorā. Attēls un tā krāsas to nekad nepamet."
+  },
+  "welcomePageTitle": {
+    "message": "Laipni lūgti Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep ir gatavs"
+  },
+  "welcomeLead": {
+    "message": "Vispirms izmēģiniet to uz šī attēla. Tas aizņems desmit sekundes."
+  },
+  "welcomeImageAlt": {
+    "message": "Parauga attēls Imgkeep izmēģināšanai"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Ar peles labo pogu noklikšķiniet uz attēla"
+  },
+  "welcomeMenuBody": {
+    "message": "Norādiet uz <strong>Imgkeep</strong> un izvēlieties <strong>JPG</strong>. Attēls ir WebP fails, kādu izmanto daudzas vietnes, un Imgkeep to saglabā kā JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Vai nospiediet $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Norādiet uz attēlu un nospiediet īsinājumtaustiņu. Imgkeep saglabā attēlu zem rādītāja pēdējā izmantotajā formātā."
+  },
+  "welcomeSaved": {
+    "message": "Gatavs: saglabāts kā $FORMAT$. Tas ir jūsu lejupielādēs.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Neizdevās. Imgkeep logā ir paskaidrots, kāpēc."
+  },
+  "welcomePointFirst": {
+    "message": "Vispirms norādiet uz attēlu, tad nospiediet īsinājumtaustiņu."
+  },
+  "welcomeToolbar": {
+    "message": "Šī ir Imgkeep poga. Citās lapās tā parāda attēlus, no kuriem izvēlēties."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Izmantojiet īsinājumtaustiņu jebkurā vietnē"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Citās vietnēs $KEY$ un Imgkeep rīkjoslas pogai vienreiz vajag jūsu atļauju. Tie skatās lapu tikai tad, kad nospiežat vai noklikšķināt, un nekad to nemaina.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Piespraudiet Imgkeep rīkjoslai"
+  },
+  "welcomePinBody": {
+    "message": "Noklikšķiniet uz puzles gabaliņa blakus adreses joslai un pēc tam uz spraudītes blakus Imgkeep. Tā poga parāda lapas attēlus, no kuriem izvēlēties, pat vietnēs, kas bloķē labo klikšķi."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Pielāgojiet to sev"
+  },
+  "welcomeSettingsBody": {
+    "message": "Mapi, failu nosaukumus, kvalitāti un vairāk izvēlieties sadaļā Iestatījumi."
+  },
+  "welcomeOpenOptions": {
+    "message": "Atvērt iestatījumus"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep pārveido attēlus jūsu datorā. Nekas netiek augšupielādēts."
+  },
+  "optWelcome": {
+    "message": "Darba sākšana"
   }
 }

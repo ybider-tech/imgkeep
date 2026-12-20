@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Calculé sur votre ordinateur. L'image et ses couleurs ne le quittent jamais."
+  },
+  "welcomePageTitle": {
+    "message": "Bienvenue dans Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep est prêt"
+  },
+  "welcomeLead": {
+    "message": "Essayez-le d'abord sur cette image. Cela prend dix secondes."
+  },
+  "welcomeImageAlt": {
+    "message": "Une image d'exemple pour essayer Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Faites un clic droit sur l'image"
+  },
+  "welcomeMenuBody": {
+    "message": "Pointez sur <strong>Imgkeep</strong> et choisissez <strong>JPG</strong>. L'image est un fichier WebP, le format qu'utilisent de nombreux sites, et Imgkeep l'enregistre en JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Ou appuyez sur $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Pointez sur l'image et appuyez sur le raccourci. Imgkeep enregistre l'image sous le pointeur dans le dernier format utilisé."
+  },
+  "welcomeSaved": {
+    "message": "C'est fait : enregistrée en $FORMAT$. Elle est dans vos téléchargements.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Cela n'a pas fonctionné. La fenêtre d'Imgkeep vous explique pourquoi."
+  },
+  "welcomePointFirst": {
+    "message": "Pointez d'abord sur l'image, puis appuyez sur le raccourci."
+  },
+  "welcomeToolbar": {
+    "message": "C'est le bouton d'Imgkeep. Sur les autres pages, il affiche les images parmi lesquelles choisir."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Utilisez le raccourci sur tous les sites"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Sur les autres sites, $KEY$ et le bouton d'Imgkeep dans la barre d'outils ont besoin de votre accord une fois. Ils ne regardent une page que lorsque vous appuyez ou cliquez, et ne la modifient jamais.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Épinglez Imgkeep à la barre d'outils"
+  },
+  "welcomePinBody": {
+    "message": "Cliquez sur la pièce de puzzle à côté de la barre d'adresse, puis sur l'épingle à côté d'Imgkeep. Son bouton affiche les images de la page parmi lesquelles choisir, même sur les sites qui bloquent le clic droit."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Adaptez-le à vos besoins"
+  },
+  "welcomeSettingsBody": {
+    "message": "Choisissez le dossier, les noms de fichiers, la qualité et plus encore dans les Options."
+  },
+  "welcomeOpenOptions": {
+    "message": "Ouvrir les Options"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep convertit les images sur votre ordinateur. Rien n'est envoyé en ligne."
+  },
+  "optWelcome": {
+    "message": "Premiers pas"
   }
 }

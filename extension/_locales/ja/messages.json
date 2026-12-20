@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "色はパソコン上で計算されます。画像もその色も外に送られることはありません。"
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep へようこそ"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep の準備ができました"
+  },
+  "welcomeLead": {
+    "message": "まずはこの画像で試してみてください。10 秒で終わります。"
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep を試すためのサンプル画像"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. 画像を右クリック"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong> にポインタを合わせて <strong>JPG</strong> を選びます。この画像は多くのサイトで使われている WebP ファイルで、Imgkeep が JPG として保存します。"
+  },
+  "welcomeKeyTitle": {
+    "message": "2. または $KEY$ を押す",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "画像にポインタを合わせてショートカットを押します。Imgkeep はポインタの下の画像を、前回使った形式で保存します。"
+  },
+  "welcomeSaved": {
+    "message": "完了：$FORMAT$ として保存しました。ダウンロードフォルダにあります。",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "うまくいきませんでした。理由は Imgkeep のウィンドウに表示されています。"
+  },
+  "welcomePointFirst": {
+    "message": "先に画像にポインタを合わせてから、ショートカットを押してください。"
+  },
+  "welcomeToolbar": {
+    "message": "これが Imgkeep のボタンです。ほかのページでは、選べる画像を一覧で表示します。"
+  },
+  "welcomeTurnOnTitle": {
+    "message": "どのサイトでもショートカットを使う"
+  },
+  "welcomeTurnOnBody": {
+    "message": "ほかのサイトでは、$KEY$ とツールバーの Imgkeep ボタンを使うのに一度だけ許可が必要です。キーを押すかクリックしたときだけページを見て、ページを変更することはありません。",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep をツールバーに固定する"
+  },
+  "welcomePinBody": {
+    "message": "アドレスバーの横にあるパズルのピースをクリックし、Imgkeep の横にあるピンをクリックします。ボタンを押すと、右クリックを禁止しているサイトでもページ上の画像から選べます。"
+  },
+  "welcomeSettingsTitle": {
+    "message": "自分好みに設定する"
+  },
+  "welcomeSettingsBody": {
+    "message": "保存先フォルダ、ファイル名、画質などはオプションで選べます。"
+  },
+  "welcomeOpenOptions": {
+    "message": "オプションを開く"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep は画像をパソコン上で変換します。何もアップロードされません。"
+  },
+  "optWelcome": {
+    "message": "はじめに"
   }
 }

@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Kendi bilgisayarınızda hesaplanır. Görsel ve renkleri bilgisayarınızdan çıkmaz."
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep'e hoş geldiniz"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep hazır"
+  },
+  "welcomeLead": {
+    "message": "Önce bu resimde deneyin. On saniye sürer."
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep'i denemek için örnek bir resim"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Resme sağ tıklayın"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong> üzerine gelin ve <strong>JPG</strong> seçin. Resim, birçok sitenin kullandığı türden bir WebP dosyası; Imgkeep onu JPG olarak kaydeder."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Veya $KEY$ tuşlarına basın",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Resmin üzerine gelin ve kısayola basın. Imgkeep, işaretçinin altındaki resmi en son kullandığınız biçimde kaydeder."
+  },
+  "welcomeSaved": {
+    "message": "Tamam: $FORMAT$ olarak kaydedildi. İndirilenler klasörünüzde.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Olmadı. Imgkeep penceresi nedenini söylüyor."
+  },
+  "welcomePointFirst": {
+    "message": "Önce resmin üzerine gelin, sonra kısayola basın."
+  },
+  "welcomeToolbar": {
+    "message": "Bu, Imgkeep'in düğmesi. Diğer sayfalarda seçebileceğiniz resimleri gösterir."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Kısayolu her sitede kullanın"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Diğer sitelerde $KEY$ ve araç çubuğundaki Imgkeep düğmesi bir kez izninize ihtiyaç duyar. Bir sayfaya yalnızca siz bastığınızda veya tıkladığınızda bakarlar ve onu asla değiştirmezler.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep'i araç çubuğuna sabitleyin"
+  },
+  "welcomePinBody": {
+    "message": "Adres çubuğunun yanındaki yapboz parçasını, ardından Imgkeep'in yanındaki raptiyeyi tıklayın. Düğmesi, sağ tıklamayı engelleyen sitelerde bile sayfadaki resimleri seçmeniz için gösterir."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Kendinize göre ayarlayın"
+  },
+  "welcomeSettingsBody": {
+    "message": "Klasörü, dosya adlarını, kaliteyi ve daha fazlasını Seçenekler'den seçin."
+  },
+  "welcomeOpenOptions": {
+    "message": "Seçenekler'i aç"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep resimleri bilgisayarınızda dönüştürür. Hiçbir şey yüklenmez."
+  },
+  "optWelcome": {
+    "message": "Başlarken"
   }
 }

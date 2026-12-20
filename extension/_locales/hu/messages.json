@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "A számítás a te gépeden történt. A kép és a színei sosem hagyják el a gépedet."
+  },
+  "welcomePageTitle": {
+    "message": "Üdv az Imgkeepben"
+  },
+  "welcomeTitle": {
+    "message": "Az Imgkeep készen áll"
+  },
+  "welcomeLead": {
+    "message": "Először próbáld ki ezen a képen. Tíz másodperc az egész."
+  },
+  "welcomeImageAlt": {
+    "message": "Mintakép az Imgkeep kipróbálásához"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Kattints jobb gombbal a képre"
+  },
+  "welcomeMenuBody": {
+    "message": "Mutass az <strong>Imgkeep</strong> elemre, és válaszd a <strong>JPG</strong> lehetőséget. A kép egy WebP-fájl, amilyet sok webhely használ, és az Imgkeep JPG-ként menti."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Vagy nyomd meg: $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Mutass a képre, és nyomd meg a billentyűparancsot. Az Imgkeep a mutató alatti képet a legutóbb használt formátumban menti."
+  },
+  "welcomeSaved": {
+    "message": "Kész: mentve $FORMAT$ formátumban. A letöltéseid között találod.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Ez nem sikerült. Az Imgkeep ablaka megmondja, miért."
+  },
+  "welcomePointFirst": {
+    "message": "Először mutass a képre, aztán nyomd meg a billentyűparancsot."
+  },
+  "welcomeToolbar": {
+    "message": "Ez az Imgkeep gombja. Más oldalakon megmutatja a képeket, amelyek közül választhatsz."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Használd a billentyűparancsot bármely webhelyen"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Más webhelyeken a(z) $KEY$ és az Imgkeep eszköztárgombja egyszer kéri az engedélyedet. Csak akkor néznek rá egy oldalra, amikor megnyomod vagy rákattintasz, és sosem változtatják meg.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Rögzítsd az Imgkeepet az eszköztáron"
+  },
+  "welcomePinBody": {
+    "message": "Kattints a címsor melletti kirakósdarabra, majd a gombostűre az Imgkeep mellett. A gombja megmutatja az oldal képeit, hogy választhass, még a jobb kattintást tiltó webhelyeken is."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Szabd testre"
+  },
+  "welcomeSettingsBody": {
+    "message": "A mappát, a fájlneveket, a minőséget és még sok mást a Beállításokban választhatod ki."
+  },
+  "welcomeOpenOptions": {
+    "message": "Beállítások megnyitása"
+  },
+  "welcomePrivacy": {
+    "message": "Az Imgkeep a számítógépeden alakítja át a képeket. Semmi sem töltődik fel."
+  },
+  "optWelcome": {
+    "message": "Első lépések"
   }
 }

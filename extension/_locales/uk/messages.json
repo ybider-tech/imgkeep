@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Обчислено на вашому комп’ютері. Зображення та його кольори нікуди не надсилаються."
+  },
+  "welcomePageTitle": {
+    "message": "Ласкаво просимо до Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep готовий"
+  },
+  "welcomeLead": {
+    "message": "Спершу спробуйте на цьому зображенні. Це займе десять секунд."
+  },
+  "welcomeImageAlt": {
+    "message": "Зразок зображення, щоб спробувати Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Клацніть зображення правою кнопкою миші"
+  },
+  "welcomeMenuBody": {
+    "message": "Наведіть на <strong>Imgkeep</strong> і виберіть <strong>JPG</strong>. Зображення — це файл WebP, які використовують багато сайтів, а Imgkeep збереже його як JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Або натисніть $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Наведіть вказівник на зображення й натисніть комбінацію клавіш. Imgkeep збереже зображення під вказівником у форматі, який ви використали востаннє."
+  },
+  "welcomeSaved": {
+    "message": "Готово: збережено як $FORMAT$. Файл у ваших завантаженнях.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Не вдалося. У вікні Imgkeep пояснено чому."
+  },
+  "welcomePointFirst": {
+    "message": "Спершу наведіть вказівник на зображення, потім натисніть комбінацію клавіш."
+  },
+  "welcomeToolbar": {
+    "message": "Це кнопка Imgkeep. На інших сторінках вона показує зображення, з яких можна вибрати."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Користуйтеся комбінацією клавіш на будь-якому сайті"
+  },
+  "welcomeTurnOnBody": {
+    "message": "На інших сайтах $KEY$ і кнопці Imgkeep на панелі інструментів один раз потрібен ваш дозвіл. Вони дивляться на сторінку, лише коли ви натискаєте клавіші чи кнопку, і ніколи її не змінюють.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Закріпіть Imgkeep на панелі інструментів"
+  },
+  "welcomePinBody": {
+    "message": "Натисніть шматочок пазла біля адресного рядка, а потім шпильку біля Imgkeep. Його кнопка показує зображення на сторінці, з яких можна вибрати, навіть на сайтах, що блокують правий клік."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Налаштуйте під себе"
+  },
+  "welcomeSettingsBody": {
+    "message": "Папку, назви файлів, якість та інше можна вибрати в налаштуваннях."
+  },
+  "welcomeOpenOptions": {
+    "message": "Відкрити налаштування"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep перетворює зображення на вашому комп’ютері. Нічого не завантажується в інтернет."
+  },
+  "optWelcome": {
+    "message": "Початок роботи"
   }
 }

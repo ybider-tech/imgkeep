@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Израчунато на вашем рачунару. Слика и њене боје га никада не напуштају."
+  },
+  "welcomePageTitle": {
+    "message": "Добро дошли у Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep је спреман"
+  },
+  "welcomeLead": {
+    "message": "Прво га испробајте на овој слици. Трајаће десет секунди."
+  },
+  "welcomeImageAlt": {
+    "message": "Пример слике за испробавање Imgkeep-а"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Кликните десним тастером на слику"
+  },
+  "welcomeMenuBody": {
+    "message": "Покажите на <strong>Imgkeep</strong> и изаберите <strong>JPG</strong>. Слика је WebP датотека, какву користе многи сајтови, а Imgkeep је чува као JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Или притисните $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Покажите на слику и притисните пречицу. Imgkeep чува слику испод показивача у формату који сте последњи користили."
+  },
+  "welcomeSaved": {
+    "message": "Готово: сачувано као $FORMAT$. Налази се у вашим преузимањима.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Није успело. Прозор Imgkeep-а објашњава зашто."
+  },
+  "welcomePointFirst": {
+    "message": "Прво покажите на слику, па притисните пречицу."
+  },
+  "welcomeToolbar": {
+    "message": "Ово је дугме Imgkeep-а. На другим страницама приказује слике између којих бирате."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Користите пречицу на било ком сајту"
+  },
+  "welcomeTurnOnBody": {
+    "message": "На другим сајтовима $KEY$ и дугме Imgkeep-а на траци са алаткама једном траже вашу дозволу. Гледају страницу само кад притиснете или кликнете и никад је не мењају.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Закачите Imgkeep на траку са алаткама"
+  },
+  "welcomePinBody": {
+    "message": "Кликните на део слагалице поред траке за адресу, па на чиоду поред Imgkeep-а. Његово дугме приказује слике на страници између којих бирате, чак и на сајтовима који блокирају десни клик."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Прилагодите га себи"
+  },
+  "welcomeSettingsBody": {
+    "message": "Фасциклу, називе датотека, квалитет и још много тога бирате у Подешавањима."
+  },
+  "welcomeOpenOptions": {
+    "message": "Отвори Подешавања"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep претвара слике на вашем рачунару. Ништа се не отпрема."
+  },
+  "optWelcome": {
+    "message": "Први кораци"
   }
 }

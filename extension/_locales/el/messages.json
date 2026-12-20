@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Ο υπολογισμός γίνεται στον υπολογιστή σας. Η εικόνα και τα χρώματά της δεν φεύγουν ποτέ από αυτόν."
+  },
+  "welcomePageTitle": {
+    "message": "Καλώς ήρθατε στο Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Το Imgkeep είναι έτοιμο"
+  },
+  "welcomeLead": {
+    "message": "Δοκιμάστε το πρώτα σε αυτή την εικόνα. Θέλει δέκα δευτερόλεπτα."
+  },
+  "welcomeImageAlt": {
+    "message": "Ένα δείγμα εικόνας για να δοκιμάσετε το Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Κάντε δεξί κλικ στην εικόνα"
+  },
+  "welcomeMenuBody": {
+    "message": "Δείξτε το <strong>Imgkeep</strong> και επιλέξτε <strong>JPG</strong>. Η εικόνα είναι αρχείο WebP, τύπος που χρησιμοποιούν πολλοί ιστότοποι, και το Imgkeep την αποθηκεύει ως JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Ή πατήστε $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Δείξτε την εικόνα και πατήστε τη συντόμευση. Το Imgkeep αποθηκεύει την εικόνα κάτω από τον δείκτη στη μορφή που χρησιμοποιήσατε τελευταία."
+  },
+  "welcomeSaved": {
+    "message": "Έγινε: αποθηκεύτηκε ως $FORMAT$. Θα το βρείτε στις λήψεις σας.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Δεν πέτυχε. Το παράθυρο του Imgkeep εξηγεί γιατί."
+  },
+  "welcomePointFirst": {
+    "message": "Δείξτε πρώτα την εικόνα και μετά πατήστε τη συντόμευση."
+  },
+  "welcomeToolbar": {
+    "message": "Αυτό είναι το κουμπί του Imgkeep. Σε άλλες σελίδες δείχνει τις εικόνες για να διαλέξετε."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Χρησιμοποιήστε τη συντόμευση σε κάθε ιστότοπο"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Σε άλλους ιστότοπους, το $KEY$ και το κουμπί του Imgkeep στη γραμμή εργαλείων χρειάζονται τη συγκατάθεσή σας μία φορά. Κοιτάζουν μια σελίδα μόνο όταν πατάτε ή κάνετε κλικ και δεν την αλλάζουν ποτέ.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Καρφιτσώστε το Imgkeep στη γραμμή εργαλείων"
+  },
+  "welcomePinBody": {
+    "message": "Κάντε κλικ στο κομμάτι παζλ δίπλα στη γραμμή διευθύνσεων και μετά στην πινέζα δίπλα στο Imgkeep. Το κουμπί του δείχνει τις εικόνες της σελίδας για να διαλέξετε, ακόμη και σε ιστότοπους που μπλοκάρουν το δεξί κλικ."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Ρυθμίστε το όπως θέλετε"
+  },
+  "welcomeSettingsBody": {
+    "message": "Επιλέξτε τον φάκελο, τα ονόματα αρχείων, την ποιότητα και άλλα στις Επιλογές."
+  },
+  "welcomeOpenOptions": {
+    "message": "Άνοιγμα Επιλογών"
+  },
+  "welcomePrivacy": {
+    "message": "Το Imgkeep μετατρέπει τις εικόνες στον υπολογιστή σας. Τίποτα δεν ανεβαίνει."
+  },
+  "optWelcome": {
+    "message": "Πρώτα βήματα"
   }
 }

@@ -41,6 +41,9 @@ export const COUNT_KEYS = [
   "google_asked_site", // … asked to fetch from the picture's website, which blocks other sites (since 0.16.0)
   "google_small", // … and the user chose "Save the small copy" (since 0.16.0)
   "canvas_found", // Find image here or Alt+S found a page drawn on a canvas (PDF viewers, e-magazines; since 0.16.0)
+  "welcome_opened", // the welcome page opened after a new install (since 0.17.0)
+  "welcome_saved", // a save from its sample picture worked, by the menu or the shortcut (not counted as a save)
+  "welcome_turned_on", // the shortcut was turned on for all sites from the welcome page
   "resized", // a save made smaller by the maximum width
   "last_used", // a save from the "last used" item at the top of the menu
   "installed", // Imgkeep was installed (counted once, on the day of the install; since 0.10.2)

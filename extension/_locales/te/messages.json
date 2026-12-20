@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "ఇదంతా మీ కంప్యూటర్‌లోనే జరిగింది. చిత్రం గానీ దాని రంగులు గానీ బయటకు వెళ్లవు."
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep కు స్వాగతం"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep సిద్ధంగా ఉంది"
+  },
+  "welcomeLead": {
+    "message": "ముందుగా ఈ చిత్రంపై ప్రయత్నించండి. పది సెకన్లే పడుతుంది."
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep ని ప్రయత్నించడానికి ఒక నమూనా చిత్రం"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. చిత్రంపై రైట్-క్లిక్ చేయండి"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong> పై పాయింటర్ ఉంచి <strong>JPG</strong> ఎంచుకోండి. ఈ చిత్రం చాలా సైట్‌లు వాడే WebP ఫైల్, Imgkeep దీన్ని JPG గా సేవ్ చేస్తుంది."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. లేదా $KEY$ నొక్కండి",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "చిత్రంపై పాయింటర్ ఉంచి షార్ట్‌కట్ నొక్కండి. పాయింటర్ కింద ఉన్న చిత్రాన్ని మీరు చివరిసారి వాడిన ఫార్మాట్‌లో Imgkeep సేవ్ చేస్తుంది."
+  },
+  "welcomeSaved": {
+    "message": "పూర్తయింది: $FORMAT$ గా సేవ్ అయింది. ఇది మీ డౌన్‌లోడ్‌లలో ఉంది.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "అది పని చేయలేదు. ఎందుకో Imgkeep విండో చెబుతుంది."
+  },
+  "welcomePointFirst": {
+    "message": "ముందుగా చిత్రంపై పాయింటర్ ఉంచండి, తర్వాత షార్ట్‌కట్ నొక్కండి."
+  },
+  "welcomeToolbar": {
+    "message": "ఇది Imgkeep బటన్. ఇతర పేజీల్లో ఇది ఎంచుకోవడానికి చిత్రాలను చూపిస్తుంది."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "ఏ సైట్‌లోనైనా షార్ట్‌కట్ వాడండి"
+  },
+  "welcomeTurnOnBody": {
+    "message": "ఇతర సైట్‌లలో $KEY$ కు, టూల్‌బార్‌లోని Imgkeep బటన్‌కు ఒకసారి మీ అనుమతి కావాలి. మీరు నొక్కినప్పుడు లేదా క్లిక్ చేసినప్పుడు మాత్రమే అవి పేజీని చూస్తాయి, దాన్ని ఎప్పుడూ మార్చవు.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep ని టూల్‌బార్‌కు పిన్ చేయండి"
+  },
+  "welcomePinBody": {
+    "message": "అడ్రస్ బార్ పక్కన ఉన్న పజిల్ ముక్కపై, తర్వాత Imgkeep పక్కన ఉన్న పిన్‌పై క్లిక్ చేయండి. రైట్-క్లిక్‌ను అడ్డుకునే సైట్‌లలో కూడా, దాని బటన్ పేజీలోని చిత్రాలను ఎంచుకోవడానికి చూపిస్తుంది."
+  },
+  "welcomeSettingsTitle": {
+    "message": "మీకు నచ్చినట్టు మార్చుకోండి"
+  },
+  "welcomeSettingsBody": {
+    "message": "ఫోల్డర్, ఫైల్ పేర్లు, నాణ్యత ఇంకా మరెన్నో ఆప్షన్స్‌లో ఎంచుకోండి."
+  },
+  "welcomeOpenOptions": {
+    "message": "ఆప్షన్స్ తెరవండి"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep మీ కంప్యూటర్‌లోనే చిత్రాలను మారుస్తుంది. ఏదీ అప్‌లోడ్ అవ్వదు."
+  },
+  "optWelcome": {
+    "message": "మొదలుపెట్టండి"
   }
 }

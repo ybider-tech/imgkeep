@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "በኮምፒውተርዎ ላይ ተሰልቷል። ምስሉና ቀለሞቹ ከእሱ አይወጡም።"
+  },
+  "welcomePageTitle": {
+    "message": "እንኳን ወደ Imgkeep በደህና መጡ"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep ዝግጁ ነው"
+  },
+  "welcomeLead": {
+    "message": "መጀመሪያ በዚህ ሥዕል ላይ ይሞክሩት። አሥር ሰከንድ ብቻ ይወስዳል።"
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeepን ለመሞከር የቀረበ ናሙና ሥዕል"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. ሥዕሉ ላይ በቀኝ ጠቅ ያድርጉ"
+  },
+  "welcomeMenuBody": {
+    "message": "ወደ <strong>Imgkeep</strong> ያመልክቱ እና <strong>JPG</strong> ይምረጡ። ሥዕሉ ብዙ ድረ-ገጾች የሚጠቀሙበት የWebP ፋይል ነው፤ Imgkeep እንደ JPG ያስቀምጠዋል።"
+  },
+  "welcomeKeyTitle": {
+    "message": "2. ወይም $KEY$ ይጫኑ",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "ወደ ሥዕሉ ያመልክቱና አቋራጩን ይጫኑ። Imgkeep ከጠቋሚው ስር ያለውን ሥዕል ለመጨረሻ ጊዜ በተጠቀሙበት ቅርጸት ያስቀምጣል።"
+  },
+  "welcomeSaved": {
+    "message": "ተጠናቋል፦ እንደ $FORMAT$ ተቀምጧል። በውርዶችዎ ውስጥ ነው።",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "አልሰራም። የImgkeep መስኮት ምክንያቱን ይነግርዎታል።"
+  },
+  "welcomePointFirst": {
+    "message": "መጀመሪያ ወደ ሥዕሉ ያመልክቱ፣ ከዚያ አቋራጩን ይጫኑ።"
+  },
+  "welcomeToolbar": {
+    "message": "ይህ የImgkeep አዝራር ነው። በሌሎች ገጾች ላይ የሚመረጡ ምስሎችን ያሳያል።"
+  },
+  "welcomeTurnOnTitle": {
+    "message": "አቋራጩን በማንኛውም ድረ-ገጽ ይጠቀሙ"
+  },
+  "welcomeTurnOnBody": {
+    "message": "በሌሎች ድረ-ገጾች ላይ $KEY$ እና የImgkeep የመሳሪያ አሞሌ አዝራር አንድ ጊዜ ፈቃድዎን ይፈልጋሉ። ገጹን የሚያዩት ሲጫኑ ወይም ጠቅ ሲያደርጉ ብቻ ነው፤ በፍጹም አይቀይሩትም።",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeepን በመሳሪያ አሞሌው ላይ ይሰኩ"
+  },
+  "welcomePinBody": {
+    "message": "ከአድራሻ አሞሌው አጠገብ ያለውን የእንቆቅልሽ ቁራጭ፣ ከዚያ ከImgkeep አጠገብ ያለውን ፒን ጠቅ ያድርጉ። አዝራሩ በቀኝ ጠቅታን በሚከለክሉ ድረ-ገጾች ላይ እንኳን በገጹ ያሉትን ምስሎች ለመምረጥ ያሳያል።"
+  },
+  "welcomeSettingsTitle": {
+    "message": "የእርስዎ ያድርጉት"
+  },
+  "welcomeSettingsBody": {
+    "message": "አቃፊውን፣ የፋይል ስሞችን፣ ጥራትን እና ሌሎችንም በ«አማራጮች» ውስጥ ይምረጡ።"
+  },
+  "welcomeOpenOptions": {
+    "message": "«አማራጮች»ን ክፈት"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep ምስሎችን በኮምፒውተርዎ ላይ ይቀይራል። ምንም ነገር አይሰቀልም።"
+  },
+  "optWelcome": {
+    "message": "መጀመሪያ"
   }
 }

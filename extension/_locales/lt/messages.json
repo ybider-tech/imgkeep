@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Viskas apskaičiuota jūsų kompiuteryje. Paveikslėlis ir jo spalvos jo niekada nepalieka."
+  },
+  "welcomePageTitle": {
+    "message": "Sveiki atvykę į Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep paruoštas"
+  },
+  "welcomeLead": {
+    "message": "Pirmiausia išbandykite jį su šiuo paveikslėliu. Tai užtruks dešimt sekundžių."
+  },
+  "welcomeImageAlt": {
+    "message": "Pavyzdinis paveikslėlis Imgkeep išbandyti"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Spustelėkite paveikslėlį dešiniuoju pelės mygtuku"
+  },
+  "welcomeMenuBody": {
+    "message": "Užveskite žymeklį ant <strong>Imgkeep</strong> ir pasirinkite <strong>JPG</strong>. Paveikslėlis yra WebP failas, kokius naudoja daug svetainių, o Imgkeep jį įrašo kaip JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Arba paspauskite $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Užveskite žymeklį ant paveikslėlio ir paspauskite spartųjį klavišą. Imgkeep įrašo po žymekliu esantį paveikslėlį paskutinį kartą naudotu formatu."
+  },
+  "welcomeSaved": {
+    "message": "Atlikta: įrašyta kaip $FORMAT$. Rasite atsisiuntimuose.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Nepavyko. Imgkeep lange paaiškinta kodėl."
+  },
+  "welcomePointFirst": {
+    "message": "Pirmiausia užveskite žymeklį ant paveikslėlio, tada paspauskite spartųjį klavišą."
+  },
+  "welcomeToolbar": {
+    "message": "Tai Imgkeep mygtukas. Kituose puslapiuose jis parodo vaizdus, iš kurių galite rinktis."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Naudokite spartųjį klavišą bet kurioje svetainėje"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Kitose svetainėse $KEY$ ir Imgkeep mygtukui įrankių juostoje vieną kartą reikia jūsų sutikimo. Jie pažiūri į puslapį tik tada, kai paspaudžiate ar spustelite, ir niekada jo nekeičia.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Prisekite Imgkeep prie įrankių juostos"
+  },
+  "welcomePinBody": {
+    "message": "Spustelėkite dėlionės detalę šalia adreso juostos, tada smeigtuką šalia Imgkeep. Jo mygtukas parodo puslapio vaizdus, iš kurių galite rinktis, net svetainėse, kurios blokuoja dešinįjį spustelėjimą."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Pritaikykite sau"
+  },
+  "welcomeSettingsBody": {
+    "message": "Aplanką, failų pavadinimus, kokybę ir daugiau pasirinksite parinktyse."
+  },
+  "welcomeOpenOptions": {
+    "message": "Atidaryti parinktis"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep konvertuoja vaizdus jūsų kompiuteryje. Niekas neįkeliama."
+  },
+  "optWelcome": {
+    "message": "Pradžia"
   }
 }

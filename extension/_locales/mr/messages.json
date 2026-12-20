@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "तुमच्या संगणकावरच काढले. प्रतिमा आणि तिचे रंग कधीही बाहेर जात नाहीत."
+  },
+  "welcomePageTitle": {
+    "message": "Imgkeep मध्ये तुमचे स्वागत आहे"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep तयार आहे"
+  },
+  "welcomeLead": {
+    "message": "आधी या चित्रावर करून पाहा. फक्त दहा सेकंद लागतील."
+  },
+  "welcomeImageAlt": {
+    "message": "Imgkeep करून पाहण्यासाठी एक नमुना चित्र"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. चित्रावर राइट-क्लिक करा"
+  },
+  "welcomeMenuBody": {
+    "message": "<strong>Imgkeep</strong> वर पॉइंटर न्या आणि <strong>JPG</strong> निवडा. हे चित्र अनेक साइट वापरतात ती WebP फाइल आहे, आणि Imgkeep ते JPG म्हणून सेव्ह करते."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. किंवा $KEY$ दाबा",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "चित्रावर पॉइंटर ठेवा आणि शॉर्टकट दाबा. Imgkeep पॉइंटरखालचे चित्र तुम्ही शेवटी वापरलेल्या फॉरमॅटमध्ये सेव्ह करते."
+  },
+  "welcomeSaved": {
+    "message": "झाले: $FORMAT$ म्हणून सेव्ह झाले. ते तुमच्या डाउनलोडमध्ये आहे.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "ते जमले नाही. का ते Imgkeep च्या विंडोमध्ये लिहिले आहे."
+  },
+  "welcomePointFirst": {
+    "message": "आधी चित्रावर पॉइंटर ठेवा, मग शॉर्टकट दाबा."
+  },
+  "welcomeToolbar": {
+    "message": "हे Imgkeep चे बटण आहे. इतर पेजवर ते निवडण्यासाठी चित्रे दाखवते."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "कोणत्याही साइटवर शॉर्टकट वापरा"
+  },
+  "welcomeTurnOnBody": {
+    "message": "इतर साइटवर $KEY$ आणि टूलबारमधील Imgkeep च्या बटणाला एकदा तुमची परवानगी लागते. तुम्ही दाबता किंवा क्लिक करता तेव्हाच ते पेज पाहतात, आणि ते कधीही बदलत नाहीत.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Imgkeep टूलबारवर पिन करा"
+  },
+  "welcomePinBody": {
+    "message": "ॲड्रेस बारशेजारील कोड्याच्या तुकड्यावर क्लिक करा, मग Imgkeep शेजारील पिनवर. त्याचे बटण पेजवरील चित्रे निवडण्यासाठी दाखवते, राइट-क्लिक अडवणाऱ्या साइटवरही."
+  },
+  "welcomeSettingsTitle": {
+    "message": "तुमच्या पद्धतीने सेट करा"
+  },
+  "welcomeSettingsBody": {
+    "message": "फोल्डर, फाइलची नावे, क्वालिटी आणि बरेच काही Options मध्ये निवडा."
+  },
+  "welcomeOpenOptions": {
+    "message": "Options उघडा"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep तुमच्या कॉम्प्युटरवरच चित्रे रूपांतरित करते. काहीही अपलोड होत नाही."
+  },
+  "optWelcome": {
+    "message": "सुरुवात"
   }
 }

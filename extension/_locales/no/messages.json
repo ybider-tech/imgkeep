@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Regnet ut på din egen maskin. Bildet og fargene forlater den aldri."
+  },
+  "welcomePageTitle": {
+    "message": "Velkommen til Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep er klar"
+  },
+  "welcomeLead": {
+    "message": "Prøv det på dette bildet først. Det tar ti sekunder."
+  },
+  "welcomeImageAlt": {
+    "message": "Et eksempelbilde å prøve Imgkeep på"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Høyreklikk på bildet"
+  },
+  "welcomeMenuBody": {
+    "message": "Pek på <strong>Imgkeep</strong> og velg <strong>JPG</strong>. Bildet er en WebP-fil, som mange nettsteder bruker, og Imgkeep lagrer det som JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Eller trykk på $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Pek på bildet og trykk på snarveien. Imgkeep lagrer bildet under pekeren i formatet du brukte sist."
+  },
+  "welcomeSaved": {
+    "message": "Ferdig: lagret som $FORMAT$. Det ligger i nedlastingene dine.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Det gikk ikke. Imgkeeps vindu forteller hvorfor."
+  },
+  "welcomePointFirst": {
+    "message": "Pek på bildet først, og trykk så på snarveien."
+  },
+  "welcomeToolbar": {
+    "message": "Det er Imgkeeps knapp. På andre sider viser den bildene du kan velge mellom."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Bruk snarveien på alle nettsteder"
+  },
+  "welcomeTurnOnBody": {
+    "message": "På andre nettsteder trenger $KEY$ og Imgkeeps knapp på verktøylinjen ditt OK én gang. De ser bare på en side når du trykker eller klikker, og endrer den aldri.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Fest Imgkeep til verktøylinjen"
+  },
+  "welcomePinBody": {
+    "message": "Klikk på puslespillbrikken ved siden av adressefeltet, og så på nålen ved siden av Imgkeep. Knappen viser bildene på siden du kan velge mellom, også på nettsteder som blokkerer høyreklikk."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Gjør det til ditt eget"
+  },
+  "welcomeSettingsBody": {
+    "message": "Velg mappe, filnavn, kvalitet og mer under Alternativer."
+  },
+  "welcomeOpenOptions": {
+    "message": "Åpne Alternativer"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep konverterer bilder på datamaskinen din. Ingenting blir lastet opp."
+  },
+  "optWelcome": {
+    "message": "Kom i gang"
   }
 }

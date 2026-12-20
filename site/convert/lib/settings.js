@@ -64,7 +64,8 @@ export function clampQuality(value, fallback) {
 function lastSegment(url) {
   try {
     const u = new URL(url);
-    if (u.protocol !== "http:" && u.protocol !== "https:" && u.protocol !== "file:") return "";
+    // Also the extension's own packaged pictures (the welcome page's sample, since 0.17.0).
+    if (!["http:", "https:", "file:", "chrome-extension:", "moz-extension:"].includes(u.protocol)) return "";
     const seg = u.pathname.split("/").filter(Boolean).pop() || "";
     try { return decodeURIComponent(seg); } catch { return seg; }
   } catch {

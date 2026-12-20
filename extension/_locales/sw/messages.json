@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Imekokotolewa kwenye kompyuta yako. Picha na rangi zake hazitoki humo."
+  },
+  "welcomePageTitle": {
+    "message": "Karibu Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep iko tayari"
+  },
+  "welcomeLead": {
+    "message": "Ijaribu kwanza kwenye picha hii. Inachukua sekunde kumi."
+  },
+  "welcomeImageAlt": {
+    "message": "Picha ya mfano ya kujaribu Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Bofya kulia kwenye picha"
+  },
+  "welcomeMenuBody": {
+    "message": "Elekeza kwenye <strong>Imgkeep</strong> kisha uchague <strong>JPG</strong>. Picha hii ni faili ya WebP, aina ambayo tovuti nyingi hutumia, na Imgkeep huihifadhi kama JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Au bonyeza $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Elekeza kwenye picha kisha ubonyeze njia ya mkato. Imgkeep huhifadhi picha iliyo chini ya kielekezi kwa umbizo ulilotumia mara ya mwisho."
+  },
+  "welcomeSaved": {
+    "message": "Imekamilika: imehifadhiwa kama $FORMAT$. Iko kwenye vipakuliwa vyako.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Haikufaulu. Dirisha la Imgkeep linaeleza sababu."
+  },
+  "welcomePointFirst": {
+    "message": "Elekeza kwenye picha kwanza, kisha ubonyeze njia ya mkato."
+  },
+  "welcomeToolbar": {
+    "message": "Hiki ni kitufe cha Imgkeep. Kwenye kurasa nyingine, huonyesha picha za kuchagua."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Tumia njia ya mkato kwenye tovuti yoyote"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Kwenye tovuti nyingine, $KEY$ na kitufe cha Imgkeep kwenye upau wa zana vinahitaji ruhusa yako mara moja. Huangalia ukurasa tu unapobonyeza au kubofya, na kamwe havibadilishi.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Bandika Imgkeep kwenye upau wa zana"
+  },
+  "welcomePinBody": {
+    "message": "Bofya kipande cha fumbo karibu na upau wa anwani, kisha pini karibu na Imgkeep. Kitufe chake huonyesha picha za ukurasa za kuchagua, hata kwenye tovuti zinazozuia kubofya kulia."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Iweke upendavyo"
+  },
+  "welcomeSettingsBody": {
+    "message": "Chagua folda, majina ya faili, ubora na mengineyo katika Chaguo."
+  },
+  "welcomeOpenOptions": {
+    "message": "Fungua Chaguo"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep hubadilisha picha kwenye kompyuta yako. Hakuna kinachopakiwa."
+  },
+  "optWelcome": {
+    "message": "Kuanza"
   }
 }

@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Beräknas på din dator. Bilden och dess färger lämnar den aldrig."
+  },
+  "welcomePageTitle": {
+    "message": "Välkommen till Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep är redo"
+  },
+  "welcomeLead": {
+    "message": "Testa på den här bilden först. Det tar tio sekunder."
+  },
+  "welcomeImageAlt": {
+    "message": "En exempelbild att testa Imgkeep på"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Högerklicka på bilden"
+  },
+  "welcomeMenuBody": {
+    "message": "Peka på <strong>Imgkeep</strong> och välj <strong>JPG</strong>. Bilden är en WebP-fil, som många webbplatser använder, och Imgkeep sparar den som JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Eller tryck på $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Peka på bilden och tryck på kortkommandot. Imgkeep sparar bilden under pekaren i det format du använde senast."
+  },
+  "welcomeSaved": {
+    "message": "Klart: sparad som $FORMAT$. Den finns bland dina hämtade filer.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Det fungerade inte. Imgkeeps fönster berättar varför."
+  },
+  "welcomePointFirst": {
+    "message": "Peka på bilden först och tryck sedan på kortkommandot."
+  },
+  "welcomeToolbar": {
+    "message": "Det är Imgkeeps knapp. På andra sidor visar den bilderna att välja bland."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Använd kortkommandot på alla webbplatser"
+  },
+  "welcomeTurnOnBody": {
+    "message": "På andra webbplatser behöver $KEY$ och Imgkeeps knapp i verktygsfältet ditt OK en gång. De tittar bara på en sida när du trycker eller klickar, och ändrar den aldrig.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Fäst Imgkeep i verktygsfältet"
+  },
+  "welcomePinBody": {
+    "message": "Klicka på pusselbiten bredvid adressfältet och sedan på nålen bredvid Imgkeep. Knappen visar bilderna på sidan att välja bland, även på webbplatser som blockerar högerklick."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Gör det till ditt"
+  },
+  "welcomeSettingsBody": {
+    "message": "Välj mapp, filnamn, kvalitet och mer i Inställningar."
+  },
+  "welcomeOpenOptions": {
+    "message": "Öppna Inställningar"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep konverterar bilder på din dator. Inget laddas upp."
+  },
+  "optWelcome": {
+    "message": "Kom igång"
   }
 }

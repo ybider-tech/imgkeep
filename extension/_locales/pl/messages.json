@@ -785,5 +785,86 @@
   },
   "paletteNote": {
     "message": "Obliczone na Twoim komputerze. Obraz ani jego kolory nigdy go nie opuszczają."
+  },
+  "welcomePageTitle": {
+    "message": "Witaj w Imgkeep"
+  },
+  "welcomeTitle": {
+    "message": "Imgkeep jest gotowy"
+  },
+  "welcomeLead": {
+    "message": "Najpierw wypróbuj go na tym obrazie. To zajmie dziesięć sekund."
+  },
+  "welcomeImageAlt": {
+    "message": "Przykładowy obraz do wypróbowania Imgkeep"
+  },
+  "welcomeMenuTitle": {
+    "message": "1. Kliknij obraz prawym przyciskiem myszy"
+  },
+  "welcomeMenuBody": {
+    "message": "Wskaż <strong>Imgkeep</strong> i wybierz <strong>JPG</strong>. Obraz jest plikiem WebP, jakiego używa wiele stron, a Imgkeep zapisuje go jako JPG."
+  },
+  "welcomeKeyTitle": {
+    "message": "2. Albo naciśnij $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomeKeyBody": {
+    "message": "Wskaż obraz i naciśnij skrót. Imgkeep zapisze obraz pod kursorem w formacie, którego użyłeś ostatnio."
+  },
+  "welcomeSaved": {
+    "message": "Gotowe: zapisano jako $FORMAT$. Znajdziesz go w pobranych plikach.",
+    "placeholders": {
+      "format": {
+        "content": "$1",
+        "example": "JPG"
+      }
+    }
+  },
+  "welcomeFailed": {
+    "message": "Nie udało się. Okno Imgkeep wyjaśnia dlaczego."
+  },
+  "welcomePointFirst": {
+    "message": "Najpierw wskaż obraz, a potem naciśnij skrót."
+  },
+  "welcomeToolbar": {
+    "message": "To przycisk Imgkeep. Na innych stronach pokazuje obrazy do wyboru."
+  },
+  "welcomeTurnOnTitle": {
+    "message": "Używaj skrótu na każdej stronie"
+  },
+  "welcomeTurnOnBody": {
+    "message": "Na innych stronach $KEY$ i przycisk Imgkeep na pasku narzędzi potrzebują raz twojej zgody. Zaglądają na stronę tylko wtedy, gdy naciśniesz klawisz lub klikniesz, i nigdy jej nie zmieniają.",
+    "placeholders": {
+      "key": {
+        "content": "$1",
+        "example": "Alt+S"
+      }
+    }
+  },
+  "welcomePinTitle": {
+    "message": "Przypnij Imgkeep do paska narzędzi"
+  },
+  "welcomePinBody": {
+    "message": "Kliknij element układanki obok paska adresu, a potem pinezkę obok Imgkeep. Jego przycisk pokazuje obrazy ze strony do wyboru, nawet na stronach, które blokują prawy przycisk myszy."
+  },
+  "welcomeSettingsTitle": {
+    "message": "Dostosuj go do siebie"
+  },
+  "welcomeSettingsBody": {
+    "message": "Folder, nazwy plików, jakość i więcej wybierzesz w Opcjach."
+  },
+  "welcomeOpenOptions": {
+    "message": "Otwórz Opcje"
+  },
+  "welcomePrivacy": {
+    "message": "Imgkeep konwertuje obrazy na twoim komputerze. Nic nie jest wysyłane."
+  },
+  "optWelcome": {
+    "message": "Pierwsze kroki"
   }
 }
